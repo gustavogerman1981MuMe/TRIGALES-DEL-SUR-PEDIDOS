@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T16:04:30.704Z",
+  "generado": "2026-11-28T16:34:53.490Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -231,7 +231,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 208
+      "tope": 207
     },
     {
       "id": "art_csv_43",
@@ -387,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_73",
@@ -401,7 +401,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_71",
@@ -496,7 +496,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 900 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_90",
@@ -856,7 +856,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 91
     },
     {
       "id": "art_csv_143",
@@ -1177,7 +1177,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 99
     },
     {
       "id": "art_csv_188",
@@ -1191,7 +1191,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 247
+      "tope": 246
     },
     {
       "id": "art_csv_191",
@@ -1323,7 +1323,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 324
+      "tope": 320
     },
     {
       "id": "art_csv_219",
@@ -1385,7 +1385,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 175
+      "tope": 171
     },
     {
       "id": "art_csv_230",
@@ -1542,7 +1542,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 113
     },
     {
       "id": "art_csv_250",
@@ -1598,7 +1598,7 @@
       "nombre": "LOCOCO PIMENTON X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_259",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 62
     },
     {
       "id": "art_csv_267",
@@ -1701,7 +1701,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 79
     },
     {
       "id": "art_csv_271",
@@ -2055,7 +2055,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 77
     },
     {
       "id": "art_csv_324",
@@ -2096,7 +2096,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_331",
@@ -2213,14 +2213,14 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 4",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 19
     },
     {
       "id": "art_csv_349",
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 5",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 3
     },
     {
       "id": "art_csv_350",
@@ -2261,14 +2261,14 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 168
+      "tope": 164
     },
     {
       "id": "art_csv_356",
       "nombre": "PAPELERA BOLSA CAMISETA DE 45 X 60",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 41
     },
     {
       "id": "art_csv_357",
