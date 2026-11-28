@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T16:34:53.490Z",
+  "generado": "2026-11-28T17:05:23.483Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -238,7 +238,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 368
+      "tope": 366
     },
     {
       "id": "art_1791037599145",
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 84
     },
     {
       "id": "art_csv_64",
@@ -387,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 41
     },
     {
       "id": "art_csv_73",
@@ -401,7 +401,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 26
     },
     {
       "id": "art_csv_71",
@@ -503,7 +503,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 273
+      "tope": 270
     },
     {
       "id": "art_csv_92",
@@ -856,7 +856,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 53
     },
     {
       "id": "art_csv_143",
@@ -1191,7 +1191,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 246
+      "tope": 244
     },
     {
       "id": "art_csv_191",
@@ -1323,7 +1323,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 320
+      "tope": 316
     },
     {
       "id": "art_csv_219",
@@ -1570,7 +1570,7 @@
       "nombre": "LOCOCO AJI MOLIDO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_256",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 42
     },
     {
       "id": "art_csv_267",
@@ -1875,7 +1875,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 12
     },
     {
       "id": "art_csv_295",
@@ -2013,7 +2013,7 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 12
     },
     {
       "id": "art_csv_318",
@@ -2055,7 +2055,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 71
     },
     {
       "id": "art_csv_324",
@@ -2359,7 +2359,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 55
     },
     {
       "id": "art_csv_372",
@@ -2663,7 +2663,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 25
     },
     {
       "id": "art_csv_423",
