@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T17:05:23.483Z",
+  "generado": "2026-11-28T17:35:53.492Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -387,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 38
     },
     {
       "id": "art_csv_73",
@@ -503,7 +503,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 270
+      "tope": 269
     },
     {
       "id": "art_csv_92",
@@ -1701,14 +1701,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 44
     },
     {
       "id": "art_csv_272",
@@ -2006,7 +2006,7 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_317",
@@ -2359,7 +2359,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 52
     },
     {
       "id": "art_csv_372",
@@ -2421,7 +2421,7 @@
       "nombre": "PAPELERA HILO DE ALGODON DE 3 HEBRAS  300GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_csv_380",
@@ -2470,7 +2470,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_388",
