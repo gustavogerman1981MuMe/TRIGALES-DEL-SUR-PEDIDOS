@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T13:02:00.708Z",
+  "generado": "2026-11-28T13:32:30.701Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -347,7 +347,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 146
+      "tope": 145
     },
     {
       "id": "art_csv_63",
@@ -496,7 +496,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 900 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_90",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_267",
@@ -1665,7 +1665,8 @@
       "id": "art_csv_268",
       "nombre": "LUGO MUZZARELLA X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 2
     },
     {
       "id": "art_csv_269",
@@ -1700,7 +1701,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_csv_271",
@@ -1977,7 +1978,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 7
     },
     {
       "id": "art_1793900943515",
@@ -2662,7 +2663,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_csv_423",
@@ -2711,7 +2712,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 82
     },
     {
       "id": "art_csv_431",
