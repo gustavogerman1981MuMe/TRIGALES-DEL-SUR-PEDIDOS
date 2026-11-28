@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T14:33:08.598Z",
+  "generado": "2026-11-28T15:03:30.418Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -148,7 +148,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 174
     },
     {
       "id": "art_csv_29",
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_64",
@@ -387,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 51
     },
     {
       "id": "art_csv_73",
@@ -531,7 +531,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 156
+      "tope": 155
     },
     {
       "id": "art_csv_96",
@@ -684,7 +684,7 @@
       "nombre": "DANICA CHEDAR X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_1788115800350",
@@ -877,7 +877,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_147",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 69
     },
     {
       "id": "art_csv_267",
@@ -1701,14 +1701,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 88
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 47
     },
     {
       "id": "art_csv_272",
@@ -2096,7 +2096,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 23
     },
     {
       "id": "art_csv_331",
@@ -2470,7 +2470,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_388",
