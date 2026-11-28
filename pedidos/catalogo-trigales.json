@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T15:03:30.418Z",
+  "generado": "2026-11-28T15:34:08.897Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -189,7 +189,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_37",
@@ -231,7 +231,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 210
+      "tope": 208
     },
     {
       "id": "art_csv_43",
@@ -387,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 49
     },
     {
       "id": "art_csv_73",
@@ -1233,7 +1233,7 @@
       "nombre": "INTY MANTECA X 500 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_208",
@@ -1392,7 +1392,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_231",
@@ -1542,7 +1542,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 115
     },
     {
       "id": "art_csv_250",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_csv_267",
@@ -1701,7 +1701,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_271",
@@ -1854,7 +1854,7 @@
       "nombre": "MAYANA GRANA FANTASIA ROJO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_292",
@@ -2041,7 +2041,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_321",
@@ -2359,7 +2359,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_372",
@@ -2628,7 +2628,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_1787875043846",
@@ -2663,7 +2663,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 44
     },
     {
       "id": "art_csv_423",
@@ -2712,7 +2712,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 80
     },
     {
       "id": "art_csv_431",
