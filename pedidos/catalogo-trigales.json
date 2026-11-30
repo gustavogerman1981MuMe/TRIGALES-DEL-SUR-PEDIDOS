@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T19:16:04.080Z",
+  "generado": "2026-11-30T19:46:46.787Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1700,7 +1700,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 57
     },
     {
       "id": "art_csv_271",
