@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T15:27:37.751Z",
+  "generado": "2026-11-30T16:13:45.072Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -175,7 +175,7 @@
       "nombre": "BALLINA PASTA CUBRE TORTA F H X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_35",
@@ -230,7 +230,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 204
+      "tope": 203
     },
     {
       "id": "art_csv_43",
@@ -346,7 +346,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 133
     },
     {
       "id": "art_csv_63",
@@ -579,14 +579,14 @@
       "nombre": "CHI DROPS BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_102",
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 283
+      "tope": 282
     },
     {
       "id": "art_csv_103",
@@ -614,7 +614,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_108",
@@ -649,7 +649,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_115",
@@ -1329,7 +1329,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 280
+      "tope": 277
     },
     {
       "id": "art_csv_221",
@@ -1377,14 +1377,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 169
+      "tope": 168
     },
     {
       "id": "art_csv_230",
@@ -1700,14 +1700,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 59
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_272",
@@ -2338,7 +2338,7 @@
       "nombre": "PAPELERA BOLSA PP DE 20 X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 105
     },
     {
       "id": "art_csv_369",
@@ -2614,7 +2614,7 @@
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 108
     },
     {
       "id": "art_csv_411",
@@ -2628,7 +2628,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 181
     },
     {
       "id": "art_1787875043846",
