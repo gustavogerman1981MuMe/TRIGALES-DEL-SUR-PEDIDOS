@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T11:30:29.545Z",
+  "generado": "2026-11-30T12:00:39.946Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -237,7 +237,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 365
+      "tope": 364
     },
     {
       "id": "art_1791037599145",
@@ -353,7 +353,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 80
     },
     {
       "id": "art_csv_64",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 266
+      "tope": 265
     },
     {
       "id": "art_csv_92",
