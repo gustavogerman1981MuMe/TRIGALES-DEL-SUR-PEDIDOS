@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T16:13:45.072Z",
+  "generado": "2026-11-30T16:44:11.766Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -386,7 +386,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_73",
@@ -2054,7 +2054,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 69
     },
     {
       "id": "art_csv_324",
