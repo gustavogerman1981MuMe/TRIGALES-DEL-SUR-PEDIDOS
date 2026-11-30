@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T17:44:46.798Z",
+  "generado": "2026-11-30T18:15:03.776Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -230,7 +230,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 203
+      "tope": 202
     },
     {
       "id": "art_csv_43",
@@ -346,7 +346,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 132
     },
     {
       "id": "art_csv_63",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 260
+      "tope": 259
     },
     {
       "id": "art_csv_92",
@@ -593,7 +593,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 83
     },
     {
       "id": "art_csv_104",
@@ -717,7 +717,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 248
+      "tope": 247
     },
     {
       "id": "art_lista_121",
@@ -821,7 +821,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 138
+      "tope": 136
     },
     {
       "id": "art_csv_137",
@@ -1384,7 +1384,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 168
+      "tope": 167
     },
     {
       "id": "art_csv_230",
@@ -1645,7 +1645,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_csv_267",
@@ -2705,7 +2705,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_430",
