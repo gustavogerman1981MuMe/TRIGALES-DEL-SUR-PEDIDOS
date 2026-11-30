@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T12:00:39.946Z",
+  "generado": "2026-11-30T12:31:09.960Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -148,7 +148,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 166
     },
     {
       "id": "art_csv_29",
@@ -237,7 +237,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 364
+      "tope": 363
     },
     {
       "id": "art_1791037599145",
@@ -353,7 +353,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 60
     },
     {
       "id": "art_csv_64",
@@ -373,7 +373,7 @@
       "nombre": "CALSA PREMEZCLA PAN DE QUESO X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 63
     },
     {
       "id": "art_csv_70",
@@ -488,7 +488,7 @@
       "nombre": "CAYFAR MERMERLADA DE MEMBRILLO X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 82
     },
     {
       "id": "art_csv_89",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 265
+      "tope": 262
     },
     {
       "id": "art_csv_92",
@@ -703,7 +703,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 613
+      "tope": 601
     },
     {
       "id": "art_lista_119",
@@ -717,7 +717,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 260
+      "tope": 248
     },
     {
       "id": "art_lista_121",
@@ -821,7 +821,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 139
     },
     {
       "id": "art_csv_137",
@@ -1225,7 +1225,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_205",
@@ -1322,7 +1322,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 316
+      "tope": 313
     },
     {
       "id": "art_csv_219",
@@ -1446,7 +1446,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 24
     },
     {
       "id": "art_csv_239",
@@ -1735,7 +1735,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_276",
@@ -2123,7 +2123,7 @@
       "nombre": "PAMPERO MIEL 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_335",
@@ -2592,7 +2592,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 115
     },
     {
       "id": "art_1788115971998",
@@ -2606,14 +2606,14 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 115
     },
     {
       "id": "art_csv_410",
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 109
     },
     {
       "id": "art_csv_411",
@@ -2627,7 +2627,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 41
     },
     {
       "id": "art_1787875043846",
@@ -2973,7 +2973,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_471",
@@ -2987,7 +2987,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 23
     },
     {
       "id": "art_csv_461",
