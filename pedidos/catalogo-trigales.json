@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T11:00:09.657Z",
+  "generado": "2026-11-30T11:30:29.545Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -80,7 +80,7 @@
       "nombre": "AGUILA TABLETA SEMIAMARGO X 150 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 309
+      "tope": 276
     },
     {
       "id": "art_csv_13",
@@ -210,7 +210,7 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_40",
@@ -353,7 +353,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_64",
@@ -386,7 +386,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_csv_73",
@@ -400,7 +400,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_71",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 269
+      "tope": 266
     },
     {
       "id": "art_csv_92",
@@ -600,7 +600,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 245
+      "tope": 240
     },
     {
       "id": "art_csv_106",
@@ -614,7 +614,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 43
     },
     {
       "id": "art_csv_108",
@@ -890,7 +890,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_149",
@@ -911,7 +911,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_lista_153",
@@ -939,7 +939,7 @@
       "nombre": "EMETH CARAMELO LIQUIDO X 1 1/4 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_lista_157",
@@ -1120,7 +1120,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 94
     },
     {
       "id": "art_lista_180",
@@ -1225,7 +1225,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_csv_205",
@@ -1267,7 +1267,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE EN RODAJAS ESPECIAL X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_211",
@@ -1363,7 +1363,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_227",
@@ -1611,7 +1611,7 @@
       "nombre": "LOCOCO PROVENZAL X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_261",
@@ -1700,7 +1700,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_csv_271",
@@ -1888,7 +1888,7 @@
       "nombre": "MILKAUT CHEDDAR POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_298",
@@ -1956,7 +1956,7 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 17
     },
     {
       "id": "art_csv_309",
@@ -2033,7 +2033,7 @@
       "nombre": "MUNDO LANFIELD X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_320",
@@ -2082,7 +2082,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 56
     },
     {
       "id": "art_1795791682530",
@@ -2095,7 +2095,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_331",
@@ -2130,7 +2130,7 @@
       "nombre": "PAMPERO MIEL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_337",
@@ -2745,7 +2745,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 234
+      "tope": 216
     },
     {
       "id": "art_csv_435",
@@ -2771,7 +2771,7 @@
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 59
     },
     {
       "id": "art_csv_438",
