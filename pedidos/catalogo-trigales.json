@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-29T19:42:03.771Z",
+  "generado": "2026-11-30T11:00:09.657Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -216,8 +216,7 @@
       "id": "art_csv_40",
       "nombre": "BARI MERMELADA DE BATATA X 10 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_41",
@@ -238,7 +237,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 366
+      "tope": 365
     },
     {
       "id": "art_1791037599145",
@@ -401,7 +400,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_71",
@@ -636,7 +635,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 127
     },
     {
       "id": "art_1792673553644",
@@ -1330,7 +1329,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 286
+      "tope": 280
     },
     {
       "id": "art_csv_221",
@@ -1653,7 +1652,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 2
     },
     {
       "id": "art_csv_266",
@@ -1708,7 +1707,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 43
     },
     {
       "id": "art_csv_272",
@@ -1964,7 +1963,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 117
     },
     {
       "id": "art_csv_311",
@@ -2600,7 +2599,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 173
     },
     {
       "id": "art_csv_409",
@@ -2712,7 +2711,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 70
     },
     {
       "id": "art_csv_431",
@@ -3051,7 +3050,7 @@
       "nombre": "VICTORIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 41
     },
     {
       "id": "art_csv_483",
