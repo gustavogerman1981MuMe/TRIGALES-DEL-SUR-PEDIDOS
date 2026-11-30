@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T17:14:41.490Z",
+  "generado": "2026-11-30T17:44:46.798Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1439,7 +1439,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_238",
