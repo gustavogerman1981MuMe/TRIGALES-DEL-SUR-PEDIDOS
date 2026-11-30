@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T16:44:11.766Z",
+  "generado": "2026-11-30T17:14:41.490Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -386,7 +386,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_73",
@@ -481,7 +481,7 @@
       "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 10
     },
     {
       "id": "art_1790350029830",
@@ -530,7 +530,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 146
     },
     {
       "id": "art_csv_96",
@@ -883,7 +883,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 86
     },
     {
       "id": "art_csv_148",
@@ -911,7 +911,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 94
     },
     {
       "id": "art_lista_153",
@@ -1190,7 +1190,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 240
+      "tope": 228
     },
     {
       "id": "art_csv_191",
@@ -1645,7 +1645,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_267",
@@ -2040,7 +2040,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_321",
@@ -2628,7 +2628,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 181
+      "tope": 177
     },
     {
       "id": "art_1787875043846",
@@ -2656,7 +2656,7 @@
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_422",
@@ -2712,7 +2712,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 258
+      "tope": 248
     },
     {
       "id": "art_csv_431",
