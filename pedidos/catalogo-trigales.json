@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T14:26:37.735Z",
+  "generado": "2026-11-30T14:57:08.020Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -189,7 +189,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_37",
@@ -230,7 +230,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 205
+      "tope": 204
     },
     {
       "id": "art_csv_43",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 262
+      "tope": 261
     },
     {
       "id": "art_csv_92",
@@ -586,14 +586,14 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 284
+      "tope": 283
     },
     {
       "id": "art_csv_103",
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_104",
@@ -614,7 +614,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_108",
@@ -628,7 +628,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 151
     },
     {
       "id": "art_csv_111",
@@ -787,7 +787,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 157
+      "tope": 155
     },
     {
       "id": "art_csv_132",
@@ -1036,7 +1036,7 @@
       "nombre": "EMETH ESENCIA MANTECA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_lista_170",
@@ -1064,7 +1064,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_lista_174",
@@ -1078,7 +1078,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_lista_176",
@@ -1363,7 +1363,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_csv_227",
@@ -1384,7 +1384,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 169
     },
     {
       "id": "art_csv_230",
@@ -1473,7 +1473,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_1791978604769",
@@ -1508,7 +1508,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 23
     },
     {
       "id": "art_csv_247",
@@ -1611,7 +1611,7 @@
       "nombre": "LOCOCO PROVENZAL X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_261",
@@ -1624,7 +1624,7 @@
       "nombre": "LODISER ALPINO TABLETA BLANCO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_263",
@@ -1645,7 +1645,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_267",
@@ -1928,7 +1928,7 @@
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 89
     },
     {
       "id": "art_csv_305",
@@ -2593,7 +2593,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 112
     },
     {
       "id": "art_1788115971998",
@@ -2712,13 +2712,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 258
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 160
     },
     {
       "id": "art_csv_429",
