@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T14:57:08.020Z",
+  "generado": "2026-11-30T15:27:37.751Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -353,7 +353,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_64",
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 261
+      "tope": 260
     },
     {
       "id": "art_csv_92",
@@ -649,7 +649,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 40
     },
     {
       "id": "art_csv_115",
@@ -663,7 +663,7 @@
       "nombre": "DALOMO ACEITE DE OLIVA X 500 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_1789137475431",
@@ -766,7 +766,7 @@
       "nombre": "DEWEY MERMELADA DE BATATAX 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_128",
@@ -1253,7 +1253,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_210",
@@ -1439,7 +1439,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 56
     },
     {
       "id": "art_csv_238",
@@ -2296,7 +2296,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_362",
@@ -2705,7 +2705,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_430",
@@ -2878,7 +2878,7 @@
       "nombre": "TAXONERA MERMELADA DE ARANDANOS X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_453",
@@ -2891,7 +2891,7 @@
       "nombre": "TAXONERA MERMELADA DE DURAZNO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_455",
@@ -2905,7 +2905,7 @@
       "nombre": "TAXONERA MERMELADA DE FRUTILLA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_457",
