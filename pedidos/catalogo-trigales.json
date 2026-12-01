@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T18:37:43.906Z",
+  "generado": "2026-12-01T19:08:40.065Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -279,7 +279,7 @@
       "nombre": "CALSA FLOR ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_52",
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_73",
@@ -423,7 +423,7 @@
       "nombre": "CAÑUELA ACEITE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 157
+      "tope": 153
     },
     {
       "id": "art_csv_80",
@@ -504,7 +504,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 241
+      "tope": 235
     },
     {
       "id": "art_csv_92",
@@ -532,7 +532,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 125
     },
     {
       "id": "art_csv_96",
@@ -857,7 +857,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 22
     },
     {
       "id": "art_csv_143",
@@ -1150,7 +1150,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_184",
@@ -1192,7 +1192,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 217
+      "tope": 216
     },
     {
       "id": "art_csv_191",
@@ -1247,7 +1247,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_209",
@@ -1295,7 +1295,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 19
     },
     {
       "id": "art_csv_216",
@@ -1536,7 +1536,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 41
     },
     {
       "id": "art_1787598090761",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 118
     },
     {
       "id": "art_csv_267",
@@ -1673,7 +1673,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 25
     },
     {
       "id": "art_1791201550463",
@@ -1701,14 +1701,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 80
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 83
     },
     {
       "id": "art_csv_272",
@@ -2104,7 +2104,7 @@
       "nombre": "OSTRAMAR ATUN X !KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_332",
@@ -2359,7 +2359,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 43
     },
     {
       "id": "art_csv_372",
@@ -2414,7 +2414,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 16
     },
     {
       "id": "art_csv_379",
@@ -2504,7 +2504,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 9
     },
     {
       "id": "art_csv_394",
@@ -2662,7 +2662,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 258
+      "tope": 234
     },
     {
       "id": "art_csv_423",
@@ -2758,8 +2758,7 @@
       "id": "art_1794236851714",
       "nombre": "SILVIA QUESO PROVOLONE",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 9
+      "hay": false
     },
     {
       "id": "art_csv_436",
