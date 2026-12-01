@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T16:05:13.608Z",
+  "generado": "2026-12-01T16:35:43.625Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -17,7 +17,7 @@
       "nombre": "AGUILA BOMBON SEMI/AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 64
     },
     {
       "id": "art_csv_11",
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_73",
@@ -532,7 +532,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 135
+      "tope": 134
     },
     {
       "id": "art_csv_96",
@@ -719,7 +719,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 239
+      "tope": 238
     },
     {
       "id": "art_lista_121",
@@ -1434,7 +1434,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 63
     },
     {
       "id": "art_csv_237",
@@ -2594,7 +2594,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_1788115971998",
@@ -2698,21 +2698,21 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 188
     },
     {
       "id": "art_csv_428",
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 55
     },
     {
       "id": "art_csv_430",
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 220
+      "tope": 160
     },
     {
       "id": "art_csv_431",
