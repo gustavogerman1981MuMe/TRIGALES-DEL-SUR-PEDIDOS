@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T13:02:20.632Z",
+  "generado": "2026-12-01T13:32:50.339Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -149,7 +149,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 160
     },
     {
       "id": "art_csv_29",
@@ -232,14 +232,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 202
+      "tope": 199
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 361
+      "tope": 359
     },
     {
       "id": "art_1791037599145",
@@ -356,7 +356,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 287
+      "tope": 284
     },
     {
       "id": "art_csv_64",
@@ -505,7 +505,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 259
+      "tope": 258
     },
     {
       "id": "art_csv_92",
@@ -617,7 +617,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_108",
@@ -824,7 +824,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 128
     },
     {
       "id": "art_csv_137",
@@ -893,7 +893,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 17
     },
     {
       "id": "art_csv_149",
@@ -1207,7 +1207,7 @@
       "nombre": "GELBRIX JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 50
     },
     {
       "id": "art_csv_197",
@@ -1242,7 +1242,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS EN ACEITE X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_1789385062556",
@@ -1366,7 +1366,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 38
     },
     {
       "id": "art_csv_227",
@@ -1442,7 +1442,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 52
     },
     {
       "id": "art_csv_238",
@@ -1627,8 +1627,7 @@
       "id": "art_csv_262",
       "nombre": "LODISER ALPINO TABLETA BLANCO X 0,500 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_263",
@@ -1642,7 +1641,7 @@
       "nombre": "LODISER ALPINO TABLETA SEMIAMARGO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 98
     },
     {
       "id": "art_csv_265",
@@ -1899,7 +1898,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_299",
@@ -1967,7 +1966,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 112
     },
     {
       "id": "art_csv_311",
@@ -1981,7 +1980,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_1793900943515",
@@ -2100,7 +2099,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_331",
@@ -2521,7 +2520,7 @@
       "nombre": "PASAS DE UVA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_1787492078727",
@@ -2596,7 +2595,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 111
     },
     {
       "id": "art_1788115971998",
@@ -2610,14 +2609,14 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 111
     },
     {
       "id": "art_csv_410",
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 92
     },
     {
       "id": "art_csv_411",
@@ -2631,21 +2630,20 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 177
+      "tope": 168
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_1787874894968",
       "nombre": "REGITECA GRASA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_1787874876231",
@@ -2715,7 +2713,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 222
+      "tope": 220
     },
     {
       "id": "art_csv_431",
@@ -2783,7 +2781,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 106
     },
     {
       "id": "art_csv_439",
@@ -2971,14 +2969,14 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_470",
       "nombre": "UAILE AZUCAR IMPALPABLE X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 31
     },
     {
       "id": "art_csv_471",
@@ -2992,7 +2990,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 21
     },
     {
       "id": "art_csv_461",
