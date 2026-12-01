@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T15:34:50.649Z",
+  "generado": "2026-12-01T16:05:13.608Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -198,7 +198,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_38",
@@ -504,7 +504,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 251
+      "tope": 241
     },
     {
       "id": "art_csv_92",
@@ -532,7 +532,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 135
     },
     {
       "id": "art_csv_96",
@@ -595,14 +595,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 77
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 230
+      "tope": 229
     },
     {
       "id": "art_csv_106",
@@ -623,14 +623,14 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 106
+      "tope": 104
     },
     {
       "id": "art_csv_109",
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 151
+      "tope": 150
     },
     {
       "id": "art_csv_111",
@@ -651,7 +651,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 30
     },
     {
       "id": "art_csv_115",
@@ -726,7 +726,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 375
+      "tope": 371
     },
     {
       "id": "art_1792190950457",
@@ -885,7 +885,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_csv_148",
@@ -1038,14 +1038,14 @@
       "nombre": "EMETH ESENCIA MANTECA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 102
     },
     {
       "id": "art_lista_170",
       "nombre": "EMETH ESENCIA NARANJA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 117
     },
     {
       "id": "art_lista_171",
@@ -1080,7 +1080,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_lista_176",
@@ -1241,7 +1241,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS EN ACEITE X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_1789385062556",
@@ -1324,7 +1324,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 298
+      "tope": 290
     },
     {
       "id": "art_csv_219",
@@ -1393,7 +1393,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_231",
@@ -1537,7 +1537,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 43
     },
     {
       "id": "art_1787598090761",
@@ -1572,7 +1572,7 @@
       "nombre": "LOCOCO AJI MOLIDO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_256",
@@ -1586,7 +1586,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_csv_253",
@@ -1600,7 +1600,7 @@
       "nombre": "LOCOCO PIMENTON X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_259",
@@ -1647,7 +1647,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 153
+      "tope": 147
     },
     {
       "id": "art_csv_267",
@@ -1702,7 +1702,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 87
     },
     {
       "id": "art_csv_271",
@@ -1890,7 +1890,7 @@
       "nombre": "MILKAUT CHEDDAR POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 1
     },
     {
       "id": "art_csv_298",
@@ -1904,7 +1904,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_300",
@@ -1958,14 +1958,14 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_309",
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_csv_311",
@@ -2077,7 +2077,7 @@
       "nombre": "NATURA MAYONESA X 2.755 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 40
     },
     {
       "id": "art_csv_329",
@@ -2091,7 +2091,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_330",
@@ -2519,7 +2519,7 @@
       "nombre": "PASAS DE UVA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_1787492078727",
@@ -2663,7 +2663,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 263
     },
     {
       "id": "art_csv_423",
@@ -2780,7 +2780,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 102
     },
     {
       "id": "art_csv_439",
@@ -3059,7 +3059,7 @@
       "nombre": "VINAGRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 4
     }
   ],
   "ofertas": [
