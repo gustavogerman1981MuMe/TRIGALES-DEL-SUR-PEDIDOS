@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T16:35:43.625Z",
+  "generado": "2026-12-01T17:06:13.613Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -191,7 +191,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_37",
@@ -789,7 +789,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 125
+      "tope": 124
     },
     {
       "id": "art_csv_132",
@@ -920,7 +920,7 @@
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_lista_154",
@@ -1386,7 +1386,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 166
+      "tope": 165
     },
     {
       "id": "art_csv_230",
@@ -1448,7 +1448,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_239",
@@ -1709,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 84
     },
     {
       "id": "art_csv_272",
@@ -1979,7 +1979,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_1793900943515",
@@ -2360,7 +2360,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_372",
@@ -2505,7 +2505,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_394",
@@ -2615,7 +2615,7 @@
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 90
     },
     {
       "id": "art_csv_411",
@@ -2663,7 +2663,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 263
+      "tope": 261
     },
     {
       "id": "art_csv_423",
