@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T18:07:13.919Z",
+  "generado": "2026-12-01T18:37:43.906Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -532,7 +532,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 132
     },
     {
       "id": "art_csv_96",
@@ -1295,7 +1295,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_216",
@@ -1447,7 +1447,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_239",
@@ -1646,7 +1646,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 143
     },
     {
       "id": "art_csv_267",
@@ -2614,7 +2614,7 @@
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 85
     },
     {
       "id": "art_csv_411",
@@ -2648,7 +2648,7 @@
       "nombre": "REGITECA GRASA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_1788967922508",
@@ -2662,7 +2662,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 261
+      "tope": 258
     },
     {
       "id": "art_csv_423",
