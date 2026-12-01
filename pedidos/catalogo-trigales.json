@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-30T19:46:46.787Z",
+  "generado": "2026-12-01T11:00:20.635Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -297,7 +297,8 @@
       "id": "art_csv_55",
       "nombre": "CALSA GARCIA RICOTA X 3 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 5
     },
     {
       "id": "art_csv_57",
@@ -353,14 +354,14 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 299
     },
     {
       "id": "art_csv_64",
       "nombre": "CALSA MAX FN X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 7
     },
     {
       "id": "art_csv_65",
@@ -386,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 21
     },
     {
       "id": "art_csv_73",
@@ -883,7 +884,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 85
     },
     {
       "id": "art_csv_148",
@@ -1190,7 +1191,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 228
+      "tope": 227
     },
     {
       "id": "art_csv_191",
@@ -1225,7 +1226,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_205",
@@ -1700,7 +1701,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 54
     },
     {
       "id": "art_csv_271",
@@ -1902,7 +1903,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_300",
@@ -3081,7 +3082,7 @@
       "texto": "",
       "hasta": "2026-11-30",
       "hay": true,
-      "vencida": false
+      "vencida": true
     },
     {
       "articuloId": "art_1789137475431",
@@ -3091,17 +3092,7 @@
       "texto": "",
       "hasta": "2026-11-30",
       "hay": false,
-      "vencida": false
+      "vencida": true
     }
-  ],
-  "oferta": {
-    "articuloId": "art_csv_75",
-    "nombre": "CAMPOS LARGOS ACEITE X 4 LITROS",
-    "precio": 9850,
-    "desdeCuantos": 1,
-    "texto": "",
-    "hasta": "2026-11-30",
-    "hay": true,
-    "vencida": false
-  }
+  ]
 }
