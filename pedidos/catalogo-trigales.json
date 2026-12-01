@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T12:31:50.641Z",
+  "generado": "2026-12-01T13:02:20.632Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -149,20 +149,21 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 164
+      "tope": 163
     },
     {
       "id": "art_csv_29",
       "nombre": "AZUCAR COMUN X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 63
     },
     {
       "id": "art_csv_30",
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 10
     },
     {
       "id": "art_csv_33",
@@ -299,7 +300,7 @@
       "nombre": "CALSA GARCIA RICOTA X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 2
     },
     {
       "id": "art_csv_57",
@@ -388,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_73",
@@ -525,7 +526,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 361
+      "tope": 356
     },
     {
       "id": "art_csv_95",
@@ -726,7 +727,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 378
+      "tope": 376
     },
     {
       "id": "art_1792190950457",
@@ -789,7 +790,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 155
+      "tope": 125
     },
     {
       "id": "art_csv_132",
@@ -1038,7 +1039,7 @@
       "nombre": "EMETH ESENCIA MANTECA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 103
     },
     {
       "id": "art_lista_170",
@@ -1052,7 +1053,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_lista_172",
@@ -1386,14 +1387,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 167
+      "tope": 166
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_231",
@@ -1496,7 +1497,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 15
     },
     {
       "id": "art_csv_245",
@@ -1641,7 +1642,7 @@
       "nombre": "LODISER ALPINO TABLETA SEMIAMARGO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 99
     },
     {
       "id": "art_csv_265",
@@ -1703,7 +1704,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 96
     },
     {
       "id": "art_csv_271",
@@ -2057,7 +2058,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 67
     },
     {
       "id": "art_csv_324",
@@ -2099,7 +2100,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_331",
@@ -2602,7 +2603,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 173
+      "tope": 168
     },
     {
       "id": "art_csv_409",
