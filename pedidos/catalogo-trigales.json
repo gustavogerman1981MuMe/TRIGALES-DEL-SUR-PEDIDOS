@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T12:01:20.628Z",
+  "generado": "2026-12-01T12:31:50.641Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -24,7 +24,7 @@
       "nombre": "AGUILA COBERTURA BLANCA X 1 KG CAJA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 22
     },
     {
       "id": "art_csv_112",
@@ -38,14 +38,14 @@
       "nombre": "AGUILA DROPS BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 5
     },
     {
       "id": "art_csv_8",
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 37
     },
     {
       "id": "art_csv_6",
@@ -348,7 +348,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 112
     },
     {
       "id": "art_csv_63",
@@ -525,14 +525,14 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 362
+      "tope": 361
     },
     {
       "id": "art_csv_95",
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 142
     },
     {
       "id": "art_csv_96",
@@ -719,7 +719,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 244
+      "tope": 240
     },
     {
       "id": "art_lista_121",
@@ -768,14 +768,14 @@
       "nombre": "DEWEY MERMELADA DE BATATAX 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_128",
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 173
     },
     {
       "id": "art_csv_129",
@@ -1080,7 +1080,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_lista_176",
@@ -1094,7 +1094,7 @@
       "nombre": "EMETH GLUCOSA X 6 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_lista_177",
@@ -1136,7 +1136,7 @@
       "nombre": "EMETH POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_csv_182",
@@ -1227,7 +1227,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 50
     },
     {
       "id": "art_csv_205",
@@ -1475,7 +1475,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_1791978604769",
@@ -1648,14 +1648,14 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 156
+      "tope": 154
     },
     {
       "id": "art_csv_267",
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_266",
@@ -1703,21 +1703,21 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 97
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 90
     },
     {
       "id": "art_csv_272",
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 19
     },
     {
       "id": "art_csv_273",
@@ -1905,14 +1905,14 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_300",
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 18
     },
     {
       "id": "art_1792431165931",
@@ -1966,7 +1966,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_csv_311",
@@ -2043,7 +2043,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_321",
@@ -2071,14 +2071,14 @@
       "nombre": "NATURA ACEITE DE GIRASOL X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_327",
       "nombre": "NATURA MAYONESA X 2.755 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_329",
@@ -2313,7 +2313,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 35
     },
     {
       "id": "art_csv_365",
@@ -2354,8 +2354,7 @@
       "id": "art_1788455390007",
       "nombre": "PAPELERA BOLSAS DE ARRANQUE 60X90",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 6
+      "hay": false
     },
     {
       "id": "art_csv_370",
@@ -2556,7 +2555,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 101
     },
     {
       "id": "art_1793189392458",
@@ -3055,7 +3054,7 @@
       "nombre": "VICTORIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_483",
