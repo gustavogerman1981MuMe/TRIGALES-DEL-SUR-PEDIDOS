@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T17:06:13.613Z",
+  "generado": "2026-12-01T17:36:43.914Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -87,7 +87,7 @@
       "nombre": "AGUILA/ARCOR SNACK  BON O BON X 800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_14",
@@ -497,7 +497,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 900 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 7
     },
     {
       "id": "art_csv_90",
@@ -602,7 +602,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 229
+      "tope": 228
     },
     {
       "id": "art_csv_106",
@@ -1080,7 +1080,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_lista_176",
@@ -1296,7 +1296,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_216",
@@ -1386,7 +1386,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 165
+      "tope": 163
     },
     {
       "id": "art_csv_230",
@@ -2042,7 +2042,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_321",
@@ -2567,14 +2567,14 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN CHOCOLATE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 6
     },
     {
       "id": "art_csv_406",
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 17
     },
     {
       "id": "art_csv_407",
