@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T11:00:20.635Z",
+  "generado": "2026-12-01T11:30:50.340Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_csv_9",
@@ -244,7 +244,7 @@
       "nombre": "BOLSA ARPILLERA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 8
     },
     {
       "id": "art_1790942045002",
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 299
+      "tope": 289
     },
     {
       "id": "art_csv_64",
@@ -601,7 +601,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 240
+      "tope": 230
     },
     {
       "id": "art_csv_106",
@@ -615,7 +615,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_108",
@@ -746,14 +746,14 @@
       "nombre": "DEWEY AZUCAR IMPALPABLE HOLRAY X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_124",
       "nombre": "DEWEY AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 98
     },
     {
       "id": "art_csv_127",
@@ -767,7 +767,7 @@
       "nombre": "DEWEY MERMELADA DE BATATAX 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_128",
@@ -781,7 +781,7 @@
       "nombre": "DEWEY POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_130",
@@ -1010,7 +1010,7 @@
       "nombre": "EMETH ESENCIA COCO X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 169
+      "tope": 168
     },
     {
       "id": "art_lista_166",
@@ -1079,7 +1079,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_lista_176",
@@ -1330,7 +1330,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 277
+      "tope": 267
     },
     {
       "id": "art_csv_221",
@@ -1736,7 +1736,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 17
     },
     {
       "id": "art_csv_276",
@@ -1757,7 +1757,7 @@
       "nombre": "MAYANA CACAO AMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 47
     },
     {
       "id": "art_1794319498990",
@@ -1971,14 +1971,14 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_1793900943515",
@@ -2125,7 +2125,7 @@
       "nombre": "PAMPERO MIEL 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_335",
@@ -2615,7 +2615,7 @@
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 96
     },
     {
       "id": "art_csv_411",
@@ -2713,14 +2713,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 248
+      "tope": 228
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 155
     },
     {
       "id": "art_csv_429",
