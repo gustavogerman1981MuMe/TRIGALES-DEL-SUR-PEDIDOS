@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T11:30:50.340Z",
+  "generado": "2026-12-01T12:01:20.628Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -134,7 +134,8 @@
       "id": "art_1789125724382",
       "nombre": "ARRAYANES RELLENO SABOR DULCE DE LECHE X 10 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 20
     },
     {
       "id": "art_1791553005726",
@@ -148,7 +149,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 166
+      "tope": 164
     },
     {
       "id": "art_csv_29",
@@ -354,7 +355,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 289
+      "tope": 287
     },
     {
       "id": "art_csv_64",
@@ -531,7 +532,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 146
+      "tope": 144
     },
     {
       "id": "art_csv_96",
@@ -704,7 +705,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 601
+      "tope": 599
     },
     {
       "id": "art_lista_119",
@@ -718,7 +719,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 247
+      "tope": 244
     },
     {
       "id": "art_lista_121",
@@ -1528,7 +1529,8 @@
       "id": "art_1789125659132",
       "nombre": "LEITE DULCE DE LECHE X 10KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 30
     },
     {
       "id": "art_csv_249",
@@ -1646,14 +1648,14 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 156
     },
     {
       "id": "art_csv_267",
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 20
     },
     {
       "id": "art_csv_266",
@@ -1673,7 +1675,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 27
     },
     {
       "id": "art_1791201550463",
@@ -2713,7 +2715,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 228
+      "tope": 222
     },
     {
       "id": "art_csv_431",
@@ -3071,7 +3073,7 @@
       "desdeCuantos": 5,
       "texto": "LLEVANDO 5 UNIDADES O MAS",
       "hasta": "2026-11-15",
-      "hay": false,
+      "hay": true,
       "vencida": true
     },
     {
