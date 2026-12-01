@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T14:33:50.629Z",
+  "generado": "2026-12-01T15:04:20.377Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -100,7 +100,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 10
     },
     {
       "id": "art_csv_17",
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_73",
@@ -429,8 +429,7 @@
       "id": "art_csv_80",
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 4
+      "hay": true
     },
     {
       "id": "art_csv_81",
@@ -797,7 +796,7 @@
       "nombre": "DOBLE VIA SAL GRUESA LAVADA Y SECA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 12
     },
     {
       "id": "art_csv_133",
@@ -858,7 +857,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 50
     },
     {
       "id": "art_csv_143",
@@ -1179,7 +1178,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 82
     },
     {
       "id": "art_csv_188",
@@ -1283,7 +1282,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_215",
@@ -1476,7 +1475,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_1791978604769",
@@ -1703,14 +1702,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 91
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 86
     },
     {
       "id": "art_csv_272",
@@ -1979,7 +1978,8 @@
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 11
     },
     {
       "id": "art_1793900943515",
@@ -2091,7 +2091,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 45
     },
     {
       "id": "art_csv_330",
@@ -2780,7 +2780,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 106
+      "tope": 105
     },
     {
       "id": "art_csv_439",
