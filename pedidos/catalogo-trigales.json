@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T14:03:20.648Z",
+  "generado": "2026-12-01T14:33:50.629Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -184,7 +184,7 @@
       "nombre": "BARI CEREZA X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 128
+      "tope": 126
     },
     {
       "id": "art_csv_36",
@@ -232,7 +232,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 198
     },
     {
       "id": "art_csv_43",
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 18
     },
     {
       "id": "art_csv_73",
@@ -526,7 +526,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 356
+      "tope": 355
     },
     {
       "id": "art_csv_95",
@@ -617,7 +617,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_108",
@@ -645,14 +645,14 @@
       "nombre": "COCO RALLADO M X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 40
     },
     {
       "id": "art_csv_113",
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 34
     },
     {
       "id": "art_csv_115",
@@ -727,7 +727,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 376
+      "tope": 375
     },
     {
       "id": "art_1792190950457",
@@ -776,7 +776,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 173
+      "tope": 172
     },
     {
       "id": "art_csv_129",
@@ -837,7 +837,7 @@
       "nombre": "EGRAMAR GRASA CRISTALINA SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 32
     },
     {
       "id": "art_csv_139",
@@ -886,7 +886,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 81
     },
     {
       "id": "art_csv_148",
@@ -1193,7 +1193,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 227
+      "tope": 226
     },
     {
       "id": "art_csv_191",
@@ -1531,7 +1531,7 @@
       "nombre": "LEITE DULCE DE LECHE X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 10
     },
     {
       "id": "art_csv_249",
@@ -1648,7 +1648,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 154
+      "tope": 153
     },
     {
       "id": "art_csv_267",
@@ -1703,7 +1703,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_csv_271",
@@ -1966,7 +1966,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 111
     },
     {
       "id": "art_csv_311",
@@ -2042,7 +2042,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_321",
@@ -2975,7 +2975,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 29
     },
     {
       "id": "art_csv_471",
