@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T13:00:30.018Z",
+  "generado": "2026-12-02T13:30:59.731Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -99,7 +99,8 @@
       "id": "art_csv_15",
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
-      "hay": true
+      "hay": true,
+      "tope": 45
     },
     {
       "id": "art_csv_17",
@@ -305,7 +306,7 @@
       "nombre": "CALSA KOLAROMA CHOCOLATE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_58",
@@ -502,7 +503,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 227
+      "tope": 226
     },
     {
       "id": "art_csv_92",
@@ -614,7 +615,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_108",
@@ -1001,7 +1002,7 @@
       "nombre": "EMETH ESENCIA BANANA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_lista_165",
@@ -1021,7 +1022,7 @@
       "nombre": "EMETH ESENCIA LIMON X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_lista_168",
@@ -1042,7 +1043,7 @@
       "nombre": "EMETH ESENCIA NARANJA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 117
+      "tope": 116
     },
     {
       "id": "art_lista_171",
@@ -1382,7 +1383,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 250
+      "tope": 249
     },
     {
       "id": "art_csv_230",
@@ -1699,7 +1700,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 70
     },
     {
       "id": "art_csv_271",
@@ -1720,14 +1721,14 @@
       "nombre": "MASTER BAKERY BIZCOCHUELO CHOCOLATE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_274",
       "nombre": "MASTER BAKERY BIZCOCHUELO VAINILLA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_275",
@@ -1963,7 +1964,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 107
     },
     {
       "id": "art_csv_311",
@@ -2054,7 +2055,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 65
     },
     {
       "id": "art_csv_324",
@@ -2581,6 +2582,12 @@
       "hay": false
     },
     {
+      "id": "art_1796216582025",
+      "nombre": "PURATOS TEGRAL PANETTONE X 10 KG",
+      "familia": "GENERAL",
+      "hay": false
+    },
+    {
       "id": "art_1787488935989",
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
@@ -2710,14 +2717,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 149
+      "tope": 158
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 117
     },
     {
       "id": "art_csv_429",
@@ -2745,7 +2752,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 204
+      "tope": 198
     },
     {
       "id": "art_csv_435",
