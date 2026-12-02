@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T19:39:40.062Z",
+  "generado": "2026-12-02T11:29:00.010Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 8
     },
     {
       "id": "art_csv_73",
@@ -403,7 +403,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_71",
@@ -436,7 +436,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 51
     },
     {
       "id": "art_csv_83",
@@ -450,7 +450,7 @@
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 78
     },
     {
       "id": "art_csv_84",
@@ -504,7 +504,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 235
+      "tope": 233
     },
     {
       "id": "art_csv_92",
@@ -616,7 +616,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 32
     },
     {
       "id": "art_csv_108",
@@ -726,7 +726,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 371
+      "tope": 367
     },
     {
       "id": "art_1792190950457",
@@ -767,8 +767,7 @@
       "id": "art_csv_125",
       "nombre": "DEWEY MERMELADA DE BATATAX 10KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_csv_128",
@@ -857,7 +856,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 18
     },
     {
       "id": "art_csv_143",
@@ -1281,7 +1280,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 8
     },
     {
       "id": "art_csv_215",
@@ -1295,7 +1294,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 17
     },
     {
       "id": "art_csv_216",
@@ -1378,21 +1377,21 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 34
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 160
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_231",
@@ -1488,7 +1487,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 26
     },
     {
       "id": "art_csv_244",
@@ -1701,7 +1700,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 77
     },
     {
       "id": "art_csv_271",
@@ -1929,7 +1928,7 @@
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_305",
@@ -2697,7 +2696,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 188
+      "tope": 187
     },
     {
       "id": "art_csv_428",
