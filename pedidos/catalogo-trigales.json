@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T17:35:46.928Z",
+  "generado": "2026-12-02T18:06:13.966Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -662,7 +662,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_115",
@@ -1118,7 +1118,7 @@
       "nombre": "EMETH JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 85
     },
     {
       "id": "art_csv_206",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 108
     },
     {
       "id": "art_csv_267",
@@ -1725,7 +1725,7 @@
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 14
     },
     {
       "id": "art_csv_273",
