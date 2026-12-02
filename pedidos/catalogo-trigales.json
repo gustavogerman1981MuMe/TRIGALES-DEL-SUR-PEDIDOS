@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T19:07:13.971Z",
+  "generado": "2026-12-02T19:37:43.967Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1961,7 +1961,7 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO DOYPACK X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_308",
@@ -2044,7 +2044,7 @@
       "nombre": "MUNDO LANFIELD X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_320",
@@ -2755,7 +2755,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 42
     },
     {
       "id": "art_1787508781215",
