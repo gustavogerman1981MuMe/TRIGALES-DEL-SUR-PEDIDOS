@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T16:34:47.222Z",
+  "generado": "2026-12-02T17:05:16.919Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 232
+      "tope": 224
     },
     {
       "id": "art_csv_64",
@@ -429,6 +429,12 @@
       "familia": "GENERAL",
       "hay": true,
       "tope": 153
+    },
+    {
+      "id": "art_csv_79",
+      "nombre": "CARLETI CEREZA X 3100 GR",
+      "familia": "GENERAL",
+      "hay": false
     },
     {
       "id": "art_csv_80",
@@ -1705,14 +1711,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 43
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 78
     },
     {
       "id": "art_csv_272",
