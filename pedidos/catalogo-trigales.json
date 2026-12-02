@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T12:30:00.022Z",
+  "generado": "2026-12-02T13:00:30.018Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -231,14 +231,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 198
+      "tope": 196
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 351
+      "tope": 349
     },
     {
       "id": "art_1791037599145",
@@ -298,8 +298,7 @@
       "id": "art_csv_55",
       "nombre": "CALSA GARCIA RICOTA X 3 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_csv_57",
@@ -348,14 +347,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 258
+      "tope": 238
     },
     {
       "id": "art_csv_64",
@@ -388,7 +387,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 100
     },
     {
       "id": "art_csv_73",
@@ -475,14 +474,14 @@
       "nombre": "CAYFAR MERMELADA DE BATATA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 79
     },
     {
       "id": "art_csv_88",
       "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_1790350029830",
@@ -496,7 +495,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 5
     },
     {
       "id": "art_csv_90",
@@ -1106,7 +1105,7 @@
       "nombre": "EMETH JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_csv_206",
@@ -1376,28 +1375,28 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 130
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 250
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 21
     },
     {
       "id": "art_csv_231",
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 21
     },
     {
       "id": "art_csv_232",
@@ -1417,7 +1416,8 @@
       "id": "art_csv_234",
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 16
     },
     {
       "id": "art_csv_235",
@@ -1472,7 +1472,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 40
     },
     {
       "id": "art_1791978604769",
@@ -1507,14 +1507,14 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 83
     },
     {
       "id": "art_csv_247",
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHOCOLATE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 114
     },
     {
       "id": "art_csv_248",
@@ -1699,7 +1699,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_csv_271",
@@ -2627,7 +2627,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 158
     },
     {
       "id": "art_1787875043846",
@@ -2710,7 +2710,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 151
+      "tope": 149
     },
     {
       "id": "art_csv_431",
