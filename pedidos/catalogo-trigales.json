@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T11:29:00.010Z",
+  "generado": "2026-12-02T11:59:30.010Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 357
+      "tope": 351
     },
     {
       "id": "art_1791037599145",
@@ -349,14 +349,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 89
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 282
+      "tope": 278
     },
     {
       "id": "art_csv_64",
@@ -389,7 +389,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 104
     },
     {
       "id": "art_csv_73",
@@ -403,7 +403,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 43
     },
     {
       "id": "art_csv_71",
@@ -483,7 +483,7 @@
       "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 11
     },
     {
       "id": "art_1790350029830",
@@ -494,7 +494,7 @@
     },
     {
       "id": "art_csv_89",
-      "nombre": "CAYFAR TOMATE BOTELLA X 900 GR",
+      "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
       "tope": 7
@@ -504,7 +504,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 233
+      "tope": 229
     },
     {
       "id": "art_csv_92",
@@ -525,14 +525,14 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 355
+      "tope": 354
     },
     {
       "id": "art_csv_95",
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 125
+      "tope": 120
     },
     {
       "id": "art_csv_96",
@@ -761,7 +761,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 54
     },
     {
       "id": "art_csv_125",
@@ -788,7 +788,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 123
     },
     {
       "id": "art_csv_132",
@@ -947,7 +947,7 @@
       "nombre": "EMETH COLORANTE AMARILLO X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_lista_158",
@@ -1079,7 +1079,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_lista_176",
@@ -1149,7 +1149,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_184",
@@ -1329,14 +1329,14 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 263
+      "tope": 243
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 465
+      "tope": 449
     },
     {
       "id": "art_csv_222",
@@ -1349,7 +1349,7 @@
       "nombre": "LAGOMARSINO PREMEZCLA PAN DE VIENA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 19
     },
     {
       "id": "art_csv_224",
@@ -1412,7 +1412,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 4,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_234",
@@ -1921,7 +1921,8 @@
       "id": "art_1792431406127",
       "nombre": "MILKAUT HELADO SOFT MILK AMERICANA X 1L",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 12
     },
     {
       "id": "art_1793192657927",
@@ -1956,14 +1957,14 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 46
     },
     {
       "id": "art_csv_309",
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 110
+      "tope": 109
     },
     {
       "id": "art_csv_311",
@@ -2040,7 +2041,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 22
     },
     {
       "id": "art_csv_321",
@@ -2082,7 +2083,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 205
+      "tope": 204
     },
     {
       "id": "art_1795791682530",
@@ -2510,7 +2511,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_393",
@@ -2717,7 +2718,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 154
+      "tope": 119
     },
     {
       "id": "art_csv_429",
@@ -2943,8 +2944,7 @@
       "id": "art_1795776857085",
       "nombre": "UAILE ANIS EN GRANO X 25 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 25
+      "hay": false
     },
     {
       "id": "art_1795776728365",
