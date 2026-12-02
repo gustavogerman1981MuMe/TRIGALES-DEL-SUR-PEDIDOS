@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-02T13:30:59.731Z",
+  "generado": "2026-12-02T14:01:47.220Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_6",
@@ -177,7 +177,7 @@
       "nombre": "BALLINA PASTA CUBRE TORTA F H X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_35",
@@ -191,7 +191,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 14
     },
     {
       "id": "art_csv_37",
@@ -475,14 +475,14 @@
       "nombre": "CAYFAR MERMELADA DE BATATA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 119
     },
     {
       "id": "art_csv_88",
       "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 70
     },
     {
       "id": "art_1790350029830",
@@ -496,7 +496,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 805
     },
     {
       "id": "art_csv_90",
@@ -601,7 +601,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 218
+      "tope": 215
     },
     {
       "id": "art_csv_106",
@@ -615,7 +615,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_108",
@@ -897,7 +897,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_lista_151",
@@ -1390,7 +1390,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_231",
@@ -1970,15 +1970,14 @@
       "id": "art_csv_311",
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": true
     },
     {
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1793900943515",
