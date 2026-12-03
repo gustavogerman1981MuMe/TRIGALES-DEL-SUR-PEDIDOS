@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T13:29:08.396Z",
+  "generado": "2026-12-03T13:59:38.108Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 343
+      "tope": 340
     },
     {
       "id": "art_1791037599145",
@@ -447,7 +447,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_83",
@@ -487,7 +487,7 @@
       "nombre": "CAYFAR MERMELADA DE BATATA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_csv_88",
@@ -737,7 +737,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 367
+      "tope": 363
     },
     {
       "id": "art_1792190950457",
@@ -860,7 +860,7 @@
       "nombre": "EGRAMAR MARGARINA MASA ORO SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 43
     },
     {
       "id": "art_csv_142",
@@ -1132,7 +1132,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 90
     },
     {
       "id": "art_lista_180",
@@ -1264,7 +1264,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_210",
@@ -1340,7 +1340,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 240
+      "tope": 233
     },
     {
       "id": "art_csv_221",
@@ -1395,7 +1395,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 216
+      "tope": 215
     },
     {
       "id": "art_csv_230",
@@ -1484,7 +1484,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_1791978604769",
@@ -1683,7 +1683,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 23
     },
     {
       "id": "art_1791201550463",
@@ -1711,7 +1711,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 31
     },
     {
       "id": "art_csv_271",
@@ -1940,7 +1940,7 @@
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 50
     },
     {
       "id": "art_csv_305",
@@ -1995,7 +1995,7 @@
       "nombre": "MORANDO ACEITUNA EN RODAJA X 0.800 KGS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_312",
@@ -2609,7 +2609,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 110
+      "tope": 109
     },
     {
       "id": "art_1788115971998",
@@ -2644,7 +2644,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 150
+      "tope": 146
     },
     {
       "id": "art_1787875043846",
@@ -2678,7 +2678,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 232
+      "tope": 230
     },
     {
       "id": "art_csv_423",
@@ -2727,14 +2727,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 135
+      "tope": 128
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 94
     },
     {
       "id": "art_csv_429",
@@ -2762,7 +2762,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 156
+      "tope": 192
     },
     {
       "id": "art_csv_435",
@@ -2794,7 +2794,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 102
+      "tope": 101
     },
     {
       "id": "art_csv_439",
