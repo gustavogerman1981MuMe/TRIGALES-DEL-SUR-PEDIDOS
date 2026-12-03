@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T11:27:08.387Z",
+  "generado": "2026-12-03T11:57:38.396Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -238,14 +238,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 194
+      "tope": 144
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 347
+      "tope": 346
     },
     {
       "id": "art_1791037599145",
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 81
     },
     {
       "id": "art_csv_63",
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_73",
@@ -508,7 +508,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 799
+      "tope": 798
     },
     {
       "id": "art_csv_90",
@@ -1718,7 +1718,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 71
     },
     {
       "id": "art_csv_272",
@@ -2065,7 +2065,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 52
     },
     {
       "id": "art_csv_324",
@@ -2093,7 +2093,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 202
+      "tope": 201
     },
     {
       "id": "art_1795791682530",
@@ -2535,7 +2535,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 66
     },
     {
       "id": "art_csv_399",
@@ -3065,7 +3065,7 @@
       "nombre": "VICTORIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_483",
