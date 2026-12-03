@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T12:58:38.396Z",
+  "generado": "2026-12-03T13:29:08.396Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -169,7 +169,7 @@
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_33",
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 74
     },
     {
       "id": "art_csv_73",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 34
     },
     {
       "id": "art_csv_71",
@@ -494,7 +494,7 @@
       "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 67
     },
     {
       "id": "art_1790350029830",
@@ -1395,7 +1395,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 218
+      "tope": 216
     },
     {
       "id": "art_csv_230",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 88
     },
     {
       "id": "art_csv_267",
@@ -1718,14 +1718,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 62
     },
     {
       "id": "art_csv_272",
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_273",
@@ -1767,7 +1767,7 @@
       "nombre": "MAYANA CACAO AMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_1794319498990",
@@ -1975,7 +1975,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_csv_311",
@@ -2563,7 +2563,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 98
     },
     {
       "id": "art_1793189392458",
@@ -2762,7 +2762,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 192
+      "tope": 156
     },
     {
       "id": "art_csv_435",
@@ -2787,7 +2787,7 @@
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 52
     },
     {
       "id": "art_csv_438",
@@ -3002,7 +3002,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_461",
