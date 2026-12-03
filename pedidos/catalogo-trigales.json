@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T17:33:05.825Z",
+  "generado": "2026-12-03T18:03:35.520Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -731,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 225
+      "tope": 217
     },
     {
       "id": "art_lista_121",
@@ -1292,7 +1292,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_215",
@@ -1712,7 +1712,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 21
     },
     {
       "id": "art_csv_271",
@@ -2064,7 +2064,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 48
     },
     {
       "id": "art_csv_324",
