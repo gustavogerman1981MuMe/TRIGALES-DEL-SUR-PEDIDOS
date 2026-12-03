@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T16:32:05.812Z",
+  "generado": "2026-12-03T17:02:35.814Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -141,7 +141,7 @@
       "nombre": "ARRAYANES RELLENO SABOR DULCE DE LECHE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_1791553005726",
@@ -238,14 +238,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 140
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 340
+      "tope": 339
     },
     {
       "id": "art_1791037599145",
@@ -1396,7 +1396,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 211
+      "tope": 210
     },
     {
       "id": "art_csv_230",
@@ -1410,7 +1410,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 16
     },
     {
       "id": "art_csv_232",
@@ -1451,7 +1451,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_238",
@@ -1657,7 +1657,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 70
     },
     {
       "id": "art_csv_267",
@@ -1899,8 +1899,7 @@
       "id": "art_csv_297",
       "nombre": "MILKAUT CHEDDAR POUCH X 3.5 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_298",
@@ -1933,8 +1932,7 @@
       "id": "art_1792431406127",
       "nombre": "MILKAUT HELADO SOFT MILK AMERICANA X 1L",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 12
+      "hay": false
     },
     {
       "id": "art_1793192657927",
@@ -1961,8 +1959,7 @@
       "id": "art_csv_307",
       "nombre": "MILKAUT QUESO CREMA CREMATTO DOYPACK X 1.5 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_308",
@@ -2088,7 +2085,7 @@
       "nombre": "NATURA MAYONESA X 2.755 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_329",
@@ -2646,13 +2643,14 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 141
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 140
     },
     {
       "id": "art_1787874894968",
