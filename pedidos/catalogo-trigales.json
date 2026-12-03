@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T14:30:08.390Z",
+  "generado": "2026-12-03T15:00:38.090Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -17,7 +17,7 @@
       "nombre": "AGUILA BOMBON SEMI/AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 57
     },
     {
       "id": "art_csv_11",
@@ -127,7 +127,7 @@
       "nombre": "ARGENFRUT MICRO CEREAL MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_23",
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 154
+      "tope": 153
     },
     {
       "id": "art_csv_29",
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_37",
@@ -238,7 +238,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 140
     },
     {
       "id": "art_csv_43",
@@ -484,14 +484,14 @@
     },
     {
       "id": "art_csv_87",
-      "nombre": "CAYFAR MERMELADA DE BATATA X 5 KG",
+      "nombre": "CAYFAR BATATA EN BARRA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
       "tope": 115
     },
     {
       "id": "art_csv_88",
-      "nombre": "CAYFAR MERMELADA DE MEMBRILLO X 5 KG",
+      "nombre": "CAYFAR MEMBRILLO EN BARRA  X 5 KG",
       "familia": "GENERAL",
       "hay": true,
       "tope": 67
@@ -536,7 +536,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 351
+      "tope": 349
     },
     {
       "id": "art_csv_95",
@@ -662,7 +662,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 8
     },
     {
       "id": "art_csv_115",
@@ -902,7 +902,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_149",
@@ -1090,7 +1090,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 74
+      "tope": 73
     },
     {
       "id": "art_lista_176",
@@ -1167,7 +1167,7 @@
       "nombre": "FEMAG FECULA DE MANDIOCA X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_185",
@@ -1395,7 +1395,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 215
+      "tope": 214
     },
     {
       "id": "art_csv_230",
@@ -1718,7 +1718,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 58
     },
     {
       "id": "art_csv_272",
@@ -1746,7 +1746,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 14
     },
     {
       "id": "art_csv_276",
@@ -1885,7 +1885,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_295",
