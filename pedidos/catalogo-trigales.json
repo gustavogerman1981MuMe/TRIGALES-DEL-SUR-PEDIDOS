@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T15:31:08.382Z",
+  "generado": "2026-12-03T16:01:38.393Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -326,7 +326,7 @@
       "nombre": "CALSA KOLAROMA LIMON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_60",
@@ -434,7 +434,8 @@
       "id": "art_csv_79",
       "nombre": "CARLETI CEREZA X 3100 GR",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 60
     },
     {
       "id": "art_csv_80",
@@ -662,7 +663,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 104
     },
     {
       "id": "art_csv_115",
@@ -1746,7 +1747,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 34
     },
     {
       "id": "art_csv_276",
@@ -1981,14 +1982,15 @@
       "id": "art_csv_311",
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 35
     },
     {
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_1793900943515",
@@ -2480,7 +2482,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 23
     },
     {
       "id": "art_csv_388",
@@ -2850,7 +2852,7 @@
       "nombre": "TAXONERA FRUTA PREMIUM X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_446",
