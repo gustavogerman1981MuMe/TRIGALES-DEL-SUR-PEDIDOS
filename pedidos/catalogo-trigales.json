@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-03T15:00:38.090Z",
+  "generado": "2026-12-03T15:31:08.382Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -204,7 +204,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 5
     },
     {
       "id": "art_csv_38",
@@ -238,7 +238,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 139
     },
     {
       "id": "art_csv_43",
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 79
     },
     {
       "id": "art_csv_63",
@@ -401,7 +401,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_74",
@@ -785,7 +785,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 172
+      "tope": 171
     },
     {
       "id": "art_csv_129",
@@ -846,7 +846,7 @@
       "nombre": "EGRAMAR GRASA CRISTALINA SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_139",
@@ -1153,14 +1153,14 @@
       "nombre": "FAINALIND X 200 GS.",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 190
     },
     {
       "id": "art_csv_183",
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 31
     },
     {
       "id": "art_csv_184",
@@ -1340,7 +1340,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 233
+      "tope": 230
     },
     {
       "id": "art_csv_221",
@@ -1395,7 +1395,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 214
+      "tope": 213
     },
     {
       "id": "art_csv_230",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 66
     },
     {
       "id": "art_csv_267",
@@ -1711,7 +1711,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 26
     },
     {
       "id": "art_csv_271",
@@ -1906,7 +1906,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 11
     },
     {
       "id": "art_csv_299",
@@ -2065,7 +2065,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 50
     },
     {
       "id": "art_csv_324",
@@ -2411,7 +2411,7 @@
       "nombre": "PAPELERA FAJAS TIRA SATINADA 70 CM X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_csv_377",
@@ -2480,14 +2480,14 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_388",
       "nombre": "PAPELERA PLATO DE ALUMINIO P23 X 10 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 37
     },
     {
       "id": "art_csv_389",
@@ -2616,14 +2616,14 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 163
     },
     {
       "id": "art_csv_409",
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 99
     },
     {
       "id": "art_csv_410",
@@ -2644,7 +2644,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 146
+      "tope": 145
     },
     {
       "id": "art_1787875043846",
