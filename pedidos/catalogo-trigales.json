@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T14:03:31.128Z",
+  "generado": "2026-12-04T14:34:01.434Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 82
     },
     {
       "id": "art_csv_17",
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 164
     },
     {
       "id": "art_csv_64",
@@ -395,21 +395,21 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_73",
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_74",
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 25
     },
     {
       "id": "art_csv_71",
@@ -442,7 +442,8 @@
       "id": "art_csv_80",
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
-      "hay": true
+      "hay": true,
+      "tope": 23
     },
     {
       "id": "art_csv_81",
@@ -463,7 +464,7 @@
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_csv_84",
@@ -517,7 +518,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 212
+      "tope": 211
     },
     {
       "id": "art_csv_92",
@@ -538,7 +539,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 344
+      "tope": 339
     },
     {
       "id": "art_csv_95",
@@ -664,7 +665,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 98
     },
     {
       "id": "art_csv_115",
@@ -835,7 +836,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 112
     },
     {
       "id": "art_csv_137",
@@ -890,14 +891,14 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_147",
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 75
     },
     {
       "id": "art_csv_148",
@@ -1335,7 +1336,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 275
+      "tope": 267
     },
     {
       "id": "art_csv_219",
@@ -1486,7 +1487,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_1791978604769",
@@ -1541,14 +1542,14 @@
       "nombre": "LEITE DULCE DE LECHE X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 2
     },
     {
       "id": "art_csv_249",
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_1787598090761",
@@ -1658,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_267",
@@ -1713,7 +1714,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_271",
@@ -1894,7 +1895,7 @@
       "nombre": "MILKAUT CHEDDAR DOYPACK X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_297",
@@ -2065,7 +2066,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 35
     },
     {
       "id": "art_csv_324",
@@ -2480,7 +2481,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_388",
@@ -2678,7 +2679,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 224
+      "tope": 223
     },
     {
       "id": "art_csv_423",
@@ -2794,7 +2795,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 94
     },
     {
       "id": "art_csv_439",
