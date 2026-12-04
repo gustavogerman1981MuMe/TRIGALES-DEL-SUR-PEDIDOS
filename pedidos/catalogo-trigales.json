@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T13:02:30.625Z",
+  "generado": "2026-12-04T13:33:01.449Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -225,7 +225,7 @@
       "nombre": "BARI MERMELADA DE BATATA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_41",
@@ -355,7 +355,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 73
     },
     {
       "id": "art_csv_63",
@@ -650,7 +650,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 121
     },
     {
       "id": "art_1792673553644",
@@ -835,7 +835,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 104
     },
     {
       "id": "art_csv_137",
@@ -1541,7 +1541,7 @@
       "nombre": "LEITE DULCE DE LECHE X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_249",
@@ -2058,7 +2058,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_323",
@@ -2582,7 +2582,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 14
     },
     {
       "id": "art_csv_407",
@@ -2601,7 +2601,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_408",
@@ -2643,14 +2643,14 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 128
+      "tope": 124
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 119
     },
     {
       "id": "art_1787874894968",
