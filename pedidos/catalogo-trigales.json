@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T17:06:28.333Z",
+  "generado": "2026-12-04T17:36:58.333Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 79
     },
     {
       "id": "art_csv_17",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 332
+      "tope": 331
     },
     {
       "id": "art_1791037599145",
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 161
+      "tope": 159
     },
     {
       "id": "art_csv_64",
@@ -443,7 +443,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 18
     },
     {
       "id": "art_csv_81",
@@ -602,7 +602,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 275
+      "tope": 273
     },
     {
       "id": "art_csv_103",
@@ -802,7 +802,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 138
     },
     {
       "id": "art_csv_132",
@@ -823,7 +823,7 @@
       "nombre": "DOS ANCLAS SAL FINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 14
     },
     {
       "id": "art_csv_135",
@@ -1391,7 +1391,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 90
     },
     {
       "id": "art_csv_229",
@@ -1487,7 +1487,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_1791978604769",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_267",
@@ -1721,7 +1721,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_272",
@@ -1989,7 +1989,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 14
     },
     {
       "id": "art_1793900943515",
@@ -2101,7 +2101,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 35
     },
     {
       "id": "art_csv_330",
