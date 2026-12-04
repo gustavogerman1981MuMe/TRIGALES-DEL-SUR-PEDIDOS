@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T16:05:31.425Z",
+  "generado": "2026-12-04T16:35:58.046Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 127
     },
     {
       "id": "art_csv_43",
@@ -355,7 +355,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 70
     },
     {
       "id": "art_csv_63",
@@ -443,7 +443,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_81",
@@ -602,14 +602,14 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 276
+      "tope": 275
     },
     {
       "id": "art_csv_103",
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 54
     },
     {
       "id": "art_csv_104",
@@ -802,7 +802,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_132",
@@ -1398,7 +1398,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 204
+      "tope": 200
     },
     {
       "id": "art_csv_230",
@@ -1453,7 +1453,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_238",
@@ -1721,7 +1721,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_272",
@@ -1749,7 +1749,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 29
     },
     {
       "id": "art_csv_276",
@@ -2066,7 +2066,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_324",
@@ -2108,7 +2108,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 63
     },
     {
       "id": "art_csv_331",
@@ -2788,7 +2788,7 @@
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 45
     },
     {
       "id": "art_csv_438",
