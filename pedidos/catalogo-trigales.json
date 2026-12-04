@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T18:07:28.334Z",
+  "generado": "2026-12-04T18:37:58.328Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -823,7 +823,7 @@
       "nombre": "DOS ANCLAS SAL FINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 18
     },
     {
       "id": "art_csv_135",
@@ -2672,7 +2672,7 @@
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_422",
