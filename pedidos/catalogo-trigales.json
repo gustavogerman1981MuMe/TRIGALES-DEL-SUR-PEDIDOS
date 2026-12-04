@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T13:33:01.449Z",
+  "generado": "2026-12-04T14:03:31.128Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_csv_73",
@@ -538,7 +538,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 347
+      "tope": 344
     },
     {
       "id": "art_csv_95",
@@ -869,7 +869,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 285
+      "tope": 229
     },
     {
       "id": "art_csv_143",
@@ -1397,7 +1397,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 206
+      "tope": 204
     },
     {
       "id": "art_csv_230",
@@ -1548,7 +1548,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_1787598090761",
@@ -1597,7 +1597,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_253",
@@ -2016,7 +2016,7 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_317",
@@ -2058,7 +2058,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_323",
@@ -2307,7 +2307,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_362",
@@ -2720,7 +2720,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_430",
@@ -2734,7 +2734,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 68
     },
     {
       "id": "art_csv_429",
@@ -2794,7 +2794,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 97
     },
     {
       "id": "art_csv_439",
