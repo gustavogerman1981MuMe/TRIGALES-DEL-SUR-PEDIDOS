@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T02:25:39.451Z",
+  "generado": "2026-12-04T11:00:01.430Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -502,7 +502,7 @@
       "nombre": "CAYFAR MERMERLADA DE MEMBRILLO X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_89",
@@ -586,7 +586,7 @@
       "nombre": "CHI DISA SEMIAMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 44
     },
     {
       "id": "art_1789394321012",
@@ -717,7 +717,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 591
+      "tope": 587
     },
     {
       "id": "art_lista_119",
@@ -731,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 217
+      "tope": 213
     },
     {
       "id": "art_lista_121",
@@ -800,7 +800,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 119
     },
     {
       "id": "art_csv_132",
@@ -938,7 +938,7 @@
       "nombre": "EMETH BAÑO DE REPOSTERIA BOTON BLANCO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 79
     },
     {
       "id": "art_lista_155",
@@ -1203,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 209
+      "tope": 208
     },
     {
       "id": "art_csv_191",
@@ -1348,7 +1348,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 449
+      "tope": 419
     },
     {
       "id": "art_csv_222",
@@ -1375,7 +1375,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_csv_227",
@@ -2608,7 +2608,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 107
     },
     {
       "id": "art_1788115971998",
@@ -2727,14 +2727,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 123
+      "tope": 93
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 72
     },
     {
       "id": "art_csv_429",
