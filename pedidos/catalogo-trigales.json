@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T15:35:01.433Z",
+  "generado": "2026-12-04T16:05:31.425Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 141
     },
     {
       "id": "art_csv_29",
@@ -218,21 +218,21 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_40",
       "nombre": "BARI MERMELADA DE BATATA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_41",
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 55
     },
     {
       "id": "art_csv_42",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_csv_73",
@@ -450,7 +450,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_83",
@@ -602,7 +602,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 278
+      "tope": 276
     },
     {
       "id": "art_csv_103",
@@ -733,7 +733,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 210
+      "tope": 208
     },
     {
       "id": "art_lista_121",
@@ -1044,7 +1044,7 @@
       "nombre": "EMETH ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_lista_169",
@@ -1086,7 +1086,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 96
     },
     {
       "id": "art_lista_175",
@@ -1205,7 +1205,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 206
+      "tope": 204
     },
     {
       "id": "art_csv_191",
@@ -1343,7 +1343,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 176
+      "tope": 173
     },
     {
       "id": "art_csv_221",
@@ -1405,7 +1405,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_231",
@@ -1714,7 +1714,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 2
     },
     {
       "id": "art_csv_271",
@@ -2602,7 +2602,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_csv_408",
@@ -2630,7 +2630,7 @@
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 70
     },
     {
       "id": "art_csv_411",
@@ -2644,7 +2644,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 123
     },
     {
       "id": "art_1787875043846",
@@ -2672,7 +2672,7 @@
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_422",
@@ -2714,7 +2714,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 173
     },
     {
       "id": "art_csv_428",
@@ -2735,7 +2735,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 66
     },
     {
       "id": "art_csv_429",
