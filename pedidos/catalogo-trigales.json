@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T15:04:31.128Z",
+  "generado": "2026-12-04T15:35:01.433Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_37",
@@ -355,7 +355,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_63",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_73",
@@ -546,7 +546,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 112
     },
     {
       "id": "art_csv_96",
@@ -560,7 +560,7 @@
       "nombre": "CHACABUCO HARINA INTEGRAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_1795181536519",
@@ -630,7 +630,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 214
+      "tope": 213
     },
     {
       "id": "art_csv_108",
@@ -836,7 +836,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 111
     },
     {
       "id": "art_csv_137",
@@ -1391,7 +1391,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 91
     },
     {
       "id": "art_csv_229",
@@ -1432,7 +1432,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_235",
@@ -1446,14 +1446,14 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_237",
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 31
     },
     {
       "id": "art_csv_238",
@@ -1515,21 +1515,21 @@
       "nombre": "LEDEVIT PREMEZCLA MERENGUE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 97
     },
     {
       "id": "art_csv_246",
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 67
     },
     {
       "id": "art_csv_247",
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHOCOLATE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 114
+      "tope": 111
     },
     {
       "id": "art_csv_248",
@@ -1556,7 +1556,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 99
     },
     {
       "id": "art_csv_250",
@@ -1721,7 +1721,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_272",
@@ -2651,7 +2651,7 @@
       "nombre": "REGITECA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 118
     },
     {
       "id": "art_1787874894968",
@@ -3038,7 +3038,7 @@
       "nombre": "UAILE LECHE EN POLVO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_465",
