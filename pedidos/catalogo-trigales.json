@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T18:37:58.328Z",
+  "generado": "2026-12-04T19:08:28.339Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1336,7 +1336,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 222
+      "tope": 248
     },
     {
       "id": "art_csv_219",
