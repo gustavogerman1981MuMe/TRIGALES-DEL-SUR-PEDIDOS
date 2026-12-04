@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T12:31:31.438Z",
+  "generado": "2026-12-04T13:02:30.625Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_17",
@@ -204,7 +204,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_38",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 137
     },
     {
       "id": "art_csv_43",
@@ -355,14 +355,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 190
+      "tope": 170
     },
     {
       "id": "art_csv_64",
@@ -503,7 +503,7 @@
       "nombre": "CAYFAR MERMERLADA DE MEMBRILLO X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_csv_89",
@@ -538,7 +538,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 349
+      "tope": 347
     },
     {
       "id": "art_csv_95",
@@ -608,14 +608,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 59
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 184
+      "tope": 182
     },
     {
       "id": "art_csv_106",
@@ -629,7 +629,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 215
+      "tope": 214
     },
     {
       "id": "art_csv_108",
@@ -643,7 +643,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 135
     },
     {
       "id": "art_csv_111",
@@ -732,7 +732,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 211
+      "tope": 210
     },
     {
       "id": "art_lista_121",
@@ -767,7 +767,7 @@
       "nombre": "DEWEY AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_csv_127",
@@ -801,7 +801,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_132",
@@ -855,7 +855,7 @@
       "nombre": "EGRAMAR GRASA GUSTAGRAS REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_141",
@@ -1064,7 +1064,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_lista_172",
@@ -1376,7 +1376,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_227",
@@ -1390,14 +1390,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 93
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 208
+      "tope": 206
     },
     {
       "id": "art_csv_230",
@@ -1431,7 +1431,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_235",
@@ -1445,14 +1445,14 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 52
     },
     {
       "id": "art_csv_237",
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_238",
@@ -1521,7 +1521,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 70
     },
     {
       "id": "art_csv_247",
@@ -1748,7 +1748,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 31
     },
     {
       "id": "art_csv_276",
@@ -1974,7 +1974,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 102
     },
     {
       "id": "art_csv_311",
@@ -2093,7 +2093,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 189
     },
     {
       "id": "art_1795791682530",
@@ -2114,7 +2114,7 @@
       "nombre": "OSTRAMAR ATUN X !KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 67
     },
     {
       "id": "art_csv_332",
@@ -2527,8 +2527,7 @@
       "id": "art_csv_393",
       "nombre": "PASAS DE UVA X 10 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_1787492078727",
@@ -2623,7 +2622,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 91
     },
     {
       "id": "art_csv_410",
@@ -2644,7 +2643,7 @@
       "nombre": "REGITECA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 128
     },
     {
       "id": "art_1787875043846",
@@ -2686,14 +2685,14 @@
       "nombre": "SAN IGNACIO DULCE DE LECHE HELADERO X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 22
     },
     {
       "id": "art_csv_424",
       "nombre": "SAN IGNACIO DULCE DE LECHE PARA SEMBRAR X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_csv_425",
@@ -2714,7 +2713,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 178
+      "tope": 174
     },
     {
       "id": "art_csv_428",
@@ -2728,7 +2727,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_431",
