@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T16:35:58.046Z",
+  "generado": "2026-12-04T17:06:28.333Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -355,14 +355,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 68
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 161
     },
     {
       "id": "art_csv_64",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_73",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_71",
@@ -870,7 +870,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 229
+      "tope": 226
     },
     {
       "id": "art_csv_143",
@@ -1191,7 +1191,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_csv_188",
@@ -1301,14 +1301,14 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 40
     },
     {
       "id": "art_csv_213",
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_216",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 61
     },
     {
       "id": "art_csv_267",
@@ -1721,7 +1721,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_csv_272",
@@ -2679,7 +2679,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 223
+      "tope": 218
     },
     {
       "id": "art_csv_423",
@@ -2728,7 +2728,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_431",
