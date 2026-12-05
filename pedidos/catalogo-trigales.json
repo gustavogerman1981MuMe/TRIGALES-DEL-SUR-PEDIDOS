@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T15:59:30.937Z",
+  "generado": "2026-12-05T16:30:00.625Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 153
+      "tope": 152
     },
     {
       "id": "art_csv_64",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 30
     },
     {
       "id": "art_csv_73",
@@ -539,7 +539,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 282
+      "tope": 280
     },
     {
       "id": "art_csv_95",
@@ -574,7 +574,7 @@
       "nombre": "CHACABUCO MASA MADRE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 85
     },
     {
       "id": "art_csv_100",
@@ -1549,7 +1549,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_1787598090761",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 43
     },
     {
       "id": "art_csv_267",
@@ -1686,7 +1686,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_1791201550463",
@@ -1714,7 +1714,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 71
     },
     {
       "id": "art_csv_271",
@@ -2072,7 +2072,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 1
     },
     {
       "id": "art_csv_324",
@@ -2768,7 +2768,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 168
+      "tope": 162
     },
     {
       "id": "art_csv_435",
@@ -2987,7 +2987,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 25
     },
     {
       "id": "art_csv_470",
@@ -3071,7 +3071,7 @@
       "nombre": "VICTORIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_483",
