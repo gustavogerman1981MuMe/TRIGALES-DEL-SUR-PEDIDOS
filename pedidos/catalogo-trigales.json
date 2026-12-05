@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T18:15:30.937Z",
+  "generado": "2026-12-05T18:45:57.003Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -2403,7 +2403,7 @@
       "nombre": "PAPELERA CINTA ADHESIVA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_336",
@@ -2486,7 +2486,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 18
     },
     {
       "id": "art_csv_388",
