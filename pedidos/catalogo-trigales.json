@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T14:09:19.100Z",
+  "generado": "2026-12-07T14:39:49.089Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -31,7 +31,7 @@
       "nombre": "AGUILA CONFITES MINI ROCKLETS X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_7",
@@ -232,7 +232,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_csv_42",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 23
     },
     {
       "id": "art_csv_73",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_71",
@@ -630,7 +630,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 202
+      "tope": 201
     },
     {
       "id": "art_csv_108",
@@ -802,7 +802,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 135
+      "tope": 133
     },
     {
       "id": "art_csv_132",
@@ -877,7 +877,7 @@
       "nombre": "EL ALJIBE PATA DE CERDO MASTER X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 11
     },
     {
       "id": "art_csv_145",
@@ -1121,7 +1121,7 @@
       "nombre": "EMETH JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_206",
@@ -1350,7 +1350,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 393
+      "tope": 389
     },
     {
       "id": "art_csv_222",
@@ -1398,7 +1398,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 165
+      "tope": 163
     },
     {
       "id": "art_csv_230",
@@ -1459,7 +1459,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_239",
@@ -1979,7 +1979,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 98
     },
     {
       "id": "art_csv_311",
@@ -2076,7 +2076,7 @@
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_1795532341827",
@@ -2729,7 +2729,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 46
     },
     {
       "id": "art_csv_431",
