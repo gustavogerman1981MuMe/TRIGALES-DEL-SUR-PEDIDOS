@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-06T11:00:25.756Z",
+  "generado": "2026-12-07T11:36:49.086Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 134
     },
     {
       "id": "art_csv_29",
@@ -169,7 +169,7 @@
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_33",
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 124
     },
     {
       "id": "art_csv_64",
@@ -490,7 +490,7 @@
       "nombre": "CAYFAR BATATA EN BARRA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 114
+      "tope": 113
     },
     {
       "id": "art_csv_88",
@@ -740,7 +740,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 348
+      "tope": 343
     },
     {
       "id": "art_1792190950457",
@@ -898,7 +898,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 65
     },
     {
       "id": "art_csv_148",
@@ -1170,7 +1170,7 @@
       "nombre": "FEMAG FECULA DE MANDIOCA X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_185",
@@ -1350,7 +1350,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 403
+      "tope": 393
     },
     {
       "id": "art_csv_222",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_267",
@@ -1714,14 +1714,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 64
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 25
     },
     {
       "id": "art_csv_272",
@@ -1947,7 +1947,7 @@
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 2
     },
     {
       "id": "art_csv_305",
@@ -2099,7 +2099,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 188
+      "tope": 186
     },
     {
       "id": "art_1795791682530",
@@ -2547,7 +2547,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT BLANCO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 54
     },
     {
       "id": "art_csv_400",
@@ -2568,7 +2568,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 85
     },
     {
       "id": "art_1793189392458",
@@ -2614,7 +2614,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 107
+      "tope": 105
     },
     {
       "id": "art_1788115971998",
@@ -2732,7 +2732,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 57
     },
     {
       "id": "art_csv_431",
@@ -2993,7 +2993,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 24
     },
     {
       "id": "art_csv_471",
@@ -3007,7 +3007,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_461",
