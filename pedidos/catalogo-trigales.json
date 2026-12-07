@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T16:11:03.569Z",
+  "generado": "2026-12-07T16:42:03.573Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -518,7 +518,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 191
+      "tope": 190
     },
     {
       "id": "art_csv_92",
@@ -1398,7 +1398,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 159
     },
     {
       "id": "art_csv_230",
@@ -1712,14 +1712,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_272",
@@ -2070,7 +2070,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 3
     },
     {
       "id": "art_csv_324",
