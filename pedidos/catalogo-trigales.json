@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T16:42:03.573Z",
+  "generado": "2026-12-07T17:13:03.555Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -141,7 +141,7 @@
       "nombre": "ARRAYANES RELLENO SABOR DULCE DE LECHE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 12
     },
     {
       "id": "art_1791553005726",
@@ -225,7 +225,7 @@
       "nombre": "BARI MERMELADA DE BATATA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 25
     },
     {
       "id": "art_csv_41",
@@ -504,7 +504,7 @@
       "nombre": "CAYFAR MERMERLADA DE MEMBRILLO X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 76
     },
     {
       "id": "art_csv_89",
@@ -630,7 +630,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 198
     },
     {
       "id": "art_csv_108",
@@ -665,7 +665,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 78
     },
     {
       "id": "art_csv_115",
@@ -719,7 +719,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 566
+      "tope": 542
     },
     {
       "id": "art_lista_119",
@@ -836,7 +836,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_csv_137",
@@ -898,7 +898,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 59
     },
     {
       "id": "art_csv_148",
@@ -947,7 +947,7 @@
       "nombre": "EMETH BAÑO DE REPOSTERIA BOTON NEGRO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 62
     },
     {
       "id": "art_lista_150",
@@ -1301,7 +1301,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_213",
@@ -1658,7 +1658,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_267",
@@ -1979,7 +1979,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_csv_311",
@@ -2312,7 +2312,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_362",
@@ -2361,7 +2361,7 @@
       "nombre": "PAPELERA BOLSA PP DE 30 X 40",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_1788455390007",
@@ -2484,7 +2484,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_388",
