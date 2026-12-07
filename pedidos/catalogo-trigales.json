@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T11:36:49.086Z",
+  "generado": "2026-12-07T12:07:19.093Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_17",
@@ -355,14 +355,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 17
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 122
     },
     {
       "id": "art_csv_64",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_71",
@@ -464,7 +464,7 @@
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_csv_84",
@@ -518,7 +518,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 194
+      "tope": 192
     },
     {
       "id": "art_csv_92",
@@ -546,7 +546,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 107
+      "tope": 105
     },
     {
       "id": "art_csv_96",
@@ -602,7 +602,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 263
+      "tope": 262
     },
     {
       "id": "art_csv_103",
@@ -644,14 +644,14 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 125
+      "tope": 124
     },
     {
       "id": "art_csv_111",
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 118
     },
     {
       "id": "art_1792673553644",
@@ -719,7 +719,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 585
+      "tope": 582
     },
     {
       "id": "art_lista_119",
@@ -733,7 +733,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 207
+      "tope": 203
     },
     {
       "id": "art_lista_121",
@@ -849,7 +849,7 @@
       "nombre": "EGRAMAR GRASA CRISTALINA SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 20
     },
     {
       "id": "art_csv_139",
@@ -884,7 +884,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE ALFAJORERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_146",
@@ -898,7 +898,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 64
     },
     {
       "id": "art_csv_148",
@@ -926,7 +926,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 92
     },
     {
       "id": "art_lista_153",
@@ -1343,7 +1343,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 127
     },
     {
       "id": "art_csv_221",
@@ -1377,7 +1377,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_227",
@@ -1391,7 +1391,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 47
     },
     {
       "id": "art_csv_229",
@@ -1432,7 +1432,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_csv_235",
@@ -1446,7 +1446,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_237",
@@ -1678,8 +1678,7 @@
       "id": "art_csv_268",
       "nombre": "LUGO MUZZARELLA X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_csv_269",
@@ -1714,7 +1713,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 58
     },
     {
       "id": "art_csv_271",
@@ -1770,7 +1769,7 @@
       "nombre": "MAYANA CACAO AMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_1794319498990",
@@ -1784,14 +1783,14 @@
       "nombre": "MAYANA GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 15
     },
     {
       "id": "art_csv_280",
       "nombre": "MAYANA GRANA FANTASIA AMARILLO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_281",
@@ -1922,7 +1921,7 @@
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_1796482690661",
@@ -1988,7 +1987,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 21
     },
     {
       "id": "art_csv_310",
@@ -2065,7 +2064,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_323",
@@ -2099,7 +2098,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 186
+      "tope": 185
     },
     {
       "id": "art_1795791682530",
@@ -2278,7 +2277,7 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 153
+      "tope": 152
     },
     {
       "id": "art_csv_356",
@@ -2450,8 +2449,7 @@
       "id": "art_csv_381",
       "nombre": "PAPELERA MOLDE DE BUDIN ALUMINIO DE 1/2 KG X 10 UNIDADES",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 20
+      "hay": false
     },
     {
       "id": "art_csv_382",
@@ -2527,7 +2525,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_393",
@@ -2732,14 +2730,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 53
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 62
     },
     {
       "id": "art_csv_429",
