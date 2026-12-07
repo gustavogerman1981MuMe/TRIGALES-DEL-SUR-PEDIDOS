@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T12:37:49.102Z",
+  "generado": "2026-12-07T13:08:19.102Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -59,7 +59,7 @@
       "nombre": "AGUILA MEDALLON SEMI AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 126
     },
     {
       "id": "art_lista_5",
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 134
+      "tope": 131
     },
     {
       "id": "art_csv_29",
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_37",
@@ -313,7 +313,7 @@
       "nombre": "CALSA KOLAROMA CHOCOLATE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_58",
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 102
     },
     {
       "id": "art_csv_64",
@@ -457,14 +457,14 @@
       "nombre": "CAVIWA MANI CROCANTE CON CHOCOLATE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_82",
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_84",
@@ -644,7 +644,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 120
     },
     {
       "id": "art_csv_111",
@@ -719,28 +719,28 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 582
+      "tope": 566
     },
     {
       "id": "art_lista_119",
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 40
     },
     {
       "id": "art_lista_120",
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 203
+      "tope": 199
     },
     {
       "id": "art_lista_121",
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 343
+      "tope": 339
     },
     {
       "id": "art_1792190950457",
@@ -802,7 +802,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 135
     },
     {
       "id": "art_csv_132",
@@ -870,7 +870,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 188
+      "tope": 185
     },
     {
       "id": "art_csv_143",
@@ -898,7 +898,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 63
     },
     {
       "id": "art_csv_148",
@@ -926,14 +926,14 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_lista_153",
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 114
+      "tope": 113
     },
     {
       "id": "art_lista_154",
@@ -1240,7 +1240,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_205",
@@ -1336,7 +1336,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 233
+      "tope": 229
     },
     {
       "id": "art_csv_219",
@@ -1425,7 +1425,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 4,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_234",
@@ -1453,14 +1453,14 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_238",
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 19
     },
     {
       "id": "art_csv_239",
@@ -1783,7 +1783,7 @@
       "nombre": "MAYANA GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_csv_280",
@@ -1887,7 +1887,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 7
     },
     {
       "id": "art_csv_295",
@@ -1914,7 +1914,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_300",
@@ -2105,7 +2105,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_csv_330",
@@ -2525,7 +2525,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_393",
@@ -2626,7 +2626,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 86
     },
     {
       "id": "art_csv_410",
@@ -2661,14 +2661,14 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 105
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 105
     },
     {
       "id": "art_1788967922508",
@@ -2957,7 +2957,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 38
     },
     {
       "id": "art_1795776857085",
@@ -3054,14 +3054,14 @@
       "nombre": "UAILE SESAMO BLANCO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_467",
       "nombre": "UAILE SESAMO NEGRO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_482",
