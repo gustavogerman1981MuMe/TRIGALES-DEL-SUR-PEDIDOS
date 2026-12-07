@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T13:38:49.099Z",
+  "generado": "2026-12-07T14:09:19.100Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -59,7 +59,7 @@
       "nombre": "AGUILA MEDALLON SEMI AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 126
+      "tope": 136
     },
     {
       "id": "art_lista_5",
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 131
+      "tope": 130
     },
     {
       "id": "art_csv_29",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 116
     },
     {
       "id": "art_csv_43",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_73",
@@ -539,7 +539,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 252
+      "tope": 250
     },
     {
       "id": "art_csv_95",
@@ -665,7 +665,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 83
     },
     {
       "id": "art_csv_115",
@@ -733,14 +733,14 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 198
+      "tope": 194
     },
     {
       "id": "art_lista_121",
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 339
+      "tope": 335
     },
     {
       "id": "art_1792190950457",
@@ -1149,7 +1149,7 @@
       "nombre": "EMETH POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 63
     },
     {
       "id": "art_csv_182",
@@ -1452,7 +1452,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_238",
@@ -1500,7 +1500,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_244",
@@ -1712,14 +1712,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 51
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 11
     },
     {
       "id": "art_csv_272",
@@ -1913,7 +1913,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 11
     },
     {
       "id": "art_csv_300",
@@ -2304,7 +2304,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 25 X 35",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 43
     },
     {
       "id": "art_csv_361",
@@ -2537,7 +2537,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_399",
@@ -2625,7 +2625,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 82
     },
     {
       "id": "art_csv_410",
@@ -2660,7 +2660,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_1787875043846",
@@ -2674,7 +2674,7 @@
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_422",
@@ -2729,7 +2729,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 50
     },
     {
       "id": "art_csv_431",
@@ -2764,7 +2764,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 156
     },
     {
       "id": "art_csv_435",
@@ -2956,7 +2956,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_1795776857085",
@@ -3039,7 +3039,7 @@
       "nombre": "UAILE LECHE EN POLVO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_465",
