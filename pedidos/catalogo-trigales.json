@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T14:39:49.089Z",
+  "generado": "2026-12-07T15:10:19.087Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -232,7 +232,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 52
     },
     {
       "id": "art_csv_42",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 19
     },
     {
       "id": "art_csv_73",
@@ -450,7 +450,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 47
     },
     {
       "id": "art_csv_83",
@@ -788,7 +788,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 168
     },
     {
       "id": "art_csv_129",
@@ -802,7 +802,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 131
     },
     {
       "id": "art_csv_132",
@@ -870,7 +870,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 185
+      "tope": 181
     },
     {
       "id": "art_csv_143",
@@ -1079,7 +1079,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_lista_174",
@@ -1205,7 +1205,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 167
+      "tope": 159
     },
     {
       "id": "art_csv_191",
@@ -1329,7 +1329,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_218",
@@ -1377,7 +1377,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_227",
@@ -1486,7 +1486,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 29
     },
     {
       "id": "art_1791978604769",
@@ -1658,7 +1658,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 17
     },
     {
       "id": "art_csv_267",
@@ -1719,7 +1719,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_272",
@@ -1886,7 +1886,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_295",
@@ -2715,7 +2715,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 172
+      "tope": 171
     },
     {
       "id": "art_csv_428",
@@ -2796,7 +2796,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 91
     },
     {
       "id": "art_csv_439",
@@ -3039,7 +3039,7 @@
       "nombre": "UAILE LECHE EN POLVO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_465",
