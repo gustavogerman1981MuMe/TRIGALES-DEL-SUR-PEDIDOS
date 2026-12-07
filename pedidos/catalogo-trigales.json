@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-07T15:10:19.087Z",
+  "generado": "2026-12-07T15:40:49.096Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -355,7 +355,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 12
     },
     {
       "id": "art_csv_63",
@@ -518,7 +518,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 192
+      "tope": 191
     },
     {
       "id": "art_csv_92",
@@ -630,7 +630,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 201
+      "tope": 199
     },
     {
       "id": "art_csv_108",
@@ -740,7 +740,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 335
+      "tope": 334
     },
     {
       "id": "art_1792190950457",
@@ -1343,7 +1343,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 127
+      "tope": 125
     },
     {
       "id": "art_csv_221",
@@ -1398,7 +1398,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 160
     },
     {
       "id": "art_csv_230",
@@ -1411,7 +1411,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_232",
@@ -1712,7 +1712,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_271",
@@ -1886,14 +1886,14 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_295",
       "nombre": "MILKAUT CHEDDAR DOYPACK X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_297",
@@ -1986,7 +1986,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_310",
@@ -2069,14 +2069,15 @@
       "id": "art_csv_323",
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 7
     },
     {
       "id": "art_csv_324",
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_1795532341827",
