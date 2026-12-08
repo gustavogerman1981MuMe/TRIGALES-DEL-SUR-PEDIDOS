@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-08T11:30:31.681Z",
+  "generado": "2026-12-08T12:01:01.681Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_73",
@@ -407,8 +407,7 @@
       "id": "art_csv_74",
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 3
+      "hay": false
     },
     {
       "id": "art_csv_71",
@@ -760,7 +759,7 @@
       "nombre": "DEWEY AZUCAR IMPALPABLE HOLRAY X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 68
     },
     {
       "id": "art_csv_124",
@@ -1204,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 155
     },
     {
       "id": "art_csv_191",
@@ -1376,7 +1375,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 12
     },
     {
       "id": "art_csv_227",
@@ -1595,14 +1594,14 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_253",
       "nombre": "LOCOCO PIMENTON AHUMADO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_258",
@@ -1623,7 +1622,7 @@
       "nombre": "LOCOCO PROVENZAL X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_261",
@@ -2750,7 +2749,7 @@
       "nombre": "SEMILLAS MIX X 5 K",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 2
     },
     {
       "id": "art_csv_433",
@@ -2887,7 +2886,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_452",
