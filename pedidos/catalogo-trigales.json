@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-08T14:34:01.693Z",
+  "generado": "2026-12-08T15:04:31.680Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -599,7 +599,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 259
+      "tope": 258
     },
     {
       "id": "art_csv_103",
@@ -627,7 +627,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 197
+      "tope": 196
     },
     {
       "id": "art_csv_108",
@@ -662,7 +662,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_csv_115",
@@ -1271,7 +1271,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_212",
@@ -1333,7 +1333,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 225
+      "tope": 222
     },
     {
       "id": "art_csv_219",
@@ -1441,7 +1441,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_237",
@@ -1607,7 +1607,7 @@
       "nombre": "LOCOCO PIMENTON X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_259",
@@ -1654,7 +1654,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 135
+      "tope": 133
     },
     {
       "id": "art_csv_267",
@@ -1708,7 +1708,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 69
     },
     {
       "id": "art_csv_271",
@@ -2065,8 +2065,7 @@
       "id": "art_csv_323",
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 3
+      "hay": true
     },
     {
       "id": "art_csv_324",
@@ -2094,7 +2093,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 184
+      "tope": 183
     },
     {
       "id": "art_1795791682530",
@@ -2308,7 +2307,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_362",
@@ -2678,7 +2677,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 178
+      "tope": 176
     },
     {
       "id": "art_csv_423",
