@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T12:40:34.360Z",
+  "generado": "2026-12-09T13:25:14.772Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -197,14 +197,14 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 23
     },
     {
       "id": "art_csv_37",
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 42
     },
     {
       "id": "art_csv_38",
@@ -218,7 +218,7 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_40",
@@ -232,7 +232,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_42",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 307
+      "tope": 304
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 77
     },
     {
       "id": "art_csv_64",
@@ -381,7 +381,7 @@
       "nombre": "CALSA PREMEZCLA PAN DE QUESO X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_csv_70",
@@ -494,7 +494,7 @@
       "nombre": "CAYFAR MEMBRILLO EN BARRA  X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_1790350029830",
@@ -515,7 +515,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 179
+      "tope": 177
     },
     {
       "id": "art_csv_92",
@@ -578,14 +578,14 @@
       "nombre": "CHI DIBA BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 104
     },
     {
       "id": "art_csv_101",
       "nombre": "CHI DISA SEMIAMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 39
     },
     {
       "id": "art_1789394321012",
@@ -648,7 +648,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_1792673553644",
@@ -729,7 +729,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 180
+      "tope": 179
     },
     {
       "id": "art_lista_121",
@@ -798,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 120
+      "tope": 119
     },
     {
       "id": "art_csv_132",
@@ -880,7 +880,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE ALFAJORERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_146",
@@ -922,14 +922,14 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_lista_153",
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_lista_154",
@@ -1387,7 +1387,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_229",
@@ -1454,7 +1454,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_239",
@@ -1481,7 +1481,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_1791978604769",
@@ -1973,7 +1973,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_csv_311",
@@ -2106,7 +2106,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 56
     },
     {
       "id": "art_csv_331",
@@ -2264,14 +2264,14 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 30 X 40",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 63
     },
     {
       "id": "art_csv_355",
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 137
     },
     {
       "id": "art_csv_356",
@@ -2292,7 +2292,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 20X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 52
     },
     {
       "id": "art_csv_359",
@@ -2313,14 +2313,14 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_363",
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_365",
@@ -2613,7 +2613,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 137
     },
     {
       "id": "art_csv_409",
@@ -2723,7 +2723,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 20
     },
     {
       "id": "art_csv_431",
