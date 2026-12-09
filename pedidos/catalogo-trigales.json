@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T11:08:34.356Z",
+  "generado": "2026-12-09T11:39:04.364Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,14 +239,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 115
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 315
+      "tope": 308
     },
     {
       "id": "art_1791037599145",
@@ -381,7 +381,7 @@
       "nombre": "CALSA PREMEZCLA PAN DE QUESO X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_70",
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_73",
@@ -536,7 +536,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 249
+      "tope": 239
     },
     {
       "id": "art_csv_95",
@@ -564,7 +564,7 @@
       "nombre": "CHACABUCO HARINA MASA MADRE X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_98",
@@ -627,7 +627,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 196
+      "tope": 194
     },
     {
       "id": "art_csv_108",
@@ -695,8 +695,7 @@
       "id": "art_1792597795887",
       "nombre": "DANICA CHEDAR X 1 LT",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_1788115800350",
@@ -799,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 130
+      "tope": 120
     },
     {
       "id": "art_csv_132",
@@ -860,7 +859,7 @@
       "nombre": "EGRAMAR MARGARINA MASA ORO SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_142",
@@ -888,7 +887,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_147",
@@ -930,21 +929,21 @@
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 111
     },
     {
       "id": "art_lista_154",
       "nombre": "EMETH BAÑO DE REPOSTERIA BOTON BLANCO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 77
     },
     {
       "id": "art_lista_155",
       "nombre": "EMETH BAÑO DE REPOSTERIA BOTON NEGRO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 59
     },
     {
       "id": "art_lista_150",
@@ -1291,7 +1290,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_215",
@@ -1367,7 +1366,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 18
     },
     {
       "id": "art_csv_225",
@@ -1388,7 +1387,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 35
     },
     {
       "id": "art_csv_229",
@@ -1441,21 +1440,21 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 16
     },
     {
       "id": "art_csv_237",
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 5
     },
     {
       "id": "art_csv_238",
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 12
     },
     {
       "id": "art_csv_239",
@@ -1558,7 +1557,7 @@
       "nombre": "LICOR MARRASCHINO X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_251",
@@ -1708,14 +1707,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 88
     },
     {
       "id": "art_csv_272",
@@ -1996,7 +1995,7 @@
       "nombre": "MORANDO ACEITUNA EN RODAJA X 0.800 KGS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 12
     },
     {
       "id": "art_csv_312",
@@ -2059,14 +2058,14 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_323",
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 5
     },
     {
       "id": "art_csv_324",
@@ -2108,7 +2107,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 57
     },
     {
       "id": "art_csv_331",
@@ -2608,7 +2607,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 95
     },
     {
       "id": "art_1788115971998",
@@ -2712,7 +2711,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 168
+      "tope": 167
     },
     {
       "id": "art_csv_428",
@@ -2768,7 +2767,7 @@
       "nombre": "SILVIA QUESO AZUL X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_1794236851714",
