@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T16:58:10.092Z",
+  "generado": "2026-12-09T17:28:39.805Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 301
+      "tope": 300
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_64",
@@ -903,7 +903,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_149",
@@ -1203,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 131
     },
     {
       "id": "art_csv_191",
@@ -1648,7 +1648,7 @@
       "nombre": "LODISER ALPINO TABLETA SEMIAMARGO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 95
     },
     {
       "id": "art_csv_265",
@@ -1989,7 +1989,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_1793900943515",
@@ -2520,8 +2520,7 @@
       "id": "art_csv_394",
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": true
     },
     {
       "id": "art_csv_393",
