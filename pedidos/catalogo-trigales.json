@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T14:56:14.774Z",
+  "generado": "2026-12-09T15:26:44.510Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -807,7 +807,7 @@
       "nombre": "DOBLE VIA SAL GRUESA LAVADA Y SECA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 8
     },
     {
       "id": "art_csv_133",
@@ -896,7 +896,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 50
     },
     {
       "id": "art_csv_148",
@@ -1709,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_271",
@@ -1916,7 +1916,7 @@
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1796482690661",
@@ -2883,7 +2883,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 36
     },
     {
       "id": "art_csv_452",
