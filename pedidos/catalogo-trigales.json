@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T19:00:18.800Z",
+  "generado": "2026-12-09T19:55:52.472Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -643,7 +643,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 117
     },
     {
       "id": "art_csv_111",
@@ -1882,7 +1882,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_295",
@@ -2114,7 +2114,7 @@
       "nombre": "OSTRAMAR ATUN X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_332",
@@ -2751,7 +2751,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 33
     },
     {
       "id": "art_1787508781215",
