@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T12:10:23.479Z",
+  "generado": "2026-12-09T12:40:34.360Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -232,7 +232,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_42",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 308
+      "tope": 307
     },
     {
       "id": "art_1791037599145",
@@ -433,7 +433,7 @@
       "nombre": "CARLETI CEREZA X 3100 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_80",
@@ -662,7 +662,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 13
     },
     {
       "id": "art_csv_115",
@@ -736,7 +736,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 332
+      "tope": 331
     },
     {
       "id": "art_1792190950457",
@@ -1138,14 +1138,14 @@
       "nombre": "EMETH MIEL X 6 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_csv_181",
       "nombre": "EMETH POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_182",
@@ -1373,7 +1373,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_227",
@@ -1447,7 +1447,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_238",
@@ -1481,7 +1481,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_1791978604769",
@@ -1550,7 +1550,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 98
     },
     {
       "id": "art_csv_250",
@@ -1714,7 +1714,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 82
     },
     {
       "id": "art_csv_272",
@@ -1900,8 +1900,7 @@
       "id": "art_csv_298",
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 4
+      "hay": false
     },
     {
       "id": "art_csv_299",
@@ -2065,14 +2064,14 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 9
     },
     {
       "id": "art_csv_324",
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_1795532341827",
@@ -2321,7 +2320,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 29
     },
     {
       "id": "art_csv_365",
@@ -2717,7 +2716,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_csv_430",
@@ -2841,14 +2840,13 @@
       "nombre": "TAXONERA FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_1794921187321",
       "nombre": "TAXONERA FRUTA PREMIUM X 10 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 3
+      "hay": false
     },
     {
       "id": "art_csv_446",
