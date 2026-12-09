@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T18:29:40.110Z",
+  "generado": "2026-12-09T19:00:18.800Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_64",
@@ -401,7 +401,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_74",
@@ -1715,7 +1715,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_272",
@@ -2065,7 +2065,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 5
     },
     {
       "id": "art_csv_324",
