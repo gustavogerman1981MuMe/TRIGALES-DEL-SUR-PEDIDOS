@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T14:25:44.769Z",
+  "generado": "2026-12-09T14:56:14.774Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,14 +239,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 111
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 302
+      "tope": 301
     },
     {
       "id": "art_1791037599145",
@@ -394,19 +394,21 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 101
     },
     {
       "id": "art_csv_73",
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 5
     },
     {
       "id": "art_csv_74",
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 50
     },
     {
       "id": "art_csv_71",
@@ -662,7 +664,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_115",
@@ -729,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 179
+      "tope": 178
     },
     {
       "id": "art_lista_121",
@@ -1653,7 +1655,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 107
+      "tope": 106
     },
     {
       "id": "art_csv_267",
@@ -1707,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 47
     },
     {
       "id": "art_csv_271",
@@ -2064,7 +2066,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_324",
