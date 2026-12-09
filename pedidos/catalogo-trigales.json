@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T17:59:09.811Z",
+  "generado": "2026-12-09T18:29:40.110Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 98
     },
     {
       "id": "art_csv_73",
@@ -800,7 +800,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 112
     },
     {
       "id": "art_csv_132",
@@ -1265,7 +1265,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_210",
@@ -1299,7 +1299,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_213",
@@ -2647,7 +2647,7 @@
       "nombre": "REGITECA GRASA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_1787875024663",
