@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T15:57:14.771Z",
+  "generado": "2026-12-09T16:27:40.106Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -31,7 +31,7 @@
       "nombre": "AGUILA CONFITES MINI ROCKLETS X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_7",
@@ -134,7 +134,7 @@
       "nombre": "ARGENFRUT MICRO CEREAL NEGRO LECHE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_1789125724382",
@@ -190,7 +190,7 @@
       "nombre": "BARI CEREZA X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 120
     },
     {
       "id": "art_csv_36",
@@ -368,7 +368,7 @@
       "nombre": "CALSA MAX FN X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_65",
@@ -615,7 +615,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 181
+      "tope": 176
     },
     {
       "id": "art_csv_106",
@@ -629,7 +629,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 191
+      "tope": 182
     },
     {
       "id": "art_csv_108",
@@ -650,7 +650,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 114
+      "tope": 113
     },
     {
       "id": "art_1792673553644",
@@ -882,7 +882,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE ALFAJORERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_146",
@@ -1091,7 +1091,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_lista_176",
@@ -1203,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 132
     },
     {
       "id": "art_csv_191",
@@ -1231,7 +1231,7 @@
       "nombre": "GHELCO BAÑO DE REPOSTERIA SEMIAMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_204",
@@ -1456,7 +1456,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_239",
@@ -1545,7 +1545,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_1787598090761",
@@ -1709,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 43
     },
     {
       "id": "art_csv_271",
@@ -1744,7 +1744,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 21
     },
     {
       "id": "art_csv_276",
@@ -1968,14 +1968,14 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_309",
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_csv_311",
@@ -2052,7 +2052,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_321",
@@ -2101,7 +2101,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 30
     },
     {
       "id": "art_csv_330",
@@ -2143,7 +2143,7 @@
       "nombre": "PAMPERO MIEL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_csv_337",
@@ -2711,7 +2711,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 166
+      "tope": 164
     },
     {
       "id": "art_csv_428",
@@ -2842,7 +2842,7 @@
       "nombre": "TAXONERA FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_1794921187321",
@@ -2952,7 +2952,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_1795776857085",
