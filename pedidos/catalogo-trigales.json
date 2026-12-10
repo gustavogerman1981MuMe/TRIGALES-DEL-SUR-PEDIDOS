@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T14:03:24.534Z",
+  "generado": "2026-12-10T14:33:54.538Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_37",
@@ -545,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 84
     },
     {
       "id": "art_csv_96",
@@ -711,7 +711,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 192
+      "tope": 187
     },
     {
       "id": "art_lista_118",
@@ -835,7 +835,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_csv_137",
@@ -918,7 +918,7 @@
       "nombre": "EMETH ADITIVO MEJORADOR X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_lista_152",
@@ -1190,7 +1190,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 60
     },
     {
       "id": "art_csv_188",
@@ -1389,14 +1389,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 73
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 63
     },
     {
       "id": "art_csv_230",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 101
     },
     {
       "id": "art_csv_267",
@@ -1717,7 +1717,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 76
     },
     {
       "id": "art_csv_272",
@@ -2382,7 +2382,7 @@
       "nombre": "PAPELERA CARTUCHOS NUMERO 4A",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_373",
@@ -2396,7 +2396,7 @@
       "nombre": "PAPELERA CARTUCHOS NUMERO 7",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_375",
@@ -2667,7 +2667,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 99
     },
     {
       "id": "art_1788967922508",
