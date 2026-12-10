@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T16:35:46.802Z",
+  "generado": "2026-12-10T17:06:16.796Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -10,7 +10,7 @@
       "nombre": "AGUILA BOMBON BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 68
     },
     {
       "id": "art_csv_3",
@@ -538,7 +538,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 136
     },
     {
       "id": "art_csv_95",
@@ -1374,7 +1374,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 99
     },
     {
       "id": "art_csv_227",
@@ -1622,7 +1622,7 @@
       "nombre": "LOCOCO PROVENZAL X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_261",
@@ -1648,7 +1648,7 @@
       "nombre": "LODISER ALPINO TABLETA SEMIAMARGO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 89
     },
     {
       "id": "art_csv_265",
@@ -2484,7 +2484,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 6
     },
     {
       "id": "art_csv_388",
@@ -2537,7 +2537,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 64
     },
     {
       "id": "art_csv_399",
@@ -2714,7 +2714,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 162
     },
     {
       "id": "art_csv_428",
