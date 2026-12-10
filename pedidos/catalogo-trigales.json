@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T17:06:16.796Z",
+  "generado": "2026-12-10T17:36:46.809Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 286
+      "tope": 285
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_64",
@@ -510,7 +510,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 792
+      "tope": 790
     },
     {
       "id": "art_csv_90",
@@ -545,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 83
     },
     {
       "id": "art_csv_96",
@@ -1709,21 +1709,21 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 71
     },
     {
       "id": "art_csv_272",
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 40
     },
     {
       "id": "art_csv_273",
@@ -2056,28 +2056,28 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 59
     },
     {
       "id": "art_csv_321",
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 27
     },
     {
       "id": "art_csv_323",
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 150
     },
     {
       "id": "art_csv_324",
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 15
     },
     {
       "id": "art_1795532341827",
@@ -2680,7 +2680,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 159
     },
     {
       "id": "art_csv_423",
