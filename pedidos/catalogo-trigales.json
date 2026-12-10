@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T16:05:16.803Z",
+  "generado": "2026-12-10T16:35:46.802Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 99
     },
     {
       "id": "art_csv_29",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 90
     },
     {
       "id": "art_csv_43",
@@ -538,7 +538,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 137
     },
     {
       "id": "art_csv_95",
@@ -629,7 +629,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 158
+      "tope": 157
     },
     {
       "id": "art_csv_108",
@@ -710,7 +710,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 190
+      "tope": 185
     },
     {
       "id": "art_lista_118",
@@ -924,7 +924,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_lista_153",
@@ -1298,7 +1298,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_213",
@@ -1395,14 +1395,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 59
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_231",
@@ -1483,7 +1483,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_1791978604769",
@@ -1497,7 +1497,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_244",
@@ -1655,7 +1655,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 98
     },
     {
       "id": "art_csv_267",
@@ -1709,14 +1709,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 73
     },
     {
       "id": "art_csv_272",
@@ -1862,7 +1862,7 @@
       "nombre": "MAYANA GRANA FANTASIA ROJO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_292",
@@ -1876,7 +1876,7 @@
       "nombre": "MAYANA GRANA FANTASIA VERDE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_296",
@@ -2056,7 +2056,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_321",
@@ -2070,7 +2070,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 3
     },
     {
       "id": "art_csv_324",
@@ -2639,7 +2639,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 263
+      "tope": 262
     },
     {
       "id": "art_1787874894968",
@@ -2955,7 +2955,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_1795776857085",
