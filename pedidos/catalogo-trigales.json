@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T18:37:46.804Z",
+  "generado": "2026-12-10T19:08:16.798Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -738,7 +738,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 315
+      "tope": 311
     },
     {
       "id": "art_1792190950457",
