@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T13:32:54.537Z",
+  "generado": "2026-12-10T14:03:24.534Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -176,7 +176,7 @@
       "nombre": "BALLINA PASTA CUBRE TORTA F H X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 47
     },
     {
       "id": "art_csv_34",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 287
+      "tope": 286
     },
     {
       "id": "art_1791037599145",
@@ -711,7 +711,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 196
+      "tope": 192
     },
     {
       "id": "art_lista_118",
@@ -787,7 +787,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 168
+      "tope": 167
     },
     {
       "id": "art_csv_129",
@@ -1190,7 +1190,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 64
     },
     {
       "id": "art_csv_188",
@@ -1423,7 +1423,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 4,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_234",
@@ -1519,7 +1519,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 50
     },
     {
       "id": "art_csv_247",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 103
     },
     {
       "id": "art_csv_267",
@@ -1710,7 +1710,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_csv_271",
@@ -2071,14 +2071,14 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 9
     },
     {
       "id": "art_csv_324",
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_1795532341827",
@@ -2127,7 +2127,7 @@
       "nombre": "PALMITO EN RODAJA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_csv_333",
@@ -2313,7 +2313,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_362",
@@ -2729,7 +2729,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 5
     },
     {
       "id": "art_csv_431",
