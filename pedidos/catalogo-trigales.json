@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T11:00:24.540Z",
+  "generado": "2026-12-10T11:30:54.540Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -141,7 +141,7 @@
       "nombre": "ARRAYANES RELLENO SABOR DULCE DE LECHE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 8
     },
     {
       "id": "art_1791553005726",
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 93
     },
     {
       "id": "art_csv_73",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 171
+      "tope": 167
     },
     {
       "id": "art_csv_92",
@@ -629,7 +629,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 172
+      "tope": 170
     },
     {
       "id": "art_csv_108",
@@ -882,35 +882,35 @@
       "nombre": "EL MUNDO DULCE DE LECHE ALFAJORERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 12
     },
     {
       "id": "art_csv_146",
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 36
     },
     {
       "id": "art_csv_147",
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 150
     },
     {
       "id": "art_csv_148",
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_149",
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 21
     },
     {
       "id": "art_lista_151",
@@ -1292,14 +1292,14 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 1
     },
     {
       "id": "art_csv_215",
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_213",
@@ -1375,7 +1375,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 101
     },
     {
       "id": "art_csv_227",
