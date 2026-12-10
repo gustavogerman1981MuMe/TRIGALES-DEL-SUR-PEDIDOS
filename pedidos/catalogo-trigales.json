@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T13:02:24.534Z",
+  "generado": "2026-12-10T13:32:54.537Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,14 +239,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 91
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 288
+      "tope": 287
     },
     {
       "id": "art_1791037599145",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 45
     },
     {
       "id": "art_csv_71",
@@ -428,7 +428,7 @@
       "nombre": "CAÑUELA ACEITE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 142
     },
     {
       "id": "art_csv_79",
@@ -629,7 +629,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 164
+      "tope": 163
     },
     {
       "id": "art_csv_108",
@@ -739,7 +739,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 319
+      "tope": 315
     },
     {
       "id": "art_1792190950457",
@@ -925,7 +925,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 82
     },
     {
       "id": "art_lista_153",
@@ -1334,7 +1334,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 207
+      "tope": 199
     },
     {
       "id": "art_csv_219",
@@ -1396,14 +1396,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 54
     },
     {
       "id": "art_csv_231",
@@ -1484,7 +1484,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_1791978604769",
@@ -1526,7 +1526,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHOCOLATE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 110
+      "tope": 98
     },
     {
       "id": "art_csv_248",
@@ -1539,7 +1539,7 @@
       "nombre": "LEITE DULCE DE LECHE X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_249",
@@ -1710,7 +1710,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_271",
@@ -2071,7 +2071,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 1
     },
     {
       "id": "art_csv_324",
@@ -2715,7 +2715,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 164
+      "tope": 163
     },
     {
       "id": "art_csv_428",
@@ -2729,7 +2729,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 9
     },
     {
       "id": "art_csv_431",
@@ -2887,7 +2887,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_452",
@@ -2907,7 +2907,7 @@
       "nombre": "TAXONERA MERMELADA DE DURAZNO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_455",
@@ -2983,7 +2983,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 20
     },
     {
       "id": "art_csv_470",
