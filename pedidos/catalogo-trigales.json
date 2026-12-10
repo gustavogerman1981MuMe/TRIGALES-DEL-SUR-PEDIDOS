@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T11:30:54.540Z",
+  "generado": "2026-12-10T12:01:24.541Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 28
     },
     {
       "id": "art_csv_64",
