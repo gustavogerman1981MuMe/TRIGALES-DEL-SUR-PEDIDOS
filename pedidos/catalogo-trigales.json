@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T18:07:16.527Z",
+  "generado": "2026-12-10T18:37:46.804Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 140
     },
     {
       "id": "art_csv_143",
@@ -1258,7 +1258,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 1
     },
     {
       "id": "art_csv_209",
@@ -1279,7 +1279,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE EN RODAJAS ESPECIAL X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 2
     },
     {
       "id": "art_csv_211",
@@ -1291,8 +1291,7 @@
       "id": "art_csv_214",
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 18
+      "hay": false
     },
     {
       "id": "art_csv_215",
@@ -1306,7 +1305,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 11
     },
     {
       "id": "art_csv_216",
@@ -1327,7 +1326,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 4
     },
     {
       "id": "art_csv_218",
@@ -1710,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 18
     },
     {
       "id": "art_csv_271",
@@ -2223,7 +2222,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 3",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_348",
@@ -2660,7 +2659,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 81
     },
     {
       "id": "art_1787875043846",
@@ -2674,7 +2673,7 @@
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_422",
