@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-10T15:04:24.535Z",
+  "generado": "2026-12-10T15:34:54.270Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -10,14 +10,14 @@
       "nombre": "AGUILA BOMBON BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 74
+      "tope": 73
     },
     {
       "id": "art_csv_3",
       "nombre": "AGUILA BOMBON SEMI/AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_11",
@@ -44,7 +44,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_csv_6",
@@ -92,7 +92,8 @@
       "id": "art_csv_14",
       "nombre": "ALBERTINA HARINA 000 X 25 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 400
     },
     {
       "id": "art_1796227264575",
@@ -360,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_64",
@@ -607,7 +608,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_104",
@@ -642,7 +643,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 108
     },
     {
       "id": "art_csv_111",
@@ -677,7 +678,7 @@
       "nombre": "DALOMO ACEITE DE OLIVA X 500 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_1789137475431",
@@ -710,7 +711,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 186
+      "tope": 190
     },
     {
       "id": "art_lista_118",
@@ -1189,7 +1190,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 64
     },
     {
       "id": "art_csv_188",
@@ -1409,7 +1410,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_232",
@@ -1779,7 +1780,7 @@
       "nombre": "MAYANA GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_280",
@@ -1943,7 +1944,8 @@
       "id": "art_1793192657927",
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 1
     },
     {
       "id": "art_csv_305",
@@ -2762,7 +2764,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 930
+      "tope": 912
     },
     {
       "id": "art_csv_435",
