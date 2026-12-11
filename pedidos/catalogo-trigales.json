@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T17:37:09.136Z",
+  "generado": "2026-12-11T18:07:28.043Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 94
     },
     {
       "id": "art_csv_29",
@@ -448,7 +448,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_83",
@@ -599,7 +599,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 254
+      "tope": 253
     },
     {
       "id": "art_csv_103",
@@ -708,7 +708,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 141
+      "tope": 139
     },
     {
       "id": "art_lista_118",
@@ -784,7 +784,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 167
+      "tope": 166
     },
     {
       "id": "art_csv_129",
@@ -923,7 +923,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_lista_153",
@@ -1834,7 +1834,7 @@
       "nombre": "MAYANA GRANA FANTASIA MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 205
+      "tope": 204
     },
     {
       "id": "art_csv_288",
@@ -2626,7 +2626,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 66
     },
     {
       "id": "art_csv_410",
@@ -2653,7 +2653,7 @@
       "nombre": "REGITECA GRASA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_1787875024663",
@@ -2715,7 +2715,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 159
     },
     {
       "id": "art_csv_428",
