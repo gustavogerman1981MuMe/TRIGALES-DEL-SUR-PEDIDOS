@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T18:07:28.043Z",
+  "generado": "2026-12-11T18:37:57.925Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -708,7 +708,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 138
     },
     {
       "id": "art_lista_118",
@@ -895,7 +895,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 136
     },
     {
       "id": "art_csv_148",
@@ -1723,7 +1723,7 @@
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 22
     },
     {
       "id": "art_csv_273",
