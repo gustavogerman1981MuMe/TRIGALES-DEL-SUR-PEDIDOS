@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T13:32:33.474Z",
+  "generado": "2026-12-11T14:03:03.327Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -10,7 +10,7 @@
       "nombre": "AGUILA BOMBON BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_3",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_43",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_64",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 161
+      "tope": 160
     },
     {
       "id": "art_csv_92",
@@ -538,21 +538,21 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_95",
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_96",
       "nombre": "CHACABUCO HARINA INTEGRAL X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_97",
@@ -573,7 +573,7 @@
       "nombre": "CHACABUCO MASA MADRE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 75
     },
     {
       "id": "art_csv_100",
@@ -608,7 +608,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_104",
@@ -710,7 +710,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 150
+      "tope": 149
     },
     {
       "id": "art_lista_118",
@@ -738,7 +738,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 311
+      "tope": 310
     },
     {
       "id": "art_1792190950457",
@@ -869,7 +869,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 136
     },
     {
       "id": "art_csv_143",
@@ -925,7 +925,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_lista_153",
@@ -1397,7 +1397,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 47
     },
     {
       "id": "art_csv_230",
@@ -1711,7 +1711,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 5
     },
     {
       "id": "art_csv_271",
@@ -1906,7 +1906,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_299",
@@ -2224,7 +2224,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 3",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_348",
@@ -2321,7 +2321,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_363",
@@ -2376,7 +2376,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_372",
@@ -2520,7 +2520,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_394",
@@ -2725,7 +2725,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_430",
@@ -2767,7 +2767,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 894
+      "tope": 888
     },
     {
       "id": "art_csv_435",
