@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T13:02:03.337Z",
+  "generado": "2026-12-11T13:32:33.474Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 85
     },
     {
       "id": "art_csv_43",
@@ -538,14 +538,14 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 85
     },
     {
       "id": "art_csv_95",
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 73
     },
     {
       "id": "art_csv_96",
@@ -657,7 +657,7 @@
       "nombre": "COCO RALLADO M X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 36
     },
     {
       "id": "art_csv_113",
@@ -710,7 +710,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 150
     },
     {
       "id": "art_lista_118",
@@ -827,14 +827,15 @@
       "id": "art_csv_135",
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 60
     },
     {
       "id": "art_csv_136",
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 96
     },
     {
       "id": "art_csv_137",
@@ -889,7 +890,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_csv_147",
@@ -1396,7 +1397,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_230",
@@ -1450,7 +1451,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_238",
@@ -1484,7 +1485,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_1791978604769",
@@ -1717,7 +1718,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 58
     },
     {
       "id": "art_csv_272",
@@ -1987,7 +1988,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 61
     },
     {
       "id": "art_csv_310",
@@ -2525,13 +2526,15 @@
       "id": "art_csv_394",
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
-      "hay": true
+      "hay": true,
+      "tope": 20
     },
     {
       "id": "art_csv_393",
       "nombre": "PASAS DE UVA X 10 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 17
     },
     {
       "id": "art_1787492078727",
@@ -2660,7 +2663,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_1787875043846",
@@ -2681,7 +2684,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 156
+      "tope": 516
     },
     {
       "id": "art_csv_423",
@@ -2728,7 +2731,8 @@
       "id": "art_csv_430",
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 250
     },
     {
       "id": "art_csv_431",
@@ -2948,7 +2952,7 @@
       "nombre": "TAXONERA MERMELADA FRUTO DEL BOSQUE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_468",
