@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T12:01:03.329Z",
+  "generado": "2026-12-11T12:31:33.345Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -197,14 +197,14 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 20
     },
     {
       "id": "art_csv_37",
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 40
     },
     {
       "id": "art_csv_38",
@@ -368,7 +368,7 @@
       "nombre": "CALSA MAX FN X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_65",
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 66
     },
     {
       "id": "art_csv_73",
@@ -545,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_96",
@@ -710,7 +710,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 178
+      "tope": 174
     },
     {
       "id": "art_lista_118",
@@ -731,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 173
+      "tope": 169
     },
     {
       "id": "art_lista_121",
@@ -1389,7 +1389,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_229",
@@ -1403,7 +1403,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 44
     },
     {
       "id": "art_csv_231",
@@ -1546,7 +1546,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_1787598090761",
@@ -1574,7 +1574,7 @@
       "nombre": "LOCOCO ADOBO PARA PIZZA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_254",
@@ -1595,7 +1595,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_253",
@@ -2057,7 +2057,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_321",
@@ -2078,7 +2078,7 @@
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_1795532341827",
@@ -2605,7 +2605,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_408",
@@ -2619,7 +2619,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 112
     },
     {
       "id": "art_csv_409",
@@ -2660,7 +2660,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 80
     },
     {
       "id": "art_1787875043846",
@@ -2681,7 +2681,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 158
+      "tope": 156
     },
     {
       "id": "art_csv_423",
