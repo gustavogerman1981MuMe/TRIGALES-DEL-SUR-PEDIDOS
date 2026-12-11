@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T19:08:27.771Z",
+  "generado": "2026-12-11T19:39:28.055Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -286,7 +286,7 @@
       "nombre": "CALSA FLOR ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 10
     },
     {
       "id": "art_csv_52",
@@ -306,7 +306,8 @@
       "id": "art_csv_55",
       "nombre": "CALSA GARCIA RICOTA X 3 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 4
     },
     {
       "id": "art_csv_57",
@@ -327,7 +328,7 @@
       "nombre": "CALSA KOLAROMA LIMON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 5
     },
     {
       "id": "art_csv_60",
@@ -360,7 +361,8 @@
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 80
     },
     {
       "id": "art_csv_64",
