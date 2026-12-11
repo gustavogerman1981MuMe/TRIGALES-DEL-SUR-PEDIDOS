@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T16:35:33.034Z",
+  "generado": "2026-12-11T17:06:28.052Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -509,14 +509,14 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 788
+      "tope": 786
     },
     {
       "id": "art_csv_90",
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 158
     },
     {
       "id": "art_csv_92",
@@ -826,7 +826,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_136",
@@ -1291,7 +1291,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_215",
@@ -1388,7 +1388,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_229",
@@ -1409,7 +1409,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_232",
@@ -1449,7 +1449,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_238",
@@ -1518,14 +1518,14 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 48
     },
     {
       "id": "art_csv_247",
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHOCOLATE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_csv_248",
@@ -1594,7 +1594,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_253",
@@ -1655,7 +1655,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 91
     },
     {
       "id": "art_csv_267",
