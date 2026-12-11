@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-11T15:04:03.335Z",
+  "generado": "2026-12-11T15:34:33.023Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 95
     },
     {
       "id": "art_csv_29",
@@ -516,7 +516,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 159
     },
     {
       "id": "art_csv_92",
@@ -730,7 +730,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 165
+      "tope": 164
     },
     {
       "id": "art_lista_121",
@@ -1154,7 +1154,7 @@
       "nombre": "FAINALIND X 200 GS.",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 189
+      "tope": 187
     },
     {
       "id": "art_csv_183",
@@ -1313,7 +1313,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_1788115864404",
@@ -1663,7 +1663,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_266",
@@ -2430,7 +2430,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_379",
@@ -2607,7 +2607,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 74
     },
     {
       "id": "art_csv_408",
