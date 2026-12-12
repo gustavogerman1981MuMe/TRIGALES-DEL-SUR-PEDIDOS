@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T13:02:30.071Z",
+  "generado": "2026-12-12T13:33:33.469Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_17",
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 90
     },
     {
       "id": "art_csv_29",
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_37",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 77
     },
     {
       "id": "art_csv_43",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 53
     },
     {
       "id": "art_csv_73",
@@ -511,7 +511,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 786
+      "tope": 785
     },
     {
       "id": "art_csv_90",
@@ -643,7 +643,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_csv_111",
@@ -731,14 +731,14 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 160
     },
     {
       "id": "art_lista_121",
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 305
+      "tope": 301
     },
     {
       "id": "art_1792190950457",
@@ -1113,7 +1113,7 @@
       "nombre": "EMETH HARINA DE MALTA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_lista_178",
@@ -1266,7 +1266,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_210",
@@ -1335,7 +1335,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 185
+      "tope": 173
     },
     {
       "id": "art_csv_219",
@@ -1397,14 +1397,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_231",
@@ -1710,14 +1710,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 180
+      "tope": 176
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 43
     },
     {
       "id": "art_csv_272",
@@ -1905,7 +1905,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_299",
@@ -2043,7 +2043,7 @@
       "nombre": "MORANDO CONDIMENTADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_1795605269582",
@@ -2525,7 +2525,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_393",
@@ -2606,7 +2606,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_408",
@@ -2730,7 +2730,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 249
+      "tope": 247
     },
     {
       "id": "art_csv_431",
