@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T16:06:25.903Z",
+  "generado": "2026-12-12T16:36:29.625Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 51
     },
     {
       "id": "art_csv_64",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 39
     },
     {
       "id": "art_csv_73",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 32
     },
     {
       "id": "art_csv_71",
@@ -510,14 +510,14 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 785
+      "tope": 784
     },
     {
       "id": "art_csv_90",
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 154
+      "tope": 152
     },
     {
       "id": "art_csv_92",
@@ -635,7 +635,7 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_109",
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 107
     },
     {
       "id": "art_csv_143",
@@ -1161,7 +1161,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_184",
@@ -1189,7 +1189,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 56
     },
     {
       "id": "art_csv_188",
@@ -1334,7 +1334,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 173
+      "tope": 170
     },
     {
       "id": "art_csv_219",
@@ -1389,7 +1389,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 52
     },
     {
       "id": "art_csv_229",
@@ -1484,7 +1484,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_1791978604769",
@@ -1546,7 +1546,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_1787598090761",
@@ -1595,7 +1595,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_253",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 80
     },
     {
       "id": "art_csv_267",
@@ -1710,7 +1710,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 148
     },
     {
       "id": "art_csv_271",
@@ -2022,14 +2022,14 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 14
     },
     {
       "id": "art_csv_317",
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_318",
@@ -2071,7 +2071,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 124
+      "tope": 118
     },
     {
       "id": "art_csv_324",
@@ -2374,7 +2374,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 4
     },
     {
       "id": "art_csv_372",
@@ -2429,7 +2429,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_379",
@@ -2518,7 +2518,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_394",
