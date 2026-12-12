@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T15:05:30.058Z",
+  "generado": "2026-12-12T15:36:00.055Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_73",
@@ -1396,7 +1396,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_csv_230",
@@ -1483,7 +1483,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_1791978604769",
@@ -1580,7 +1580,7 @@
       "nombre": "LOCOCO AJI MOLIDO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_256",
@@ -1608,7 +1608,7 @@
       "nombre": "LOCOCO PIMENTON X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_259",
@@ -1709,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 161
     },
     {
       "id": "art_csv_271",
@@ -1911,14 +1911,14 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_300",
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_1796482690661",
@@ -2035,7 +2035,7 @@
       "nombre": "MORANDO ANCHOAS FILET",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_319",
