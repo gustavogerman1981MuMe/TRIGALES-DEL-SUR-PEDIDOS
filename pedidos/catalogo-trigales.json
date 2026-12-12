@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T12:32:00.056Z",
+  "generado": "2026-12-12T13:02:30.071Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -422,7 +422,7 @@
       "nombre": "CAMPOS LARGOS ACEITE X 4 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 46
     },
     {
       "id": "art_csv_76",
@@ -710,7 +710,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 138
+      "tope": 137
     },
     {
       "id": "art_lista_118",
@@ -869,7 +869,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 133
     },
     {
       "id": "art_csv_143",
@@ -1709,14 +1709,15 @@
       "id": "art_csv_270",
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 180
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_272",
@@ -2552,7 +2553,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT LECHE X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_csv_401",
