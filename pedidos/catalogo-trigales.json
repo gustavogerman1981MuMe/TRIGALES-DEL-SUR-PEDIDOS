@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T14:04:33.184Z",
+  "generado": "2026-12-12T14:35:00.058Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -401,8 +401,7 @@
       "id": "art_csv_73",
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_74",
@@ -443,7 +442,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_81",
@@ -546,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 69
     },
     {
       "id": "art_csv_96",
@@ -643,14 +642,14 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 89
     },
     {
       "id": "art_csv_111",
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 107
     },
     {
       "id": "art_1792673553644",
@@ -670,7 +669,7 @@
       "nombre": "CURICO CEREZA AL MARRASCHINO CON CABO X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 25
     },
     {
       "id": "art_csv_116",
@@ -786,21 +785,21 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 162
     },
     {
       "id": "art_csv_129",
       "nombre": "DEWEY POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_130",
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_132",
@@ -862,7 +861,7 @@
       "nombre": "EGRAMAR MARGARINA MASA ORO SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_csv_142",
@@ -960,7 +959,7 @@
       "nombre": "EMETH COLORANTE AMARILLO X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_lista_158",
@@ -1085,14 +1084,14 @@
       "nombre": "EMETH ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_lista_175",
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_lista_176",
@@ -1218,7 +1217,7 @@
       "nombre": "GELBRIX JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_197",
@@ -1342,7 +1341,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 41
     },
     {
       "id": "art_csv_221",
@@ -1369,7 +1368,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_225",
@@ -1397,7 +1396,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 28
     },
     {
       "id": "art_csv_230",
@@ -1710,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 150
+      "tope": 162
     },
     {
       "id": "art_csv_271",
@@ -1835,7 +1834,7 @@
       "nombre": "MAYANA GRANA FANTASIA MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 204
+      "tope": 203
     },
     {
       "id": "art_csv_288",
@@ -1980,7 +1979,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 85
     },
     {
       "id": "art_csv_311",
@@ -2106,7 +2105,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_330",
@@ -2525,7 +2524,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 13
     },
     {
       "id": "art_csv_393",
@@ -2587,7 +2586,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_407",
@@ -2606,7 +2605,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_csv_408",
@@ -2620,7 +2619,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 92
     },
     {
       "id": "art_csv_409",
@@ -2661,7 +2660,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 68
     },
     {
       "id": "art_1787875043846",
@@ -2984,7 +2983,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_470",
