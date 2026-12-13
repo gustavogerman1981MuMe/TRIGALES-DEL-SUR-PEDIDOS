@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-13T19:07:58.113Z",
+  "generado": "2026-12-13T19:38:28.118Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -820,7 +820,7 @@
       "nombre": "DOS ANCLAS SAL FINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 17
     },
     {
       "id": "art_csv_135",
