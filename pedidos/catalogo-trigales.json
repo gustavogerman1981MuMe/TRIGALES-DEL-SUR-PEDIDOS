@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-14T15:03:21.265Z",
+  "generado": "2026-12-14T15:33:40.403Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -58,7 +58,7 @@
       "nombre": "AGUILA MEDALLON SEMI AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 134
+      "tope": 133
     },
     {
       "id": "art_lista_5",
@@ -362,7 +362,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_64",
@@ -524,7 +524,7 @@
       "nombre": "CHACABUCO 00 PIZZA NAPOLITANA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 130
     },
     {
       "id": "art_csv_93",
@@ -607,7 +607,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_csv_104",
@@ -642,7 +642,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 70
     },
     {
       "id": "art_csv_111",
@@ -709,7 +709,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 95
     },
     {
       "id": "art_lista_118",
@@ -792,7 +792,7 @@
       "nombre": "DEWEY POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_130",
@@ -903,7 +903,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_149",
@@ -1716,7 +1716,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 23
     },
     {
       "id": "art_csv_272",
@@ -2056,7 +2056,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_321",
@@ -2332,7 +2332,7 @@
       "nombre": "PAPELERA BOLSA DE CONSORCIO DE 90 X 1.2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_csv_366",
@@ -2640,7 +2640,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 258
+      "tope": 257
     },
     {
       "id": "art_1787874894968",
@@ -2764,7 +2764,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 859
+      "tope": 857
     },
     {
       "id": "art_csv_435",
