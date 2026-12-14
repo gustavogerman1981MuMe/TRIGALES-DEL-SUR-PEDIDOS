@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-14T13:01:10.399Z",
+  "generado": "2026-12-14T13:31:40.390Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -232,7 +232,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_42",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 267
+      "tope": 265
     },
     {
       "id": "art_1791037599145",
@@ -362,14 +362,14 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_64",
       "nombre": "CALSA MAX FN X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 1
     },
     {
       "id": "art_csv_65",
@@ -716,14 +716,14 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 528
+      "tope": 512
     },
     {
       "id": "art_lista_119",
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 27
     },
     {
       "id": "art_lista_120",
@@ -737,7 +737,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 297
+      "tope": 293
     },
     {
       "id": "art_1792190950457",
@@ -799,7 +799,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 46
     },
     {
       "id": "art_csv_132",
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 81
     },
     {
       "id": "art_csv_143",
@@ -903,7 +903,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_149",
@@ -924,14 +924,14 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_lista_153",
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 101
     },
     {
       "id": "art_lista_154",
@@ -1112,7 +1112,7 @@
       "nombre": "EMETH HARINA DE MALTA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_lista_178",
@@ -1203,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 102
+      "tope": 98
     },
     {
       "id": "art_csv_191",
@@ -1334,7 +1334,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 166
     },
     {
       "id": "art_csv_219",
@@ -1368,7 +1368,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_225",
@@ -1449,7 +1449,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_238",
@@ -1979,7 +1979,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 83
     },
     {
       "id": "art_csv_311",
@@ -2105,7 +2105,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_330",
@@ -2653,21 +2653,21 @@
       "nombre": "REGITECA GRASA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 7
     },
     {
       "id": "art_1787875024663",
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 52
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 80
     },
     {
       "id": "art_1788967922508",
@@ -2780,12 +2780,6 @@
       "hay": false
     },
     {
-      "id": "art_csv_436",
-      "nombre": "SILVIA QUESO TYBO",
-      "familia": "GENERAL",
-      "hay": false
-    },
-    {
       "id": "art_csv_437",
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
@@ -2846,7 +2840,7 @@
       "nombre": "TAXONERA FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_1794921187321",
@@ -2887,7 +2881,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_452",
