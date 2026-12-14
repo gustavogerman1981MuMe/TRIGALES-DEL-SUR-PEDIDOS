@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-14T12:30:40.401Z",
+  "generado": "2026-12-14T13:01:10.399Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_71",
@@ -709,7 +709,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 100
     },
     {
       "id": "art_lista_118",
@@ -2757,7 +2757,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 31
     },
     {
       "id": "art_1787508781215",
