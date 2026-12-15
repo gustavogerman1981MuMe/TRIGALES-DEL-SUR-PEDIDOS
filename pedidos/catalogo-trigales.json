@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T17:21:34.974Z",
+  "generado": "2026-12-15T17:52:04.970Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -407,7 +407,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_71",
@@ -516,7 +516,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 142
     },
     {
       "id": "art_csv_92",
@@ -2067,7 +2067,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 114
     },
     {
       "id": "art_csv_324",
