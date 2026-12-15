@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T18:53:04.976Z",
+  "generado": "2026-12-15T19:23:34.970Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1375,7 +1375,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_227",
