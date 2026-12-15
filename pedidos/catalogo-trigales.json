@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T15:19:36.729Z",
+  "generado": "2026-12-15T15:50:04.830Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -10,14 +10,14 @@
       "nombre": "AGUILA BOMBON BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 59
     },
     {
       "id": "art_csv_3",
       "nombre": "AGUILA BOMBON SEMI/AMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 48
     },
     {
       "id": "art_csv_11",
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 57
     },
     {
       "id": "art_csv_17",
@@ -134,7 +134,7 @@
       "nombre": "ARGENFRUT MICRO CEREAL NEGRO LECHE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_1789125724382",
@@ -286,7 +286,7 @@
       "nombre": "CALSA FLOR ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_52",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 18
     },
     {
       "id": "art_csv_73",
@@ -627,7 +627,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 137
     },
     {
       "id": "art_csv_108",
@@ -655,7 +655,7 @@
       "nombre": "COCO RALLADO M X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_113",
@@ -1402,7 +1402,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_231",
@@ -1660,7 +1660,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 17
     },
     {
       "id": "art_csv_266",
@@ -1743,7 +1743,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 12
     },
     {
       "id": "art_csv_276",
@@ -2097,7 +2097,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 169
+      "tope": 168
     },
     {
       "id": "art_1795791682530",
@@ -2762,7 +2762,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 789
+      "tope": 787
     },
     {
       "id": "art_csv_435",
