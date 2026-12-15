@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T17:52:04.970Z",
+  "generado": "2026-12-15T18:22:34.973Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -355,13 +355,15 @@
       "id": "art_1794849615830",
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 280
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 160
     },
     {
       "id": "art_csv_64",
@@ -394,7 +396,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 11
     },
     {
       "id": "art_csv_73",
@@ -1061,7 +1063,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_lista_172",
@@ -1394,7 +1396,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_230",
@@ -1562,7 +1564,7 @@
       "nombre": "LICOR RON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_252",
