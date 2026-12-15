@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T13:35:11.801Z",
+  "generado": "2026-12-15T14:05:41.642Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 78
     },
     {
       "id": "art_csv_29",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 143
     },
     {
       "id": "art_csv_92",
@@ -600,21 +600,21 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 249
+      "tope": 248
     },
     {
       "id": "art_csv_103",
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 15
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 134
     },
     {
       "id": "art_csv_106",
@@ -627,7 +627,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 141
+      "tope": 139
     },
     {
       "id": "art_csv_108",
@@ -708,7 +708,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 72
     },
     {
       "id": "art_lista_118",
@@ -729,7 +729,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 143
     },
     {
       "id": "art_lista_121",
@@ -833,7 +833,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 79
     },
     {
       "id": "art_csv_137",
@@ -965,7 +965,7 @@
       "nombre": "EMETH COLORANTE CARAMELO PURO X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 16
     },
     {
       "id": "art_lista_159",
@@ -1395,7 +1395,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 11
     },
     {
       "id": "art_csv_230",
@@ -1427,7 +1427,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_235",
@@ -1516,7 +1516,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_247",
@@ -1708,7 +1708,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 90
     },
     {
       "id": "art_csv_271",
@@ -1743,7 +1743,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_276",
@@ -2145,7 +2145,7 @@
       "nombre": "PAMPERO MIEL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 49
     },
     {
       "id": "art_csv_337",
@@ -2603,7 +2603,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 69
     },
     {
       "id": "art_csv_408",
@@ -2624,7 +2624,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 36
     },
     {
       "id": "art_csv_410",
@@ -2658,14 +2658,14 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 34
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 71
     },
     {
       "id": "art_1788967922508",
@@ -2905,7 +2905,7 @@
       "nombre": "TAXONERA MERMELADA DE FRAMBUESA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_456",
