@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T16:51:12.131Z",
+  "generado": "2026-12-15T17:21:34.974Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -394,7 +394,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 14
     },
     {
       "id": "art_csv_73",
@@ -728,7 +728,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 142
     },
     {
       "id": "art_lista_121",
@@ -1651,7 +1651,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 172
+      "tope": 171
     },
     {
       "id": "art_csv_267",
@@ -2656,7 +2656,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 30
     },
     {
       "id": "art_1787875043846",
@@ -2669,8 +2669,7 @@
       "id": "art_1788967922508",
       "nombre": "REGITECA MATILDA GRASA PRIMER JUGO X 20 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_422",
