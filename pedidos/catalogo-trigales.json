@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T18:22:34.973Z",
+  "generado": "2026-12-15T18:53:04.976Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -363,7 +363,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 159
     },
     {
       "id": "art_csv_64",
@@ -1653,7 +1653,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 171
+      "tope": 156
     },
     {
       "id": "art_csv_267",
