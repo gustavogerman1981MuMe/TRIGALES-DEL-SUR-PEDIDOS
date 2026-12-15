@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T13:04:41.781Z",
+  "generado": "2026-12-15T13:35:11.801Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -798,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 195
+      "tope": 193
     },
     {
       "id": "art_csv_132",
@@ -1388,7 +1388,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 45
     },
     {
       "id": "art_csv_229",
@@ -2295,21 +2295,21 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 20X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 48
     },
     {
       "id": "art_csv_359",
       "nombre": "PAPELERA BOLSA DE ARRANQUE 25 X 35",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 38
     },
     {
       "id": "art_csv_361",
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_362",
@@ -2727,7 +2727,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 219
+      "tope": 211
     },
     {
       "id": "art_csv_431",
@@ -2762,7 +2762,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 797
+      "tope": 789
     },
     {
       "id": "art_csv_435",
@@ -2947,7 +2947,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 29
     },
     {
       "id": "art_1795776857085",
