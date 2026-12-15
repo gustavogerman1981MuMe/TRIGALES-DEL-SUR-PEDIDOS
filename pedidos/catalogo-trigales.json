@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T11:59:30.889Z",
+  "generado": "2026-12-15T12:34:11.780Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 61
     },
     {
       "id": "art_csv_17",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 261
+      "tope": 239
     },
     {
       "id": "art_1791037599145",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 23
     },
     {
       "id": "art_csv_73",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 19
     },
     {
       "id": "art_csv_71",
@@ -442,7 +442,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 7
     },
     {
       "id": "art_csv_81",
@@ -496,7 +496,7 @@
       "nombre": "CAYFAR MEMBRILLO EN BARRA  X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 56
     },
     {
       "id": "art_1790350029830",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 145
     },
     {
       "id": "art_csv_92",
@@ -620,8 +620,7 @@
       "id": "art_csv_106",
       "nombre": "CHI EME- L LECHE X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 9
+      "hay": false
     },
     {
       "id": "art_csv_105",
@@ -737,7 +736,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 289
+      "tope": 285
     },
     {
       "id": "art_1792190950457",
@@ -799,14 +798,14 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 195
     },
     {
       "id": "art_csv_132",
       "nombre": "DOBLE VIA SAL GRUESA LAVADA Y SECA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 28
     },
     {
       "id": "art_csv_133",
@@ -854,7 +853,7 @@
       "nombre": "EGRAMAR GRASA GUSTAGRAS REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_csv_141",
@@ -952,7 +951,7 @@
       "nombre": "EMETH CARAMELO LIQUIDO X 1 1/4 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_lista_157",
@@ -1375,7 +1374,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 88
     },
     {
       "id": "art_csv_227",
@@ -1403,7 +1402,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_231",
@@ -1655,21 +1654,21 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 293
+      "tope": 413
     },
     {
       "id": "art_csv_267",
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 47
     },
     {
       "id": "art_csv_266",
       "nombre": "LUGO MUZZARELLA PLANCHA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 18
     },
     {
       "id": "art_csv_268",
@@ -1710,7 +1709,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_csv_271",
@@ -1980,7 +1979,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 81
     },
     {
       "id": "art_csv_311",
@@ -2737,7 +2736,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 8
     },
     {
       "id": "art_csv_429",
@@ -2765,7 +2764,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 851
+      "tope": 797
     },
     {
       "id": "art_csv_435",
@@ -2791,7 +2790,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 83
     },
     {
       "id": "art_csv_439",
@@ -2936,7 +2935,7 @@
       "nombre": "TAXONERA MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 31
     },
     {
       "id": "art_csv_460",
