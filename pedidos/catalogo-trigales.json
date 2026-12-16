@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-16T18:11:23.642Z",
+  "generado": "2026-12-16T18:41:53.637Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -642,7 +642,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 64
     },
     {
       "id": "art_csv_111",
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 54
     },
     {
       "id": "art_csv_143",
@@ -1203,7 +1203,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 76
     },
     {
       "id": "art_csv_191",
@@ -1656,7 +1656,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 138
     },
     {
       "id": "art_csv_267",
@@ -1724,8 +1724,7 @@
       "id": "art_csv_272",
       "nombre": "MARIMIL RICOTA X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 10
+      "hay": false
     },
     {
       "id": "art_csv_273",
@@ -2790,7 +2789,7 @@
       "id": "art_csv_437",
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
-      "hay": true
+      "hay": false
     },
     {
       "id": "art_csv_438",
@@ -3074,7 +3073,7 @@
       "nombre": "VINAGRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 1
     }
   ],
   "ofertas": [
