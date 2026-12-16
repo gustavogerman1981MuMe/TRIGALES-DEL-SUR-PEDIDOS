@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-16T17:41:04.841Z",
+  "generado": "2026-12-16T18:11:23.642Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 230
+      "tope": 228
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 123
+      "tope": 122
     },
     {
       "id": "art_csv_64",
@@ -566,7 +566,7 @@
       "nombre": "CHACABUCO HARINA MASA MADRE X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 9
     },
     {
       "id": "art_csv_98",
@@ -709,7 +709,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 48
     },
     {
       "id": "art_lista_118",
@@ -834,7 +834,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 159
+      "tope": 158
     },
     {
       "id": "art_csv_137",
@@ -1396,7 +1396,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 63
     },
     {
       "id": "art_csv_230",
@@ -2300,7 +2300,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 20X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_csv_359",
@@ -2669,7 +2669,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_1788967922508",
