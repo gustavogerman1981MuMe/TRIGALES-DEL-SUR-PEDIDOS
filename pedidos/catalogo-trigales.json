@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-15T19:58:39.655Z",
+  "generado": "2026-12-16T11:00:09.375Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -113,7 +113,7 @@
       "nombre": "ANANA X 0.800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 33
     },
     {
       "id": "art_csv_21",
@@ -518,7 +518,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 136
     },
     {
       "id": "art_csv_92",
@@ -546,7 +546,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 60
     },
     {
       "id": "art_csv_96",
@@ -635,7 +635,7 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 78
     },
     {
       "id": "art_csv_109",
@@ -744,7 +744,7 @@
       "nombre": "DANICA OLEOMARGARINA X 20KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_122",
@@ -1161,7 +1161,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_csv_184",
@@ -1258,7 +1258,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_209",
@@ -1327,7 +1327,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 12
     },
     {
       "id": "art_csv_218",
@@ -1955,7 +1955,7 @@
       "nombre": "MILKAUT PROVOLONE X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_307",
@@ -1983,7 +1983,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 50
     },
     {
       "id": "art_csv_310",
@@ -2766,7 +2766,7 @@
       "nombre": "SILVIA QUESO AZUL X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_1794236851714",
