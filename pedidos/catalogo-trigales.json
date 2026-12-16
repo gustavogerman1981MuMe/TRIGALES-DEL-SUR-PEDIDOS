@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-16T11:30:39.664Z",
+  "generado": "2026-12-16T12:01:09.660Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -162,14 +162,13 @@
       "nombre": "AZUCAR COMUN X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 48
     },
     {
       "id": "art_csv_30",
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 3
+      "hay": false
     },
     {
       "id": "art_csv_33",
@@ -389,33 +388,36 @@
       "id": "art_csv_70",
       "nombre": "CAMI TAPAS COPETIN X 5 DOCENAS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 1
     },
     {
       "id": "art_csv_72",
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 106
     },
     {
       "id": "art_csv_73",
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 5
     },
     {
       "id": "art_csv_74",
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 51
     },
     {
       "id": "art_csv_71",
       "nombre": "CAMI TAPAS PASTELITOS X 2,5 DOCENAS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 1
     },
     {
       "id": "art_csv_75",
@@ -429,7 +431,7 @@
       "nombre": "CAÑUELA ACEITE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 138
     },
     {
       "id": "art_csv_79",
@@ -517,7 +519,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 127
+      "tope": 126
     },
     {
       "id": "art_csv_92",
@@ -634,7 +636,7 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_csv_109",
@@ -729,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 141
     },
     {
       "id": "art_lista_121",
@@ -819,7 +821,7 @@
       "nombre": "DOS ANCLAS SAL FINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 14
     },
     {
       "id": "art_csv_135",
@@ -1034,7 +1036,7 @@
       "nombre": "EMETH ESENCIA LIMON X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 5
     },
     {
       "id": "art_lista_168",
@@ -1333,7 +1335,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 136
     },
     {
       "id": "art_csv_219",
@@ -1478,7 +1480,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_1791978604769",
@@ -1712,7 +1714,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 8
     },
     {
       "id": "art_csv_272",
@@ -2307,7 +2309,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_362",
@@ -2581,7 +2583,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_407",
@@ -2675,7 +2677,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 482
+      "tope": 480
     },
     {
       "id": "art_csv_423",
@@ -2723,7 +2725,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 208
+      "tope": 183
     },
     {
       "id": "art_csv_431",
@@ -3032,7 +3034,7 @@
       "nombre": "UAILE LECHE EN POLVO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_465",
