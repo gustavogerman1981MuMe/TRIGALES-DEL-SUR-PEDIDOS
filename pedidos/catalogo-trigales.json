@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T15:03:37.831Z",
+  "generado": "2026-12-17T15:35:27.953Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -354,7 +354,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 280
+      "tope": 279
     },
     {
       "id": "art_csv_63",
@@ -728,7 +728,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 135
     },
     {
       "id": "art_lista_121",
@@ -1524,7 +1524,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 52
     },
     {
       "id": "art_csv_247",
@@ -1688,7 +1688,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_1791201550463",
@@ -1716,7 +1716,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 31
     },
     {
       "id": "art_csv_271",
@@ -1785,7 +1785,7 @@
       "nombre": "MAYANA GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_280",
@@ -1889,7 +1889,7 @@
       "nombre": "MILKAUT CHEDDAR 48 FETAS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_295",
@@ -2690,7 +2690,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 474
+      "tope": 473
     },
     {
       "id": "art_csv_423",
