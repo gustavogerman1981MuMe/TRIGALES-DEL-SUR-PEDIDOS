@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T17:06:30.674Z",
+  "generado": "2026-12-17T17:36:57.685Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 51
     },
     {
       "id": "art_csv_17",
@@ -824,7 +824,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 152
     },
     {
       "id": "art_csv_136",
@@ -1551,7 +1551,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_1787598090761",
@@ -2382,7 +2382,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 198
+      "tope": 98
     },
     {
       "id": "art_csv_372",
@@ -2887,7 +2887,7 @@
       "nombre": "TAXONERA HIGO EN ALMIBAR X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 50
     },
     {
       "id": "art_csv_450",
