@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T16:36:00.679Z",
+  "generado": "2026-12-17T17:06:30.674Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 223
+      "tope": 222
     },
     {
       "id": "art_1791037599145",
@@ -543,7 +543,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 141
     },
     {
       "id": "art_csv_96",
@@ -1338,7 +1338,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 114
+      "tope": 110
     },
     {
       "id": "art_csv_219",
@@ -1716,14 +1716,13 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 27
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_csv_272",
