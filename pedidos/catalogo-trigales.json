@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T18:38:30.674Z",
+  "generado": "2026-12-17T18:51:45.669Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -441,7 +441,8 @@
       "id": "art_csv_80",
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 22
     },
     {
       "id": "art_csv_81",
@@ -659,7 +660,8 @@
       "id": "art_csv_113",
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 120
     },
     {
       "id": "art_csv_115",
@@ -1749,7 +1751,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 40
     },
     {
       "id": "art_csv_276",
