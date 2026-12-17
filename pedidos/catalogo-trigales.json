@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T14:02:37.835Z",
+  "generado": "2026-12-17T14:33:07.524Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 57
     },
     {
       "id": "art_csv_29",
@@ -387,15 +387,14 @@
       "id": "art_csv_70",
       "nombre": "CAMI TAPAS COPETIN X 5 DOCENAS",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_72",
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_73",
@@ -708,7 +707,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_lista_118",
@@ -1395,14 +1394,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 98
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 52
     },
     {
       "id": "art_csv_230",
@@ -1490,7 +1489,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_1791978604769",
@@ -2001,7 +2000,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1793900943515",
@@ -2577,7 +2576,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 170
     },
     {
       "id": "art_1793189392458",
@@ -2597,7 +2596,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 16
     },
     {
       "id": "art_csv_407",
@@ -2609,7 +2608,8 @@
       "id": "art_1796216582025",
       "nombre": "PURATOS TEGRAL PANETTONE X 10 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 1
     },
     {
       "id": "art_1787488935989",
