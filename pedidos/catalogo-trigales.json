@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T12:31:07.827Z",
+  "generado": "2026-12-17T13:01:37.829Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -238,7 +238,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_43",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 99
     },
     {
       "id": "art_csv_64",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 81
     },
     {
       "id": "art_csv_73",
@@ -546,7 +546,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 143
     },
     {
       "id": "art_csv_96",
@@ -608,14 +608,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 126
+      "tope": 123
     },
     {
       "id": "art_csv_106",
@@ -709,7 +709,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 27
     },
     {
       "id": "art_lista_118",
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 138
     },
     {
       "id": "art_csv_143",
@@ -1189,7 +1189,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 41
     },
     {
       "id": "art_csv_188",
@@ -1341,7 +1341,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 427
+      "tope": 402
     },
     {
       "id": "art_csv_221",
@@ -1397,7 +1397,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 59
     },
     {
       "id": "art_csv_230",
@@ -1643,7 +1643,7 @@
       "nombre": "LODISER ALPINO TABLETA LECHE X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_264",
@@ -1664,7 +1664,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 13
     },
     {
       "id": "art_csv_266",
@@ -1719,7 +1719,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_csv_272",
@@ -2031,7 +2031,7 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_318",
@@ -2238,13 +2238,15 @@
       "id": "art_csv_349",
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 5",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 16
     },
     {
       "id": "art_csv_350",
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 6",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 12
     },
     {
       "id": "art_csv_351",
@@ -2258,7 +2260,7 @@
       "nombre": "PAPELERA BLONDA BLANCA NUMERO 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 11
     },
     {
       "id": "art_csv_353",
@@ -2286,7 +2288,7 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 45 X 60",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 74
     },
     {
       "id": "art_csv_357",
@@ -2314,7 +2316,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 31
     },
     {
       "id": "art_csv_362",
@@ -2328,7 +2330,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 30
     },
     {
       "id": "art_csv_365",
@@ -2369,20 +2371,22 @@
       "id": "art_1788455390007",
       "nombre": "PAPELERA BOLSAS DE ARRANQUE 60X90",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 12
     },
     {
       "id": "art_csv_370",
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 199
     },
     {
       "id": "art_csv_372",
       "nombre": "PAPELERA CARTUCHOS NUMERO 4A",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 32
     },
     {
       "id": "art_csv_373",
@@ -2396,7 +2400,7 @@
       "nombre": "PAPELERA CARTUCHOS NUMERO 7",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 24
     },
     {
       "id": "art_csv_375",
@@ -2417,7 +2421,7 @@
       "nombre": "PAPELERA FAJAS TIRA SATINADA 70 CM X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 11
     },
     {
       "id": "art_csv_377",
@@ -2430,7 +2434,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 59
     },
     {
       "id": "art_csv_379",
@@ -2471,7 +2475,7 @@
       "nombre": "PAPELERA PAPEL FILM ECONOMICO X 38 CM",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 30
     },
     {
       "id": "art_csv_385",
@@ -2485,7 +2489,7 @@
       "nombre": "PAPELERA PAPEL SUELTO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 56
     },
     {
       "id": "art_csv_388",
@@ -2519,7 +2523,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 1
+      "tope": 20
     },
     {
       "id": "art_csv_394",
@@ -2716,7 +2720,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 150
+      "tope": 149
     },
     {
       "id": "art_csv_428",
@@ -3046,7 +3050,7 @@
       "nombre": "UAILE POLVO PARA HORNEAR X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_466",
