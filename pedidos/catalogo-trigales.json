@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T14:33:07.524Z",
+  "generado": "2026-12-17T15:03:37.831Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 226
+      "tope": 225
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 57
     },
     {
       "id": "art_csv_64",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 121
     },
     {
       "id": "art_csv_92",
@@ -1331,7 +1331,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_218",
@@ -1345,7 +1345,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 402
+      "tope": 399
     },
     {
       "id": "art_csv_221",
@@ -1661,7 +1661,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 136
     },
     {
       "id": "art_csv_267",
@@ -1688,7 +1688,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_1791201550463",
@@ -1917,14 +1917,14 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_300",
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_1796482690661",
@@ -2042,7 +2042,7 @@
       "nombre": "MORANDO ANCHOAS FILET",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_319",
@@ -2063,7 +2063,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 33
     },
     {
       "id": "art_csv_321",
@@ -2383,7 +2383,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 202
     },
     {
       "id": "art_csv_372",
@@ -2548,7 +2548,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_399",
@@ -2608,8 +2608,7 @@
       "id": "art_1796216582025",
       "nombre": "PURATOS TEGRAL PANETTONE X 10 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_1787488935989",
@@ -2671,7 +2670,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_1787875043846",
@@ -2691,7 +2690,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 478
+      "tope": 474
     },
     {
       "id": "art_csv_423",
@@ -2732,7 +2731,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_430",
