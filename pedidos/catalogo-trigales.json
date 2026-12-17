@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T17:36:57.685Z",
+  "generado": "2026-12-17T18:07:57.687Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -625,7 +625,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 120
+      "tope": 119
     },
     {
       "id": "art_csv_108",
@@ -2076,7 +2076,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 86
     },
     {
       "id": "art_csv_324",
