@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T12:00:56.720Z",
+  "generado": "2026-12-17T12:31:07.827Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 54
     },
     {
       "id": "art_csv_17",
@@ -155,7 +155,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 61
     },
     {
       "id": "art_csv_29",
@@ -189,7 +189,7 @@
       "nombre": "BARI CEREZA X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_csv_36",
@@ -217,7 +217,7 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 58
     },
     {
       "id": "art_csv_40",
@@ -231,7 +231,7 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_42",
@@ -395,7 +395,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_csv_73",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 42
     },
     {
       "id": "art_csv_71",
@@ -464,14 +464,14 @@
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 69
     },
     {
       "id": "art_csv_84",
       "nombre": "CAVIWA MANI FILETEADO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_85",
@@ -628,7 +628,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 120
     },
     {
       "id": "art_csv_108",
@@ -642,7 +642,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_111",
@@ -709,7 +709,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_lista_118",
@@ -765,7 +765,7 @@
       "nombre": "DEWEY AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_csv_127",
@@ -910,7 +910,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_lista_151",
@@ -1189,7 +1189,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_188",
@@ -1341,20 +1341,21 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 427
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 308
+      "tope": 508
     },
     {
       "id": "art_csv_222",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 0000 X 25",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 100
     },
     {
       "id": "art_csv_223",
@@ -1389,7 +1390,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 99
     },
     {
       "id": "art_csv_229",
@@ -1403,7 +1404,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_csv_231",
@@ -1450,7 +1451,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_238",
@@ -1471,7 +1472,7 @@
       "nombre": "LEDEVIT DESTELLO NEUTRO X 310 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_240",
@@ -1711,7 +1712,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 52
     },
     {
       "id": "art_csv_271",
@@ -1815,7 +1816,7 @@
       "nombre": "MAYANA GRANA FANTASIA CHOCOLATE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_285",
@@ -1835,7 +1836,7 @@
       "nombre": "MAYANA GRANA FANTASIA MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 198
     },
     {
       "id": "art_csv_288",
@@ -2107,7 +2108,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_330",
@@ -2271,14 +2272,14 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 30 X 40",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 56
     },
     {
       "id": "art_csv_355",
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 125
     },
     {
       "id": "art_csv_356",
@@ -2299,7 +2300,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 20X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_359",
@@ -2320,14 +2321,14 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_363",
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 18
     },
     {
       "id": "art_csv_365",
@@ -2402,7 +2403,7 @@
       "nombre": "PAPELERA CINTA ADHESIVA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 79
     },
     {
       "id": "art_csv_336",
@@ -2416,7 +2417,7 @@
       "nombre": "PAPELERA FAJAS TIRA SATINADA 70 CM X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_377",
@@ -2613,7 +2614,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_1788115971998",
@@ -2627,7 +2628,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 26
     },
     {
       "id": "art_csv_410",
@@ -2641,7 +2642,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 255
+      "tope": 254
     },
     {
       "id": "art_1787874894968",
@@ -2729,7 +2730,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 154
     },
     {
       "id": "art_csv_431",
@@ -2955,7 +2956,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_1795776857085",
@@ -2982,7 +2983,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_470",
