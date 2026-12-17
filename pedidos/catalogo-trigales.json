@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T11:30:37.567Z",
+  "generado": "2026-12-17T12:00:56.720Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -799,7 +799,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 191
+      "tope": 188
     },
     {
       "id": "art_csv_132",
@@ -868,7 +868,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 50
     },
     {
       "id": "art_csv_143",
@@ -1334,7 +1334,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 129
     },
     {
       "id": "art_csv_219",
@@ -1745,7 +1745,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_276",
@@ -1912,7 +1912,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 12
     },
     {
       "id": "art_csv_300",
@@ -2736,7 +2736,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_429",
