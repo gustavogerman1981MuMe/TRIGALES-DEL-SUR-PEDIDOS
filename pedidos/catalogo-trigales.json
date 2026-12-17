@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T18:51:45.669Z",
+  "generado": "2026-12-17T19:22:00.675Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_71",
@@ -1125,7 +1125,7 @@
       "nombre": "EMETH JALEA USO DIRECTO X 1L",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_lista_179",
