@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-18T17:16:50.415Z",
+  "generado": "2026-12-18T17:47:50.411Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -497,7 +497,7 @@
       "nombre": "CAYFAR BATATA EN BARRA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 88
     },
     {
       "id": "art_csv_88",
@@ -670,7 +670,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 120
+      "tope": 115
     },
     {
       "id": "art_csv_115",
@@ -842,7 +842,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 143
     },
     {
       "id": "art_csv_137",
@@ -1211,7 +1211,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 455
+      "tope": 454
     },
     {
       "id": "art_csv_191",
@@ -1391,7 +1391,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_227",
@@ -1590,7 +1590,7 @@
       "nombre": "LOCOCO ADOBO PARA PIZZA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_254",
@@ -2385,7 +2385,7 @@
       "nombre": "PAPELERA BOLSAS DE ARRANQUE 60X90",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 10
     },
     {
       "id": "art_csv_370",
@@ -2686,7 +2686,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_1788967922508",
