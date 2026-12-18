@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-18T16:46:05.570Z",
+  "generado": "2026-12-18T17:16:50.415Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_43",
@@ -518,14 +518,14 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 372
+      "tope": 369
     },
     {
       "id": "art_csv_90",
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 563
+      "tope": 562
     },
     {
       "id": "art_csv_92",
@@ -559,13 +559,14 @@
       "nombre": "CHACABUCO HARINA INTEGRAL X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_97",
       "nombre": "CHACABUCO HARINA INTEGRAL X 5 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 4
     },
     {
       "id": "art_1795181536519",
@@ -716,7 +717,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 14
     },
     {
       "id": "art_lista_118",
@@ -1411,7 +1412,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 37
     },
     {
       "id": "art_csv_230",
@@ -1671,7 +1672,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 113
     },
     {
       "id": "art_csv_267",
@@ -2342,7 +2343,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_365",
@@ -2391,7 +2392,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_372",
