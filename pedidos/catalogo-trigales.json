@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-18T19:19:05.858Z",
+  "generado": "2026-12-18T19:49:35.861Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1383,7 +1383,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_225",
