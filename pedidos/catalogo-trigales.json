@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T19:52:30.682Z",
+  "generado": "2026-12-18T11:00:08.308Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 222
+      "tope": 216
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 47
     },
     {
       "id": "art_csv_64",
@@ -537,14 +537,14 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 528
+      "tope": 488
     },
     {
       "id": "art_csv_95",
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 141
+      "tope": 140
     },
     {
       "id": "art_csv_96",
@@ -798,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 188
+      "tope": 148
     },
     {
       "id": "art_csv_132",
@@ -1354,7 +1354,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 508
+      "tope": 458
     },
     {
       "id": "art_csv_222",
@@ -1368,7 +1368,7 @@
       "nombre": "LAGOMARSINO PREMEZCLA PAN DE VIENA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 3
     },
     {
       "id": "art_csv_224",
@@ -2549,7 +2549,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 40
     },
     {
       "id": "art_csv_399",
@@ -2597,7 +2597,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 11
     },
     {
       "id": "art_csv_407",
@@ -2739,7 +2739,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 137
     },
     {
       "id": "art_csv_431",
