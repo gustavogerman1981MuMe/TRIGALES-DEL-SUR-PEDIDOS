@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-18T11:00:08.308Z",
+  "generado": "2026-12-18T11:30:38.000Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -24,7 +24,7 @@
       "nombre": "AGUILA COBERTURA BLANCA X 1 KG CAJA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 12
     },
     {
       "id": "art_csv_112",
@@ -141,7 +141,7 @@
       "nombre": "ARRAYANES RELLENO SABOR DULCE DE LECHE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_1791553005726",
@@ -155,14 +155,14 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 53
     },
     {
       "id": "art_csv_29",
       "nombre": "AZUCAR COMUN X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 43
     },
     {
       "id": "art_csv_30",
@@ -203,7 +203,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_38",
@@ -252,7 +252,7 @@
       "nombre": "BOLSA ARPILLERA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 7
     },
     {
       "id": "art_1790942045002",
@@ -449,7 +449,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 42
     },
     {
       "id": "art_csv_83",
@@ -517,7 +517,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 115
     },
     {
       "id": "art_csv_92",
@@ -537,7 +537,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 488
+      "tope": 483
     },
     {
       "id": "art_csv_95",
@@ -613,7 +613,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 117
     },
     {
       "id": "art_csv_106",
@@ -626,7 +626,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 112
     },
     {
       "id": "art_csv_108",
@@ -640,7 +640,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 51
     },
     {
       "id": "art_csv_111",
@@ -715,7 +715,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 507
+      "tope": 505
     },
     {
       "id": "art_lista_119",
@@ -729,7 +729,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 134
+      "tope": 132
     },
     {
       "id": "art_lista_121",
@@ -798,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 148
+      "tope": 141
     },
     {
       "id": "art_csv_132",
@@ -833,7 +833,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 153
+      "tope": 149
     },
     {
       "id": "art_csv_137",
@@ -888,7 +888,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_147",
@@ -930,7 +930,7 @@
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 96
     },
     {
       "id": "art_lista_154",
@@ -1132,7 +1132,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_lista_180",
@@ -1216,7 +1216,7 @@
       "nombre": "GELBRIX JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 33
     },
     {
       "id": "art_csv_197",
@@ -1347,14 +1347,14 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 399
+      "tope": 354
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 458
+      "tope": 498
     },
     {
       "id": "art_csv_222",
@@ -1396,14 +1396,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 96
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 47
     },
     {
       "id": "art_csv_230",
@@ -1417,7 +1417,7 @@
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_csv_232",
@@ -1457,7 +1457,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_238",
@@ -1663,7 +1663,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 122
+      "tope": 121
     },
     {
       "id": "art_csv_267",
@@ -1994,14 +1994,14 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 37
     },
     {
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_1793900943515",
@@ -2078,7 +2078,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 84
     },
     {
       "id": "art_csv_324",
@@ -2106,7 +2106,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 163
+      "tope": 153
     },
     {
       "id": "art_1795791682530",
@@ -2120,7 +2120,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 44
     },
     {
       "id": "art_csv_331",
@@ -2230,7 +2230,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 3",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 16
     },
     {
       "id": "art_csv_348",
@@ -2542,14 +2542,14 @@
       "nombre": "PASAS DE UVA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_1787492078727",
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 50
     },
     {
       "id": "art_csv_399",
@@ -2590,14 +2590,14 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN CHOCOLATE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_406",
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 8
     },
     {
       "id": "art_csv_407",
@@ -2616,14 +2616,14 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 63
     },
     {
       "id": "art_csv_408",
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 73
     },
     {
       "id": "art_1788115971998",
@@ -2671,14 +2671,14 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 16
     },
     {
       "id": "art_1787875043846",
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 60
+      "tope": 56
     },
     {
       "id": "art_1788967922508",
@@ -2691,7 +2691,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 447
+      "tope": 441
     },
     {
       "id": "art_csv_423",
@@ -2725,7 +2725,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 146
     },
     {
       "id": "art_csv_428",
