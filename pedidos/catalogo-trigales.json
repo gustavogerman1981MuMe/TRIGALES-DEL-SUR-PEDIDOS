@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-18T13:43:13.121Z",
+  "generado": "2026-12-18T14:13:43.133Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_17",
@@ -155,20 +155,21 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 201
     },
     {
       "id": "art_csv_29",
       "nombre": "AZUCAR COMUN X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 83
     },
     {
       "id": "art_csv_30",
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 30
     },
     {
       "id": "art_csv_33",
@@ -196,14 +197,14 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_37",
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_38",
@@ -216,7 +217,8 @@
       "id": "art_1797599119027",
       "nombre": "BARI HIGO LATA",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 12
     },
     {
       "id": "art_csv_39",
@@ -244,7 +246,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 52
     },
     {
       "id": "art_csv_43",
@@ -367,7 +369,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 35
     },
     {
       "id": "art_csv_64",
@@ -523,7 +525,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 574
+      "tope": 564
     },
     {
       "id": "art_csv_92",
@@ -550,7 +552,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 137
     },
     {
       "id": "art_csv_96",
@@ -605,7 +607,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 236
+      "tope": 235
     },
     {
       "id": "art_csv_103",
@@ -632,14 +634,14 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 111
     },
     {
       "id": "art_csv_108",
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 65
     },
     {
       "id": "art_csv_109",
@@ -714,7 +716,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 20
     },
     {
       "id": "art_lista_118",
@@ -728,7 +730,7 @@
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_lista_120",
@@ -839,7 +841,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 149
+      "tope": 145
     },
     {
       "id": "art_csv_137",
@@ -873,7 +875,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 112
+      "tope": 556
     },
     {
       "id": "art_csv_143",
@@ -1166,7 +1168,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_184",
@@ -1208,7 +1210,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 466
+      "tope": 465
     },
     {
       "id": "art_csv_191",
@@ -1353,14 +1355,14 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 350
+      "tope": 385
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 498
+      "tope": 463
     },
     {
       "id": "art_csv_222",
@@ -1594,7 +1596,7 @@
       "nombre": "LOCOCO AJI MOLIDO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_256",
@@ -1608,7 +1610,7 @@
       "nombre": "LOCOCO OREGANO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_253",
@@ -1622,7 +1624,7 @@
       "nombre": "LOCOCO PIMENTON X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_csv_259",
@@ -1724,7 +1726,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_271",
@@ -1910,7 +1912,7 @@
       "nombre": "MILKAUT CHEDDAR POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_298",
@@ -1924,7 +1926,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_300",
@@ -2119,7 +2121,7 @@
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_330",
@@ -2243,7 +2245,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 4",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_349",
@@ -2486,7 +2488,7 @@
       "nombre": "PAPELERA PAPEL FILM ECONOMICO X 38 CM",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_385",
@@ -2541,7 +2543,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_393",
@@ -2643,14 +2645,14 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 22
     },
     {
       "id": "art_csv_410",
       "nombre": "RDC MARGARINA MASA BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 58
     },
     {
       "id": "art_csv_411",
@@ -2745,7 +2747,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 117
+      "tope": 116
     },
     {
       "id": "art_csv_431",
