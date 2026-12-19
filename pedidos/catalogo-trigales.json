@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-19T13:03:35.862Z",
+  "generado": "2026-12-19T13:34:05.864Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -217,7 +217,7 @@
       "nombre": "BARI HIGO LATA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 10
     },
     {
       "id": "art_csv_39",
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 48
     },
     {
       "id": "art_csv_43",
@@ -368,7 +368,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_64",
@@ -401,7 +401,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 44
     },
     {
       "id": "art_csv_73",
@@ -415,7 +415,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 21
     },
     {
       "id": "art_csv_71",
@@ -428,7 +428,7 @@
       "nombre": "CAMPOS LARGOS ACEITE X 4 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_76",
@@ -456,28 +456,28 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 40
     },
     {
       "id": "art_csv_83",
       "nombre": "CAVIWA MANI CROCANTE CON CHOCOLATE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_82",
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_84",
       "nombre": "CAVIWA MANI FILETEADO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_85",
@@ -551,7 +551,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 126
+      "tope": 125
     },
     {
       "id": "art_csv_96",
@@ -607,7 +607,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 222
+      "tope": 221
     },
     {
       "id": "art_csv_103",
@@ -737,14 +737,14 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 117
+      "tope": 115
     },
     {
       "id": "art_lista_121",
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 254
+      "tope": 246
     },
     {
       "id": "art_1792190950457",
@@ -834,7 +834,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 146
     },
     {
       "id": "art_csv_136",
@@ -1348,7 +1348,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 87
     },
     {
       "id": "art_csv_219",
@@ -1411,7 +1411,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_230",
@@ -1676,7 +1676,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_266",
@@ -1724,7 +1724,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 84
     },
     {
       "id": "art_csv_271",
@@ -2085,7 +2085,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 52
     },
     {
       "id": "art_csv_324",
@@ -2127,7 +2127,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_331",
@@ -2293,14 +2293,14 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 125
+      "tope": 121
     },
     {
       "id": "art_csv_356",
       "nombre": "PAPELERA BOLSA CAMISETA DE 45 X 60",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 74
+      "tope": 69
     },
     {
       "id": "art_csv_357",
@@ -2498,10 +2498,10 @@
     },
     {
       "id": "art_csv_387",
-      "nombre": "PAPELERA PAPEL SUELTO",
+      "nombre": "PAPELERA PAPEL SUELTO 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 29
     },
     {
       "id": "art_csv_388",
@@ -2678,7 +2678,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1787875043846",
@@ -2698,7 +2698,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 422
+      "tope": 418
     },
     {
       "id": "art_csv_423",
@@ -2732,7 +2732,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 143
     },
     {
       "id": "art_csv_428",
@@ -2746,14 +2746,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 314
+      "tope": 312
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 97
     },
     {
       "id": "art_csv_429",
@@ -2896,7 +2896,7 @@
       "nombre": "TAXONERA HIGO EN ALMIBAR X 3.1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 52
     },
     {
       "id": "art_csv_450",
