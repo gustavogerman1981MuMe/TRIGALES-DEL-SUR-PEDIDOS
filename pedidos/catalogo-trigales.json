@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-19T17:06:58.497Z",
+  "generado": "2026-12-19T17:37:28.795Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1744,14 +1744,14 @@
       "nombre": "MASTER BAKERY BIZCOCHUELO CHOCOLATE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_274",
       "nombre": "MASTER BAKERY BIZCOCHUELO VAINILLA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_275",
@@ -2085,7 +2085,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_324",
@@ -2342,7 +2342,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_365",
@@ -2391,7 +2391,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_372",
