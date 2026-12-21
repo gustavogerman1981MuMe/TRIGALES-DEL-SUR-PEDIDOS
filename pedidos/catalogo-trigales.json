@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T17:32:35.013Z",
+  "generado": "2026-12-21T18:03:35.012Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -252,7 +252,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 192
+      "tope": 190
     },
     {
       "id": "art_1791037599145",
@@ -633,7 +633,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 62
     },
     {
       "id": "art_csv_108",
@@ -735,7 +735,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 102
     },
     {
       "id": "art_lista_121",
@@ -1310,7 +1310,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 29
     },
     {
       "id": "art_csv_213",
@@ -1408,7 +1408,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_230",
@@ -1727,7 +1727,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_csv_272",
@@ -2080,7 +2080,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 24
     },
     {
       "id": "art_csv_324",
