@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T19:04:21.537Z",
+  "generado": "2026-12-21T19:34:31.289Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 203
+      "tope": 183
     },
     {
       "id": "art_csv_63",
@@ -660,7 +660,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_1792673553644",
@@ -1393,7 +1393,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 73
     },
     {
       "id": "art_csv_227",
@@ -1774,7 +1774,7 @@
       "nombre": "MAYANA CACAO AMARGO ALCALINO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_277",
@@ -3032,7 +3032,7 @@
       "nombre": "UAILE BICARBONATO DE SODIO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_463",
