@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T13:28:37.435Z",
+  "generado": "2026-12-21T13:59:07.724Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -147,14 +147,14 @@
       "nombre": "AVENA X 5KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_28",
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 190
+      "tope": 189
     },
     {
       "id": "art_csv_29",
@@ -196,7 +196,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_37",
@@ -252,7 +252,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 198
+      "tope": 194
     },
     {
       "id": "art_1791037599145",
@@ -633,7 +633,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_108",
@@ -715,7 +715,7 @@
       "nombre": "DANICA LEVADURA FRESCA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 6
     },
     {
       "id": "art_lista_118",
@@ -736,7 +736,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 107
+      "tope": 103
     },
     {
       "id": "art_lista_121",
@@ -778,7 +778,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 35
     },
     {
       "id": "art_csv_125",
@@ -805,7 +805,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 138
+      "tope": 137
     },
     {
       "id": "art_csv_132",
@@ -840,7 +840,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 128
+      "tope": 124
     },
     {
       "id": "art_csv_137",
@@ -1194,7 +1194,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_188",
@@ -1353,7 +1353,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 378
+      "tope": 373
     },
     {
       "id": "art_csv_221",
@@ -1367,7 +1367,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 97
+      "tope": 94
     },
     {
       "id": "art_csv_223",
@@ -1730,7 +1730,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 72
     },
     {
       "id": "art_csv_272",
@@ -1924,14 +1924,14 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_300",
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 13
     },
     {
       "id": "art_1796482690661",
@@ -2007,7 +2007,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 5
     },
     {
       "id": "art_1793900943515",
@@ -2077,7 +2077,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 22
     },
     {
       "id": "art_csv_323",
@@ -2112,7 +2112,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 147
+      "tope": 146
     },
     {
       "id": "art_1795791682530",
@@ -2541,7 +2541,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_393",
@@ -2583,7 +2583,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 155
     },
     {
       "id": "art_1793189392458",
@@ -2622,7 +2622,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_408",
@@ -2744,7 +2744,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 291
+      "tope": 288
     },
     {
       "id": "art_csv_431",
