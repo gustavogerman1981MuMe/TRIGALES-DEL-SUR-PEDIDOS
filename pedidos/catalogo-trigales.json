@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T16:01:07.727Z",
+  "generado": "2026-12-21T16:31:37.719Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -196,7 +196,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_37",
@@ -285,7 +285,7 @@
       "nombre": "CALSA FLOR ESENCIA LIMON X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_49",
@@ -299,7 +299,7 @@
       "nombre": "CALSA FLOR ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_53",
@@ -400,7 +400,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_73",
@@ -523,7 +523,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 544
+      "tope": 543
     },
     {
       "id": "art_csv_92",
@@ -550,7 +550,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 123
+      "tope": 121
     },
     {
       "id": "art_csv_96",
@@ -606,7 +606,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 212
+      "tope": 211
     },
     {
       "id": "art_csv_103",
@@ -647,7 +647,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_111",
@@ -1088,7 +1088,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_lista_175",
@@ -1317,7 +1317,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_216",
@@ -1387,7 +1387,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_227",
@@ -1401,7 +1401,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_229",
@@ -1576,7 +1576,7 @@
       "nombre": "LICOR RON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 27
     },
     {
       "id": "art_csv_252",
@@ -1665,7 +1665,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 78
     },
     {
       "id": "art_csv_267",
@@ -1914,7 +1914,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 11
     },
     {
       "id": "art_csv_299",
@@ -2004,7 +2004,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 1
     },
     {
       "id": "art_1793900943515",
@@ -2387,7 +2387,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 75
     },
     {
       "id": "art_csv_372",
@@ -2538,7 +2538,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_393",
@@ -2693,7 +2693,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 398
+      "tope": 396
     },
     {
       "id": "art_csv_423",
@@ -2807,7 +2807,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 64
     },
     {
       "id": "art_csv_439",
