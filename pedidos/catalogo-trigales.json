@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T17:02:07.428Z",
+  "generado": "2026-12-21T17:32:35.013Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -245,14 +245,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 40
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 193
+      "tope": 192
     },
     {
       "id": "art_1791037599145",
@@ -361,7 +361,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 205
+      "tope": 203
     },
     {
       "id": "art_csv_63",
@@ -543,7 +543,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 257
+      "tope": 232
     },
     {
       "id": "art_csv_95",
@@ -777,7 +777,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_125",
@@ -790,7 +790,7 @@
       "nombre": "DEWEY MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 158
+      "tope": 157
     },
     {
       "id": "art_csv_129",
@@ -804,7 +804,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 133
+      "tope": 131
     },
     {
       "id": "art_csv_132",
@@ -1046,7 +1046,7 @@
       "nombre": "EMETH ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_lista_169",
@@ -1095,7 +1095,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_lista_176",
@@ -1727,7 +1727,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 67
     },
     {
       "id": "art_csv_272",
@@ -1962,7 +1962,7 @@
       "nombre": "MILKAUT MANTECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 3
     },
     {
       "id": "art_csv_306",
@@ -2108,14 +2108,13 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 143
     },
     {
       "id": "art_1795791682530",
       "nombre": "NUECES PARTIDAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_330",
@@ -2537,7 +2536,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_393",
@@ -2639,7 +2638,7 @@
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 9
     },
     {
       "id": "art_csv_410",
@@ -2653,7 +2652,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 245
+      "tope": 244
     },
     {
       "id": "art_1787874894968",
@@ -2679,7 +2678,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 47
     },
     {
       "id": "art_1788967922508",
@@ -2726,7 +2725,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 139
     },
     {
       "id": "art_csv_428",
