@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-21T18:34:03.695Z",
+  "generado": "2026-12-21T19:04:21.537Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 37
     },
     {
       "id": "art_csv_17",
@@ -390,6 +390,12 @@
       "tope": 59
     },
     {
+      "id": "art_csv_69",
+      "nombre": "CAMI PASCUALINA CRIOLLA",
+      "familia": "GENERAL",
+      "hay": false
+    },
+    {
       "id": "art_csv_70",
       "nombre": "CAMI TAPAS COPETIN X 5 DOCENAS",
       "familia": "GENERAL",
@@ -414,7 +420,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 3
     },
     {
       "id": "art_csv_71",
@@ -448,7 +454,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 10
     },
     {
       "id": "art_csv_81",
@@ -620,7 +626,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_106",
@@ -1408,7 +1414,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_csv_230",
@@ -1928,7 +1934,7 @@
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_1796482690661",
@@ -2003,7 +2009,8 @@
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
-      "hay": true
+      "hay": true,
+      "tope": 7
     },
     {
       "id": "art_1793900943515",
@@ -2108,7 +2115,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 143
+      "tope": 138
     },
     {
       "id": "art_1795791682530",
