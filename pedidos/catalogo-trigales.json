@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T13:32:39.451Z",
+  "generado": "2026-12-22T14:03:09.744Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -195,7 +195,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_37",
@@ -360,7 +360,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 177
+      "tope": 176
     },
     {
       "id": "art_csv_63",
@@ -404,7 +404,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_73",
@@ -724,7 +724,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 480
+      "tope": 481
     },
     {
       "id": "art_lista_119",
@@ -745,7 +745,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 191
+      "tope": 190
     },
     {
       "id": "art_1792190950457",
@@ -780,7 +780,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_125",
@@ -876,7 +876,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 523
+      "tope": 519
     },
     {
       "id": "art_csv_143",
@@ -1348,7 +1348,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 590
+      "tope": 586
     },
     {
       "id": "art_csv_219",
@@ -1411,7 +1411,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_230",
@@ -1557,7 +1557,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 42
     },
     {
       "id": "art_1787598090761",
@@ -1660,7 +1660,7 @@
       "nombre": "LODISER ALPINO TABLETA SEMIAMARGO X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_csv_265",
@@ -1722,15 +1722,14 @@
       "id": "art_csv_270",
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_272",
@@ -2006,7 +2005,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_1793900943515",
@@ -2227,7 +2226,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 23
     },
     {
       "id": "art_csv_347",
@@ -2241,7 +2240,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 4",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 10
     },
     {
       "id": "art_csv_349",
@@ -2255,7 +2254,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 6",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 5
     },
     {
       "id": "art_csv_351",
@@ -2318,7 +2317,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 25 X 35",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_361",
