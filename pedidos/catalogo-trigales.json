@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T11:00:09.451Z",
+  "generado": "2026-12-22T11:30:39.754Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -106,7 +106,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 33
     },
     {
       "id": "art_csv_17",
@@ -245,7 +245,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 32
     },
     {
       "id": "art_csv_43",
@@ -406,7 +406,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 3
     },
     {
       "id": "art_csv_73",
@@ -474,7 +474,7 @@
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_84",
@@ -528,7 +528,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 542
+      "tope": 540
     },
     {
       "id": "art_csv_92",
@@ -548,7 +548,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 232
+      "tope": 230
     },
     {
       "id": "art_csv_95",
@@ -611,7 +611,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 210
+      "tope": 205
     },
     {
       "id": "art_csv_103",
@@ -638,7 +638,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 48
     },
     {
       "id": "art_csv_108",
@@ -726,7 +726,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 499
+      "tope": 498
     },
     {
       "id": "art_lista_119",
@@ -899,7 +899,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_147",
@@ -933,7 +933,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 66
     },
     {
       "id": "art_lista_153",
@@ -1350,21 +1350,21 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 24
     },
     {
       "id": "art_csv_219",
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 373
+      "tope": 370
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 451
+      "tope": 435
     },
     {
       "id": "art_csv_222",
@@ -1406,7 +1406,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 41
     },
     {
       "id": "art_csv_229",
@@ -1445,7 +1445,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 18
     },
     {
       "id": "art_csv_235",
@@ -1458,8 +1458,7 @@
       "id": "art_csv_236",
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 4
+      "hay": false
     },
     {
       "id": "art_csv_237",
@@ -1534,7 +1533,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 15
     },
     {
       "id": "art_csv_247",
@@ -1581,7 +1580,7 @@
       "nombre": "LICOR RON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_252",
@@ -1726,14 +1725,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 65
     },
     {
       "id": "art_csv_272",
@@ -2002,8 +2001,7 @@
       "id": "art_csv_311",
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_310",
@@ -2115,7 +2113,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 138
+      "tope": 133
     },
     {
       "id": "art_1795791682530",
@@ -2371,7 +2369,7 @@
       "nombre": "PAPELERA BOLSA PP DE 20 X 30",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 101
     },
     {
       "id": "art_csv_369",
@@ -2543,7 +2541,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 2
     },
     {
       "id": "art_csv_393",
@@ -2746,7 +2744,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 286
+      "tope": 283
     },
     {
       "id": "art_csv_431",
@@ -2971,7 +2969,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_1795776857085",
@@ -3004,7 +3002,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 1
     },
     {
       "id": "art_csv_471",
