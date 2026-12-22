@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T17:06:05.899Z",
+  "generado": "2026-12-22T17:36:36.187Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -360,7 +360,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 160
     },
     {
       "id": "art_csv_63",
@@ -409,8 +409,7 @@
       "id": "art_csv_73",
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_74",
@@ -875,7 +874,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 509
+      "tope": 471
     },
     {
       "id": "art_csv_143",
@@ -1194,7 +1193,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 4
     },
     {
       "id": "art_csv_188",
@@ -1325,7 +1324,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 13
     },
     {
       "id": "art_1788115864404",
@@ -1562,7 +1561,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 83
     },
     {
       "id": "art_csv_250",
@@ -1665,7 +1664,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 164
+      "tope": 147
     },
     {
       "id": "art_csv_267",
@@ -1693,7 +1692,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_1791201550463",
@@ -1728,7 +1727,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 54
     },
     {
       "id": "art_csv_272",
@@ -2805,7 +2804,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 58
     },
     {
       "id": "art_csv_439",
