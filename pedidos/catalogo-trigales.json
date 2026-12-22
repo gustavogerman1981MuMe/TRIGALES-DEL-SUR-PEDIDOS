@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T12:01:09.755Z",
+  "generado": "2026-12-22T12:31:39.748Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -43,8 +43,7 @@
       "id": "art_csv_8",
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_6",
@@ -405,7 +404,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_73",
@@ -452,7 +451,7 @@
       "nombre": "CASTAÑA DE CAJU X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 5
     },
     {
       "id": "art_csv_81",
@@ -732,7 +731,7 @@
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 13
     },
     {
       "id": "art_lista_120",
@@ -1071,7 +1070,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 50
     },
     {
       "id": "art_lista_172",
@@ -1349,7 +1348,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 590
     },
     {
       "id": "art_csv_219",
@@ -1370,7 +1369,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_csv_223",
@@ -1412,7 +1411,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_230",
@@ -1497,7 +1496,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_1791978604769",
@@ -1539,7 +1538,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHOCOLATE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_csv_248",
@@ -1668,7 +1667,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 177
+      "tope": 175
     },
     {
       "id": "art_csv_267",
@@ -2084,7 +2083,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 21
     },
     {
       "id": "art_csv_324",
@@ -2743,7 +2742,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 258
+      "tope": 253
     },
     {
       "id": "art_csv_431",
