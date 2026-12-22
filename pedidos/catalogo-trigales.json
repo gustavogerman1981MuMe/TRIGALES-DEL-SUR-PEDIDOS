@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T16:35:39.739Z",
+  "generado": "2026-12-22T17:06:05.899Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -436,7 +436,7 @@
       "nombre": "CAÑUELA ACEITE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 136
+      "tope": 133
     },
     {
       "id": "art_csv_79",
@@ -525,7 +525,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 534
+      "tope": 529
     },
     {
       "id": "art_csv_92",
@@ -552,7 +552,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 117
+      "tope": 113
     },
     {
       "id": "art_csv_96",
@@ -608,7 +608,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 200
+      "tope": 199
     },
     {
       "id": "art_csv_103",
@@ -875,7 +875,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 515
+      "tope": 509
     },
     {
       "id": "art_csv_143",
@@ -958,7 +958,7 @@
       "nombre": "EMETH CARAMELO LIQUIDO X 1 1/4 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_lista_157",
@@ -1166,7 +1166,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_184",
@@ -1263,7 +1263,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS EN ACEITE X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_1789385062556",
@@ -1339,7 +1339,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_218",
@@ -1388,7 +1388,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_csv_227",
@@ -1555,7 +1555,7 @@
       "nombre": "LEOPARDO LONGANIZA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_1787598090761",
@@ -1665,7 +1665,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 164
     },
     {
       "id": "art_csv_267",
@@ -1679,7 +1679,7 @@
       "nombre": "LUGO MUZZARELLA PLANCHA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 6
     },
     {
       "id": "art_csv_268",
@@ -1693,7 +1693,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_1791201550463",
@@ -1721,7 +1721,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 120
+      "tope": 115
     },
     {
       "id": "art_csv_271",
@@ -2385,7 +2385,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 69
     },
     {
       "id": "art_csv_372",
@@ -2440,7 +2440,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 52
     },
     {
       "id": "art_csv_379",
@@ -2529,7 +2529,7 @@
       "nombre": "PAPELERA TRIPODES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_394",
@@ -2691,7 +2691,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 378
+      "tope": 366
     },
     {
       "id": "art_csv_423",
@@ -2805,7 +2805,7 @@
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_csv_439",
@@ -3039,7 +3039,7 @@
       "nombre": "UAILE GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 7
     },
     {
       "id": "art_csv_475",
