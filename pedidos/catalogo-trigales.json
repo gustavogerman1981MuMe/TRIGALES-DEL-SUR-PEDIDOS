@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T18:07:06.185Z",
+  "generado": "2026-12-22T18:37:36.197Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -195,14 +195,14 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 17
     },
     {
       "id": "art_csv_37",
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 14
     },
     {
       "id": "art_csv_38",
@@ -360,7 +360,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 155
+      "tope": 154
     },
     {
       "id": "art_csv_63",
@@ -609,7 +609,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 199
+      "tope": 198
     },
     {
       "id": "art_csv_103",
@@ -1410,7 +1410,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_230",
@@ -1722,7 +1722,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 114
     },
     {
       "id": "art_csv_271",
@@ -2109,7 +2109,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 128
     },
     {
       "id": "art_1795791682530",
