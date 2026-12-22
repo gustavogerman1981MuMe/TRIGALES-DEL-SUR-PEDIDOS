@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T15:04:09.752Z",
+  "generado": "2026-12-22T15:34:39.746Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -615,7 +615,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_104",
@@ -1402,7 +1402,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 40
     },
     {
       "id": "art_csv_229",
