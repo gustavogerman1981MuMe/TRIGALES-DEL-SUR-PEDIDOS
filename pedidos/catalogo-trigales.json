@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T13:02:09.751Z",
+  "generado": "2026-12-22T13:32:39.451Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -244,7 +244,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 30
     },
     {
       "id": "art_csv_43",
@@ -411,7 +411,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_74",
@@ -553,7 +553,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 117
     },
     {
       "id": "art_csv_96",
@@ -616,14 +616,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_106",
@@ -636,7 +636,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_108",
@@ -657,7 +657,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 93
+      "tope": 92
     },
     {
       "id": "art_1792673553644",
@@ -671,7 +671,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_115",
@@ -738,7 +738,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 95
     },
     {
       "id": "art_lista_121",
@@ -780,7 +780,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 29
     },
     {
       "id": "art_csv_125",
@@ -1252,7 +1252,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 16
     },
     {
       "id": "art_csv_205",
@@ -1496,7 +1496,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 16
     },
     {
       "id": "art_1791978604769",
@@ -1730,7 +1730,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 61
     },
     {
       "id": "art_csv_272",
@@ -2083,7 +2083,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 19
     },
     {
       "id": "art_csv_324",
@@ -2627,7 +2627,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_1788115971998",
@@ -2681,7 +2681,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_1788967922508",
@@ -2742,7 +2742,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 253
+      "tope": 210
     },
     {
       "id": "art_csv_431",
@@ -3056,7 +3056,7 @@
       "nombre": "UAILE POLVO PARA HORNEAR X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_466",
