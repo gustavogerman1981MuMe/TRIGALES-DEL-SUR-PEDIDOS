@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T17:36:36.187Z",
+  "generado": "2026-12-22T18:07:06.185Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -195,7 +195,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 20
     },
     {
       "id": "art_csv_37",
@@ -360,19 +360,21 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 160
+      "tope": 155
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 252
     },
     {
       "id": "art_csv_64",
       "nombre": "CALSA MAX FN X 1.5 KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 8
     },
     {
       "id": "art_csv_65",
@@ -634,7 +636,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_108",
@@ -840,7 +842,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 118
     },
     {
       "id": "art_csv_137",
@@ -1095,7 +1097,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_lista_176",
@@ -1561,7 +1563,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 91
     },
     {
       "id": "art_csv_250",
@@ -1575,7 +1577,7 @@
       "nombre": "LICOR RON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_252",
@@ -2002,7 +2004,7 @@
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
-      "hay": true
+      "hay": false
     },
     {
       "id": "art_1793900943515",
@@ -2120,7 +2122,7 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_331",
@@ -2321,7 +2323,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 28
     },
     {
       "id": "art_csv_362",
@@ -2535,7 +2537,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_393",
@@ -2677,7 +2679,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_1788967922508",
@@ -2772,7 +2774,7 @@
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 727
+      "tope": 721
     },
     {
       "id": "art_csv_435",
