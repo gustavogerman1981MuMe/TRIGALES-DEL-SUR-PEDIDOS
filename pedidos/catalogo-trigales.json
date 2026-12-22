@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T16:05:09.758Z",
+  "generado": "2026-12-22T16:35:39.739Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -64,7 +64,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 121
     },
     {
       "id": "art_csv_9",
@@ -244,14 +244,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 44
+      "tope": 444
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 176
+      "tope": 476
     },
     {
       "id": "art_1791037599145",
@@ -360,7 +360,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 171
+      "tope": 170
     },
     {
       "id": "art_csv_63",
@@ -410,7 +410,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS FAMILIAR CRIOLLAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_74",
@@ -532,7 +532,7 @@
       "nombre": "CHACABUCO 00 PIZZA NAPOLITANA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_93",
@@ -635,7 +635,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_108",
@@ -779,7 +779,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_125",
@@ -1728,7 +1728,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 56
     },
     {
       "id": "art_csv_272",
@@ -2031,14 +2031,14 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 30
     },
     {
       "id": "art_csv_317",
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 27
     },
     {
       "id": "art_csv_318",
@@ -2578,7 +2578,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 144
     },
     {
       "id": "art_1793189392458",
