@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-22T15:34:39.746Z",
+  "generado": "2026-12-22T16:05:09.758Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -112,7 +112,7 @@
       "nombre": "ANANA X 0.800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_21",
@@ -195,14 +195,14 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 22
     },
     {
       "id": "art_csv_37",
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 23
     },
     {
       "id": "art_csv_38",
@@ -244,14 +244,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 44
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 190
+      "tope": 176
     },
     {
       "id": "art_1791037599145",
@@ -436,7 +436,7 @@
       "nombre": "CAÑUELA ACEITE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 136
     },
     {
       "id": "art_csv_79",
@@ -608,7 +608,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 201
+      "tope": 200
     },
     {
       "id": "art_csv_103",
@@ -635,7 +635,7 @@
       "nombre": "CHI M2 - G DROPS S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 40
     },
     {
       "id": "art_csv_108",
@@ -670,7 +670,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_csv_115",
@@ -723,7 +723,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 481
+      "tope": 477
     },
     {
       "id": "art_lista_119",
@@ -744,7 +744,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 186
+      "tope": 185
     },
     {
       "id": "art_1792190950457",
@@ -779,7 +779,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 26
     },
     {
       "id": "art_csv_125",
@@ -1089,7 +1089,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_lista_175",
@@ -1402,21 +1402,21 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_231",
@@ -1720,7 +1720,8 @@
       "id": "art_csv_270",
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 120
     },
     {
       "id": "art_csv_271",
@@ -1914,7 +1915,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 6
     },
     {
       "id": "art_csv_299",
@@ -2002,8 +2003,7 @@
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": true
     },
     {
       "id": "art_1793900943515",
@@ -2045,7 +2045,7 @@
       "nombre": "MORANDO ANCHOAS FILET",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_319",
@@ -2536,7 +2536,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_393",
@@ -2874,7 +2874,7 @@
       "nombre": "TAXONERA GUINDA ROJAS X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 101
     },
     {
       "id": "art_csv_448",
@@ -2964,7 +2964,7 @@
       "nombre": "UAILE ALMIDON DE MAIZ X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_1795776857085",
