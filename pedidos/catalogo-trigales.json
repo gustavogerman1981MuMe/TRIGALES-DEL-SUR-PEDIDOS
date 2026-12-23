@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T16:05:43.818Z",
+  "generado": "2026-12-23T16:36:14.120Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -64,7 +64,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 116
     },
     {
       "id": "art_csv_9",
@@ -223,7 +223,7 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 47
     },
     {
       "id": "art_csv_40",
@@ -407,7 +407,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_csv_73",
@@ -468,21 +468,21 @@
       "nombre": "CAVIWA MANI CROCANTE CON CHOCOLATE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 68
     },
     {
       "id": "art_csv_82",
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 119
     },
     {
       "id": "art_csv_84",
       "nombre": "CAVIWA MANI FILETEADO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 80
     },
     {
       "id": "art_csv_85",
@@ -494,7 +494,8 @@
       "id": "art_csv_86",
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 64
     },
     {
       "id": "art_csv_87",
@@ -556,7 +557,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 108
     },
     {
       "id": "art_csv_96",
@@ -726,7 +727,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 472
+      "tope": 468
     },
     {
       "id": "art_lista_119",
@@ -837,7 +838,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 141
+      "tope": 140
     },
     {
       "id": "art_csv_136",
@@ -1321,7 +1322,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_216",
@@ -1405,7 +1406,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 113
     },
     {
       "id": "art_csv_229",
@@ -1467,7 +1468,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 57
     },
     {
       "id": "art_csv_238",
@@ -1502,7 +1503,7 @@
       "nombre": "LEDEVIT DULCE DE LECHE REPOSTERO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_1791978604769",
@@ -1530,14 +1531,14 @@
       "nombre": "LEDEVIT PREMEZCLA MERENGUE X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 95
     },
     {
       "id": "art_csv_246",
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 73
     },
     {
       "id": "art_csv_247",
@@ -1729,7 +1730,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_271",
@@ -1937,7 +1938,7 @@
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 19
     },
     {
       "id": "art_1796482690661",
@@ -3050,7 +3051,7 @@
       "nombre": "UAILE GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_475",
