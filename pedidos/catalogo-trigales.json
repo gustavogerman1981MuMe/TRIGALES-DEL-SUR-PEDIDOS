@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T18:07:44.117Z",
+  "generado": "2026-12-23T18:38:13.818Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -37,13 +37,15 @@
       "id": "art_csv_7",
       "nombre": "AGUILA DROPS BLANCO X KG",
       "familia": "GENERAL",
-      "hay": true
+      "hay": true,
+      "tope": 30
     },
     {
       "id": "art_csv_8",
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 100
     },
     {
       "id": "art_csv_6",
@@ -748,7 +750,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 161
     },
     {
       "id": "art_1792190950457",
@@ -1461,7 +1463,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_csv_237",
@@ -2548,7 +2550,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_393",
