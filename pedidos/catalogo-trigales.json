@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T12:31:46.830Z",
+  "generado": "2026-12-23T13:02:16.921Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -64,7 +64,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 118
     },
     {
       "id": "art_csv_9",
@@ -360,14 +360,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 154
+      "tope": 129
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 206
+      "tope": 196
     },
     {
       "id": "art_csv_64",
@@ -643,7 +643,7 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 34
     },
     {
       "id": "art_csv_109",
@@ -671,7 +671,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 55
     },
     {
       "id": "art_csv_115",
@@ -745,7 +745,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 184
+      "tope": 168
     },
     {
       "id": "art_1792190950457",
@@ -876,7 +876,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 471
+      "tope": 464
     },
     {
       "id": "art_csv_143",
@@ -1069,7 +1069,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_lista_172",
@@ -1209,7 +1209,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 412
+      "tope": 411
     },
     {
       "id": "art_csv_191",
@@ -1223,7 +1223,7 @@
       "nombre": "GELBRIX JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 30
     },
     {
       "id": "art_csv_197",
@@ -1292,7 +1292,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE EN RODAJAS ESPECIAL X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_211",
@@ -1347,14 +1347,14 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 586
+      "tope": 585
     },
     {
       "id": "art_csv_219",
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 347
+      "tope": 314
     },
     {
       "id": "art_csv_221",
@@ -1563,7 +1563,7 @@
       "nombre": "LEVEX LEVADURA SECA DISPLAY",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 91
     },
     {
       "id": "art_csv_250",
@@ -1694,7 +1694,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 18
     },
     {
       "id": "art_1791201550463",
@@ -1722,7 +1722,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 102
+      "tope": 96
     },
     {
       "id": "art_csv_271",
@@ -1756,7 +1756,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_276",
@@ -1993,7 +1993,7 @@
       "nombre": "MISKY ALMIDON DE MAIZ X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 74
     },
     {
       "id": "art_csv_311",
@@ -2006,7 +2006,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1793900943515",
@@ -2076,7 +2076,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 21
     },
     {
       "id": "art_csv_323",
@@ -2124,14 +2124,14 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_csv_331",
       "nombre": "OSTRAMAR ATUN X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 42
     },
     {
       "id": "art_csv_332",
@@ -2248,7 +2248,7 @@
       "nombre": "PAPELERA BANDEJAS DE CARTON NUMERO 5",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 9
     },
     {
       "id": "art_csv_350",
@@ -2290,14 +2290,14 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 121
+      "tope": 111
     },
     {
       "id": "art_csv_356",
       "nombre": "PAPELERA BOLSA CAMISETA DE 45 X 60",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 59
     },
     {
       "id": "art_csv_357",
@@ -2457,7 +2457,7 @@
       "nombre": "PAPELERA LAMINAS FOLEX DE 20 X 25 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 13
     },
     {
       "id": "art_csv_381",
@@ -2498,7 +2498,7 @@
       "nombre": "PAPELERA PAPEL SUELTO 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 5
     },
     {
       "id": "art_csv_388",
@@ -2601,7 +2601,7 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_407",
@@ -2681,7 +2681,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 33
     },
     {
       "id": "art_1788967922508",
@@ -2742,7 +2742,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 174
+      "tope": 170
     },
     {
       "id": "art_csv_431",
