@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T16:36:14.120Z",
+  "generado": "2026-12-23T17:06:44.115Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -251,7 +251,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 468
+      "tope": 467
     },
     {
       "id": "art_1791037599145",
@@ -367,7 +367,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 193
+      "tope": 191
     },
     {
       "id": "art_csv_64",
@@ -407,7 +407,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 85
     },
     {
       "id": "art_csv_73",
@@ -420,7 +420,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_71",
@@ -509,7 +509,7 @@
       "nombre": "CAYFAR MEMBRILLO EN BARRA  X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_1790350029830",
@@ -530,7 +530,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 521
+      "tope": 519
     },
     {
       "id": "art_csv_92",
@@ -557,7 +557,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 107
     },
     {
       "id": "art_csv_96",
@@ -741,7 +741,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_lista_121",
@@ -810,7 +810,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 128
+      "tope": 278
     },
     {
       "id": "art_csv_132",
@@ -879,14 +879,14 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 453
+      "tope": 449
     },
     {
       "id": "art_csv_143",
       "nombre": "EL ALJIBE PATA DE CERDO MASTER X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 3
     },
     {
       "id": "art_csv_145",
@@ -1281,7 +1281,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 15
     },
     {
       "id": "art_csv_210",
@@ -1308,7 +1308,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_215",
@@ -1357,7 +1357,7 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 316
+      "tope": 309
     },
     {
       "id": "art_csv_221",
@@ -1674,7 +1674,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 139
     },
     {
       "id": "art_csv_267",
@@ -1730,7 +1730,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_271",
@@ -2043,14 +2043,14 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_317",
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_318",
@@ -2092,7 +2092,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 10
     },
     {
       "id": "art_csv_324",
@@ -2397,7 +2397,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 63
     },
     {
       "id": "art_csv_372",
@@ -2452,7 +2452,7 @@
       "nombre": "PAPELERA FONDO PIZZERO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_379",
@@ -2507,7 +2507,7 @@
       "nombre": "PAPELERA PAPEL SUELTO 50 X 70",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_388",
@@ -2703,7 +2703,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 346
+      "tope": 343
     },
     {
       "id": "art_csv_423",
@@ -2730,7 +2730,8 @@
       "id": "art_1791380901808",
       "nombre": "SANTA CRUZ PAN RAYADO X 5KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 2
     },
     {
       "id": "art_csv_427",
@@ -2778,7 +2779,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_1787508781215",
