@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T17:06:44.115Z",
+  "generado": "2026-12-23T17:37:13.807Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1170,7 +1170,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_184",
@@ -2717,7 +2717,7 @@
       "nombre": "SAN IGNACIO DULCE DE LECHE PARA SEMBRAR X 1O KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_425",
