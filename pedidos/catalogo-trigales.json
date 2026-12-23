@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T18:38:13.818Z",
+  "generado": "2026-12-23T19:08:22.378Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1989,7 +1989,7 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO DOYPACK X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_308",
