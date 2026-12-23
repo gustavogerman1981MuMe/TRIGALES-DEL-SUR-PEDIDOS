@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T17:37:13.807Z",
+  "generado": "2026-12-23T18:07:44.117Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -195,7 +195,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 8
     },
     {
       "id": "art_csv_37",
@@ -244,14 +244,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 420
+      "tope": 440
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 467
+      "tope": 447
     },
     {
       "id": "art_1791037599145",
@@ -360,7 +360,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 119
     },
     {
       "id": "art_csv_63",
@@ -407,7 +407,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 85
+      "tope": 84
     },
     {
       "id": "art_csv_73",
@@ -495,7 +495,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 59
     },
     {
       "id": "art_csv_87",
@@ -530,7 +530,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 519
+      "tope": 518
     },
     {
       "id": "art_csv_92",
@@ -627,7 +627,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_csv_106",
@@ -674,7 +674,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_115",
@@ -776,7 +776,7 @@
       "nombre": "DEWEY AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_csv_127",
@@ -927,7 +927,7 @@
       "nombre": "EMETH ADITIVO MEJORADOR X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_lista_152",
@@ -1198,7 +1198,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 102
     },
     {
       "id": "art_csv_188",
@@ -1406,14 +1406,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 109
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 86
     },
     {
       "id": "art_csv_230",
@@ -1674,7 +1674,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 138
     },
     {
       "id": "art_csv_267",
@@ -1730,7 +1730,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 81
     },
     {
       "id": "art_csv_271",
@@ -2120,7 +2120,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 117
+      "tope": 116
     },
     {
       "id": "art_1795791682530",
@@ -2548,7 +2548,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_393",
