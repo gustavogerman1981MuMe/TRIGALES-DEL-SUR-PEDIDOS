@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T11:00:16.616Z",
+  "generado": "2026-12-23T11:30:46.908Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -223,7 +223,7 @@
       "nombre": "BARI JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 51
     },
     {
       "id": "art_csv_40",
@@ -251,7 +251,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 476
+      "tope": 475
     },
     {
       "id": "art_1791037599145",
@@ -367,7 +367,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 252
+      "tope": 250
     },
     {
       "id": "art_csv_64",
@@ -458,7 +458,7 @@
       "nombre": "CAVIWA GRANA DE MANI X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_83",
@@ -512,7 +512,7 @@
       "nombre": "CAYFAR MERMERLADA DE MEMBRILLO X 10KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_csv_89",
@@ -657,7 +657,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_1792673553644",
@@ -671,7 +671,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 59
     },
     {
       "id": "art_csv_115",
@@ -724,7 +724,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 477
+      "tope": 473
     },
     {
       "id": "art_lista_119",
@@ -766,14 +766,14 @@
       "nombre": "DEWEY AZUCAR IMPALPABLE HOLRAY X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 56
     },
     {
       "id": "art_csv_124",
       "nombre": "DEWEY AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 89
     },
     {
       "id": "art_csv_127",
@@ -1244,7 +1244,7 @@
       "nombre": "HARINA 000 PRODALSA AL HORNO 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 150
+      "tope": 148
     },
     {
       "id": "art_csv_204",
@@ -1354,14 +1354,14 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 367
+      "tope": 347
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 435
+      "tope": 423
     },
     {
       "id": "art_csv_222",
@@ -1389,7 +1389,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 69
     },
     {
       "id": "art_csv_227",
@@ -2110,7 +2110,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 123
+      "tope": 121
     },
     {
       "id": "art_1795791682530",
@@ -2741,14 +2741,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 206
+      "tope": 194
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 36
     },
     {
       "id": "art_csv_429",
@@ -2814,7 +2814,7 @@
       "nombre": "TAXONERA ADITIVO CONCENTRADO X 1/2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_31",
