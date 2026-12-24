@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-24T13:22:14.787Z",
+  "generado": "2026-12-24T13:52:44.484Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 439
+      "tope": 438
     },
     {
       "id": "art_csv_43",
@@ -395,8 +395,7 @@
       "id": "art_csv_69",
       "nombre": "CAMI PASCUALINA CRIOLLA",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 5
+      "hay": false
     },
     {
       "id": "art_csv_70",
@@ -409,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 76
     },
     {
       "id": "art_csv_73",
@@ -422,7 +421,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_csv_71",
@@ -532,7 +531,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 513
+      "tope": 512
     },
     {
       "id": "art_csv_92",
@@ -1283,7 +1282,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_210",
@@ -1463,7 +1462,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_csv_237",
@@ -2094,7 +2093,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 5
     },
     {
       "id": "art_csv_324",
@@ -2798,8 +2797,7 @@
       "id": "art_1794236851714",
       "nombre": "SILVIA QUESO PROVOLONE",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 9
+      "hay": false
     },
     {
       "id": "art_csv_436",
