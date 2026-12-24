@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-24T11:50:45.132Z",
+  "generado": "2026-12-24T12:21:14.800Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 87
     },
     {
       "id": "art_csv_6",
@@ -87,7 +87,7 @@
       "nombre": "AGUILA/ARCOR SNACK  BON O BON X 800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 17
     },
     {
       "id": "art_csv_14",
@@ -246,7 +246,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 440
+      "tope": 439
     },
     {
       "id": "art_csv_43",
@@ -532,7 +532,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 518
+      "tope": 513
     },
     {
       "id": "art_csv_92",
@@ -655,7 +655,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_csv_111",
@@ -840,7 +840,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 139
     },
     {
       "id": "art_csv_136",
@@ -902,7 +902,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO BALDE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_147",
@@ -1074,7 +1074,7 @@
       "nombre": "EMETH ESENCIA PAN DULCE X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 44
     },
     {
       "id": "art_lista_172",
@@ -1109,7 +1109,7 @@
       "nombre": "EMETH EXTRACTO DE MALTA X 6 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_199",
@@ -1123,7 +1123,7 @@
       "nombre": "EMETH HARINA DE MALTA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_lista_178",
@@ -1317,7 +1317,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 28
+      "tope": 27
     },
     {
       "id": "art_csv_213",
@@ -1380,7 +1380,7 @@
       "nombre": "LAGOMARSINO PREMEZCLA PAN DE VIENA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 33
     },
     {
       "id": "art_csv_224",
@@ -1408,28 +1408,28 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 105
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 84
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_231",
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_csv_232",
@@ -1449,7 +1449,7 @@
       "nombre": "LEDEVIT CREMA FRUTILLA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_235",
@@ -1732,7 +1732,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 74
+      "tope": 73
     },
     {
       "id": "art_csv_271",
@@ -1926,7 +1926,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_299",
@@ -1989,7 +1989,7 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO DOYPACK X 1.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_308",
@@ -2705,7 +2705,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 343
+      "tope": 331
     },
     {
       "id": "art_csv_423",
@@ -2754,7 +2754,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 158
+      "tope": 157
     },
     {
       "id": "art_csv_431",
