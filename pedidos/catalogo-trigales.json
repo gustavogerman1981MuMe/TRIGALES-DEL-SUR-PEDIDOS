@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-24T11:20:14.486Z",
+  "generado": "2026-12-24T11:50:45.132Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 89
     },
     {
       "id": "art_csv_6",
@@ -80,7 +80,7 @@
       "nombre": "AGUILA TABLETA SEMIAMARGO X 150 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 252
+      "tope": 251
     },
     {
       "id": "art_csv_13",
@@ -197,7 +197,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_37",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 79
     },
     {
       "id": "art_csv_73",
@@ -422,7 +422,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_71",
@@ -573,7 +573,7 @@
       "nombre": "CHACABUCO HARINA INTEGRAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_1795181536519",
@@ -615,7 +615,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 194
+      "tope": 193
     },
     {
       "id": "art_csv_103",
@@ -1732,7 +1732,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 74
     },
     {
       "id": "art_csv_271",
