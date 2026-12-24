@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-23T19:39:22.379Z",
+  "generado": "2026-12-24T11:20:14.486Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 90
     },
     {
       "id": "art_csv_6",
@@ -114,7 +114,7 @@
       "nombre": "ANANA X 0.800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 66
     },
     {
       "id": "art_csv_21",
@@ -204,7 +204,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 10
     },
     {
       "id": "art_csv_38",
@@ -293,14 +293,14 @@
       "nombre": "CALSA FLOR ESENCIA MANTECA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_csv_52",
       "nombre": "CALSA FLOR ESENCIA VAINILLA X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 19
+      "tope": 18
     },
     {
       "id": "art_csv_53",
@@ -409,7 +409,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 81
     },
     {
       "id": "art_csv_73",
@@ -497,7 +497,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 51
     },
     {
       "id": "art_csv_87",
@@ -615,7 +615,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 196
+      "tope": 194
     },
     {
       "id": "art_csv_103",
@@ -669,7 +669,7 @@
       "nombre": "COCO RALLADO M X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 31
     },
     {
       "id": "art_csv_113",
@@ -750,7 +750,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 161
+      "tope": 157
     },
     {
       "id": "art_1792190950457",
@@ -1732,7 +1732,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 81
+      "tope": 75
     },
     {
       "id": "art_csv_271",
@@ -2010,7 +2010,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 16
     },
     {
       "id": "art_csv_310",
@@ -2080,7 +2080,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 30
     },
     {
       "id": "art_csv_321",
@@ -2888,7 +2888,7 @@
       "nombre": "TAXONERA GUINDA ROJAS X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 96
     },
     {
       "id": "art_csv_448",
