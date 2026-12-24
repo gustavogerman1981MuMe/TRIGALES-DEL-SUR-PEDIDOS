@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-24T14:53:44.498Z",
+  "generado": "2026-12-24T15:35:21.138Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 112
     },
     {
       "id": "art_csv_9",
@@ -107,7 +107,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 45
     },
     {
       "id": "art_csv_17",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_73",
@@ -496,7 +496,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_87",
@@ -1296,7 +1296,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE EN RODAJAS ESPECIAL X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_211",
@@ -1675,7 +1675,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 137
+      "tope": 135
     },
     {
       "id": "art_csv_267",
@@ -2092,7 +2092,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 4
     },
     {
       "id": "art_csv_324",
