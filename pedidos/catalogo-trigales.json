@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-24T12:21:14.800Z",
+  "generado": "2026-12-24T12:51:44.783Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_csv_6",
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 113
     },
     {
       "id": "art_csv_9",
@@ -87,7 +87,7 @@
       "nombre": "AGUILA/ARCOR SNACK  BON O BON X 800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 20
     },
     {
       "id": "art_csv_14",
@@ -107,7 +107,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_17",
@@ -736,7 +736,7 @@
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_lista_120",
@@ -1269,7 +1269,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS EN ACEITE X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1789385062556",
@@ -1408,14 +1408,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 103
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_230",
@@ -1540,7 +1540,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_247",
@@ -1732,7 +1732,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 71
     },
     {
       "id": "art_csv_271",
@@ -2122,7 +2122,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_1795791682530",
@@ -2787,8 +2787,7 @@
       "id": "art_1787508781215",
       "nombre": "SILVIA LECHE LARGA VIDA X 1 LT",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 697
+      "hay": true
     },
     {
       "id": "art_csv_435",
@@ -2800,7 +2799,8 @@
       "id": "art_1794236851714",
       "nombre": "SILVIA QUESO PROVOLONE",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 9
     },
     {
       "id": "art_csv_436",
@@ -2812,14 +2812,15 @@
       "id": "art_csv_437",
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 75
     },
     {
       "id": "art_csv_438",
       "nombre": "SILVIA SARDO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 110
     },
     {
       "id": "art_csv_439",
