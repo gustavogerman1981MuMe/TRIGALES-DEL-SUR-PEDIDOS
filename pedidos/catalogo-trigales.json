@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-25T13:32:57.991Z",
+  "generado": "2026-12-25T14:03:27.983Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -204,7 +204,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 15
     },
     {
       "id": "art_csv_38",
