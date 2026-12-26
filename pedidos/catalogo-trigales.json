@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T13:00:11.213Z",
+  "generado": "2026-12-26T13:30:41.031Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 83
+      "tope": 82
     },
     {
       "id": "art_csv_6",
@@ -211,7 +211,7 @@
       "nombre": "BARI GUINDAS ROJAS X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 35
+      "tope": 34
     },
     {
       "id": "art_1797599119027",
@@ -550,7 +550,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 142
+      "tope": 137
     },
     {
       "id": "art_csv_95",
@@ -619,7 +619,8 @@
       "id": "art_csv_103",
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 16
     },
     {
       "id": "art_csv_104",
@@ -726,7 +727,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 463
+      "tope": 461
     },
     {
       "id": "art_lista_119",
@@ -809,7 +810,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 275
+      "tope": 265
     },
     {
       "id": "art_csv_132",
@@ -940,7 +941,7 @@
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 89
     },
     {
       "id": "art_lista_154",
@@ -1384,14 +1385,14 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 9
     },
     {
       "id": "art_csv_225",
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 61
     },
     {
       "id": "art_csv_227",
@@ -1728,7 +1729,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 47
     },
     {
       "id": "art_csv_271",
@@ -2627,21 +2628,21 @@
       "nombre": "RAMGRAS GRASA REFINADA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_408",
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 65
+      "tope": 57
     },
     {
       "id": "art_1788115971998",
       "nombre": "RDC MARGARINA HOJALDRE BELTRAN PLACA X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 46
     },
     {
       "id": "art_csv_409",
