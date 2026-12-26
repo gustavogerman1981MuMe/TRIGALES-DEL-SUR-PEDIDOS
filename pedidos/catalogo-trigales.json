@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T11:59:10.927Z",
+  "generado": "2026-12-26T12:29:41.214Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -246,14 +246,14 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 438
+      "tope": 432
     },
     {
       "id": "art_csv_43",
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 441
+      "tope": 446
     },
     {
       "id": "art_1791037599145",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 70
+      "tope": 68
     },
     {
       "id": "art_csv_73",
@@ -523,7 +523,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 357
+      "tope": 356
     },
     {
       "id": "art_csv_90",
@@ -1314,7 +1314,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_213",
@@ -1673,7 +1673,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 115
+      "tope": 114
     },
     {
       "id": "art_csv_267",
@@ -1728,7 +1728,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 50
     },
     {
       "id": "art_csv_271",
@@ -2090,14 +2090,14 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 17
     },
     {
       "id": "art_csv_324",
       "nombre": "MUUUME MUZZARELLA PLANCHA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_1795532341827",
@@ -2332,7 +2332,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 35 X 45",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_362",
@@ -2416,7 +2416,7 @@
       "nombre": "PAPELERA CARTUCHOS NUMERO 7",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 22
     },
     {
       "id": "art_csv_375",
@@ -2662,7 +2662,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 243
+      "tope": 242
     },
     {
       "id": "art_1787874894968",
@@ -2807,7 +2807,7 @@
       "nombre": "SILVIA RICOTA X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 67
     },
     {
       "id": "art_csv_438",
