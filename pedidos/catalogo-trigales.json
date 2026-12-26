@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T17:54:07.787Z",
+  "generado": "2026-12-26T18:25:08.051Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_csv_73",
@@ -688,7 +688,7 @@
       "nombre": "DALOMO ACEITE DE OLIVA X 500 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 38
     },
     {
       "id": "art_1789137475431",
@@ -1693,8 +1693,7 @@
       "id": "art_csv_268",
       "nombre": "LUGO MUZZARELLA X KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_csv_269",
@@ -2776,7 +2775,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 22
     },
     {
       "id": "art_1787508781215",
