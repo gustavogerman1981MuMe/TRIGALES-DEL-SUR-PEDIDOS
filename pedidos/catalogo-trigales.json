@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T13:30:41.031Z",
+  "generado": "2026-12-26T14:01:11.217Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 80
     },
     {
       "id": "art_csv_6",
@@ -369,7 +369,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 152
+      "tope": 142
     },
     {
       "id": "art_csv_64",
@@ -674,7 +674,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 47
     },
     {
       "id": "art_csv_115",
@@ -783,7 +783,7 @@
       "nombre": "DEWEY IMPALPABLE TALCO X 1KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 10
     },
     {
       "id": "art_csv_125",
@@ -810,7 +810,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 265
+      "tope": 264
     },
     {
       "id": "art_csv_132",
@@ -893,7 +893,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE ALFAJORERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_146",
@@ -1198,7 +1198,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 101
+      "tope": 99
     },
     {
       "id": "art_csv_188",
@@ -1371,7 +1371,7 @@
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 45
     },
     {
       "id": "art_csv_223",
@@ -1475,7 +1475,7 @@
       "nombre": "LEDEVIT CREMA VAINILLA X 4,7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_239",
@@ -2014,7 +2014,7 @@
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_1793900943515",
@@ -2340,7 +2340,7 @@
       "nombre": "PAPELERA BOLSA DE ARRANQUE 40 X 50",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_363",
@@ -2547,7 +2547,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_393",
@@ -2750,7 +2750,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 307
+      "tope": 298
     },
     {
       "id": "art_csv_431",
