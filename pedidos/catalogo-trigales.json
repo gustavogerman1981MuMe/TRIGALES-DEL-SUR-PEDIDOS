@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T12:29:41.214Z",
+  "generado": "2026-12-26T13:00:11.213Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 66
     },
     {
       "id": "art_csv_73",
@@ -557,7 +557,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 106
+      "tope": 105
     },
     {
       "id": "art_csv_96",
@@ -1405,14 +1405,14 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 98
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 76
     },
     {
       "id": "art_csv_230",
@@ -1735,7 +1735,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 36
     },
     {
       "id": "art_csv_272",
