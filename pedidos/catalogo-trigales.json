@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T16:03:10.923Z",
+  "generado": "2026-12-26T16:34:08.053Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -10,7 +10,7 @@
       "nombre": "AGUILA BOMBON BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 51
     },
     {
       "id": "art_csv_3",
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_csv_9",
@@ -253,7 +253,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 445
+      "tope": 444
     },
     {
       "id": "art_1791037599145",
@@ -369,7 +369,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 118
     },
     {
       "id": "art_csv_64",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 39
     },
     {
       "id": "art_csv_73",
@@ -530,7 +530,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 506
+      "tope": 505
     },
     {
       "id": "art_csv_92",
@@ -557,7 +557,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 103
     },
     {
       "id": "art_csv_96",
@@ -674,7 +674,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 35
     },
     {
       "id": "art_csv_115",
@@ -845,7 +845,7 @@
       "nombre": "EGRAMAR ELEVOL MARGARINA HOJALDRE X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 109
+      "tope": 99
     },
     {
       "id": "art_csv_137",
@@ -907,7 +907,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 94
     },
     {
       "id": "art_csv_148",
@@ -969,7 +969,7 @@
       "nombre": "EMETH COLORANTE AMARILLO X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_lista_158",
@@ -1017,7 +1017,7 @@
       "nombre": "EMETH ESENCIA ALMENDRA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_lista_164",
@@ -1031,7 +1031,7 @@
       "nombre": "EMETH ESENCIA COCO X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 164
+      "tope": 162
     },
     {
       "id": "art_lista_166",
@@ -1170,7 +1170,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 16
     },
     {
       "id": "art_csv_184",
@@ -1329,7 +1329,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_1788115864404",
@@ -1392,7 +1392,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 61
+      "tope": 60
     },
     {
       "id": "art_csv_227",
@@ -1674,7 +1674,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 103
     },
     {
       "id": "art_csv_267",
@@ -1729,14 +1729,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 19
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_272",
@@ -2090,7 +2090,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 5
     },
     {
       "id": "art_csv_324",
@@ -2560,7 +2560,7 @@
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_399",
@@ -2688,7 +2688,7 @@
       "nombre": "REGITECA MARGARINA FILOMENA MASA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_1788967922508",
@@ -2742,7 +2742,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 33
     },
     {
       "id": "art_csv_430",
