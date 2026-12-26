@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T15:02:11.217Z",
+  "generado": "2026-12-26T15:32:41.221Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 74
     },
     {
       "id": "art_csv_6",
@@ -169,7 +169,7 @@
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_csv_33",
@@ -369,7 +369,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 140
+      "tope": 119
     },
     {
       "id": "art_csv_64",
@@ -408,7 +408,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 53
+      "tope": 42
     },
     {
       "id": "art_csv_73",
@@ -421,7 +421,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 33
+      "tope": 32
     },
     {
       "id": "art_csv_71",
@@ -523,7 +523,7 @@
       "nombre": "CAYFAR TOMATE BOTELLA X 950 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 356
+      "tope": 355
     },
     {
       "id": "art_csv_90",
@@ -803,7 +803,7 @@
       "nombre": "DEWEY POLVO PARA HORNEAR X 3 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 47
+      "tope": 46
     },
     {
       "id": "art_csv_130",
@@ -879,7 +879,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 420
+      "tope": 416
     },
     {
       "id": "art_csv_143",
@@ -1288,7 +1288,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_212",
@@ -1674,7 +1674,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 110
+      "tope": 106
     },
     {
       "id": "art_csv_267",
@@ -1729,7 +1729,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 28
     },
     {
       "id": "art_csv_271",
@@ -2090,7 +2090,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 9
     },
     {
       "id": "art_csv_324",
@@ -2118,7 +2118,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 108
+      "tope": 105
     },
     {
       "id": "art_1795791682530",
@@ -2749,14 +2749,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 296
+      "tope": 292
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 96
     },
     {
       "id": "art_csv_429",
