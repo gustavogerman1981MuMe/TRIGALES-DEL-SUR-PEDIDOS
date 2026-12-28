@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T14:42:06.422Z",
+  "generado": "2026-12-28T15:13:05.060Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -524,7 +524,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 498
+      "tope": 492
     },
     {
       "id": "art_csv_92",
@@ -551,7 +551,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 90
     },
     {
       "id": "art_csv_96",
@@ -586,14 +586,14 @@
       "nombre": "CHI DIBA BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 179
     },
     {
       "id": "art_csv_101",
       "nombre": "CHI DISA SEMIAMARGO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 179
     },
     {
       "id": "art_1789394321012",
@@ -614,20 +614,21 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 203
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 96
     },
     {
       "id": "art_csv_106",
       "nombre": "CHI EME- L LECHE X KG",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 50
     },
     {
       "id": "art_csv_105",
@@ -640,7 +641,7 @@
       "nombre": "CHOCLO GRANO AMARILLO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_109",
@@ -654,7 +655,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 86
+      "tope": 84
     },
     {
       "id": "art_1792673553644",
@@ -1164,7 +1165,7 @@
       "nombre": "FAINALIND X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_184",
@@ -1206,7 +1207,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 380
+      "tope": 378
     },
     {
       "id": "art_csv_191",
@@ -1268,7 +1269,7 @@
       "nombre": "JULIAN ACEITUNAS NEGRAS NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_209",
@@ -1337,7 +1338,7 @@
       "nombre": "JULIAN ACEITUNAS VERDES NUMERO 1 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 4
     },
     {
       "id": "art_csv_218",
@@ -1722,7 +1723,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_271",
@@ -2754,7 +2755,7 @@
       "nombre": "SEGUNDA COLONIA SEMOLIN X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_csv_432",
