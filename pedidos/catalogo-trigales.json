@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T15:13:05.060Z",
+  "generado": "2026-12-28T15:43:36.707Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -544,7 +544,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 129
     },
     {
       "id": "art_csv_95",
@@ -614,14 +614,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 203
+      "tope": 202
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 95
     },
     {
       "id": "art_csv_106",
@@ -874,7 +874,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 405
+      "tope": 401
     },
     {
       "id": "art_csv_143",
@@ -1310,7 +1310,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_213",
@@ -1401,7 +1401,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 94
     },
     {
       "id": "art_csv_229",
@@ -1533,7 +1533,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_csv_247",
@@ -1669,7 +1669,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 78
     },
     {
       "id": "art_csv_267",
@@ -1723,13 +1723,14 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 96
     },
     {
       "id": "art_csv_271",
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 96
     },
     {
       "id": "art_csv_272",
@@ -1929,7 +1930,7 @@
       "nombre": "MILKAUT CREMA PROFESIONAL AL  44%  BALDE X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 16
+      "tope": 15
     },
     {
       "id": "art_1796482690661",
@@ -1964,7 +1965,7 @@
       "nombre": "MILKAUT MANTECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_306",
