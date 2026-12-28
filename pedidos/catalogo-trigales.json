@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-27T19:54:52.632Z",
+  "generado": "2026-12-28T11:00:22.636Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -128,7 +128,7 @@
       "nombre": "ARGENFRUT MICRO CEREAL MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_csv_23",
@@ -148,14 +148,14 @@
       "nombre": "AVENA X 5KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_28",
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 162
+      "tope": 161
     },
     {
       "id": "art_csv_29",
@@ -334,7 +334,7 @@
       "nombre": "CALSA KOLAROMA LIMON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_60",
@@ -421,7 +421,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 30
+      "tope": 25
     },
     {
       "id": "art_csv_71",
@@ -468,14 +468,14 @@
       "nombre": "CAVIWA MANI CROCANTE CON CHOCOLATE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 67
     },
     {
       "id": "art_csv_82",
       "nombre": "CAVIWA MANI CROCANTE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 118
     },
     {
       "id": "art_csv_84",
@@ -557,7 +557,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 99
     },
     {
       "id": "art_csv_96",
@@ -660,7 +660,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 87
     },
     {
       "id": "art_1792673553644",
@@ -727,7 +727,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 451
+      "tope": 448
     },
     {
       "id": "art_lista_119",
@@ -741,7 +741,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 74
     },
     {
       "id": "art_lista_121",
@@ -810,7 +810,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 264
+      "tope": 234
     },
     {
       "id": "art_csv_132",
@@ -907,7 +907,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 93
     },
     {
       "id": "art_csv_148",
@@ -934,7 +934,7 @@
       "nombre": "EMETH AZUCAR IMPALPABLE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 63
     },
     {
       "id": "art_lista_153",
@@ -1065,7 +1065,7 @@
       "nombre": "EMETH ESENCIA NARANJA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 115
     },
     {
       "id": "art_lista_171",
@@ -1142,7 +1142,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 78
+      "tope": 77
     },
     {
       "id": "art_lista_180",
@@ -1783,7 +1783,7 @@
       "nombre": "MAYANA CACAO AMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 38
     },
     {
       "id": "art_1794319498990",
@@ -1852,7 +1852,7 @@
       "nombre": "MAYANA GRANA FANTASIA MULTICOLOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 197
+      "tope": 196
     },
     {
       "id": "art_csv_288",
@@ -2748,7 +2748,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 292
+      "tope": 280
     },
     {
       "id": "art_csv_431",
