@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T11:39:06.729Z",
+  "generado": "2026-12-28T12:09:36.431Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -94,7 +94,7 @@
       "nombre": "ALBERTINA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 400
+      "tope": 375
     },
     {
       "id": "art_csv_15",
@@ -233,14 +233,14 @@
       "nombre": "BARI MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_csv_42",
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 430
+      "tope": 405
     },
     {
       "id": "art_csv_43",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_csv_73",
@@ -654,7 +654,7 @@
       "nombre": "COCO RALLADO F X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 86
     },
     {
       "id": "art_1792673553644",
@@ -742,7 +742,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 141
     },
     {
       "id": "art_1792190950457",
@@ -804,7 +804,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 234
+      "tope": 233
     },
     {
       "id": "art_csv_132",
@@ -1379,7 +1379,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_225",
@@ -1518,7 +1518,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 73
     },
     {
       "id": "art_csv_245",
@@ -1668,14 +1668,14 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 102
     },
     {
       "id": "art_csv_267",
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 7
     },
     {
       "id": "art_csv_266",
@@ -2083,7 +2083,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 1
     },
     {
       "id": "art_csv_324",
@@ -2539,7 +2539,7 @@
       "nombre": "PASAS DE UVA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_393",
