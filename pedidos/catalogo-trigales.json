@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T13:10:36.723Z",
+  "generado": "2026-12-28T13:41:06.708Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_csv_6",
@@ -163,7 +163,7 @@
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 24
     },
     {
       "id": "art_csv_33",
@@ -240,7 +240,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 401
+      "tope": 400
     },
     {
       "id": "art_csv_43",
@@ -356,7 +356,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 113
+      "tope": 112
     },
     {
       "id": "art_csv_63",
@@ -524,7 +524,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 499
+      "tope": 500
     },
     {
       "id": "art_csv_92",
@@ -647,7 +647,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 18
     },
     {
       "id": "art_csv_111",
@@ -721,7 +721,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 436
+      "tope": 432
     },
     {
       "id": "art_lista_119",
@@ -742,7 +742,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 119
     },
     {
       "id": "art_1792190950457",
@@ -804,7 +804,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 230
+      "tope": 229
     },
     {
       "id": "art_csv_132",
@@ -1192,7 +1192,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 99
+      "tope": 97
     },
     {
       "id": "art_csv_188",
@@ -1206,7 +1206,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 381
+      "tope": 380
     },
     {
       "id": "art_csv_191",
@@ -1729,7 +1729,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 15
     },
     {
       "id": "art_csv_272",
@@ -1755,7 +1755,7 @@
       "nombre": "MASTER BAKERY PAN DE QUESO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 30
     },
     {
       "id": "art_csv_276",
@@ -2123,14 +2123,14 @@
       "nombre": "ORESTE SALSA EN BIDON X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_csv_331",
       "nombre": "OSTRAMAR ATUN X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 34
     },
     {
       "id": "art_csv_332",
@@ -2151,7 +2151,7 @@
       "nombre": "PAMPERO MIEL 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_335",
@@ -2626,7 +2626,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_1788115971998",
@@ -2693,7 +2693,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 274
+      "tope": 262
     },
     {
       "id": "art_csv_423",
@@ -2727,7 +2727,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 132
+      "tope": 130
     },
     {
       "id": "art_csv_428",
@@ -2895,7 +2895,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 32
+      "tope": 31
     },
     {
       "id": "art_csv_452",
