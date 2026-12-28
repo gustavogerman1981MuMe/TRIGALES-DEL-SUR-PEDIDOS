@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T18:43:59.074Z",
+  "generado": "2026-12-28T19:19:57.745Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -737,7 +737,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 118
+      "tope": 117
     },
     {
       "id": "art_1792190950457",
@@ -1909,7 +1909,7 @@
       "nombre": "MILKAUT CREMA 330 CC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_299",
