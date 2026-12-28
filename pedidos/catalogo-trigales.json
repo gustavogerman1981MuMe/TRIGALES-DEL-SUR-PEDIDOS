@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T17:48:16.219Z",
+  "generado": "2026-12-28T18:18:46.750Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -629,12 +629,6 @@
       "familia": "GENERAL",
       "hay": true,
       "tope": 50
-    },
-    {
-      "id": "art_csv_105",
-      "nombre": "CHI M2 - G DROPS S/A X KG",
-      "familia": "GENERAL",
-      "hay": false
     },
     {
       "id": "art_csv_108",
