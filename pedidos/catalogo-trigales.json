@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T19:50:57.729Z",
+  "generado": "2026-12-29T11:00:00.689Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -544,7 +544,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 125
     },
     {
       "id": "art_csv_95",
@@ -663,7 +663,7 @@
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 27
+      "tope": 26
     },
     {
       "id": "art_csv_115",
@@ -799,7 +799,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 224
+      "tope": 223
     },
     {
       "id": "art_csv_132",
@@ -896,7 +896,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 88
     },
     {
       "id": "art_csv_148",
@@ -1089,7 +1089,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 37
+      "tope": 36
     },
     {
       "id": "art_lista_176",
@@ -1131,7 +1131,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 77
+      "tope": 75
     },
     {
       "id": "art_lista_180",
@@ -1201,7 +1201,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 374
+      "tope": 362
     },
     {
       "id": "art_csv_191",
@@ -1243,7 +1243,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_205",
@@ -1723,7 +1723,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 82
     },
     {
       "id": "art_csv_272",
@@ -1951,7 +1951,7 @@
       "nombre": "MILKAUT LECHE ENTERA X 1LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 261
+      "tope": 225
     },
     {
       "id": "art_csv_305",
@@ -1992,7 +1992,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_310",
@@ -2103,7 +2103,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 102
+      "tope": 101
     },
     {
       "id": "art_1795791682530",
@@ -2573,7 +2573,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 144
+      "tope": 129
     },
     {
       "id": "art_1793189392458",
@@ -2619,7 +2619,7 @@
       "nombre": "RAMGRAS GRASA REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 49
     },
     {
       "id": "art_1788115971998",
@@ -2741,7 +2741,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 88
     },
     {
       "id": "art_csv_429",
@@ -3005,7 +3005,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_461",
