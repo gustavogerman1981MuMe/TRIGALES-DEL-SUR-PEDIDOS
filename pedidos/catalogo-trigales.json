@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T12:01:00.969Z",
+  "generado": "2026-12-29T12:31:30.687Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 40
     },
     {
       "id": "art_csv_6",
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 102
     },
     {
       "id": "art_csv_9",
@@ -94,7 +94,7 @@
       "nombre": "ALBERTINA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 375
+      "tope": 373
     },
     {
       "id": "art_csv_15",
@@ -163,7 +163,7 @@
       "nombre": "AZUCAR COMUN X 50 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_33",
@@ -191,7 +191,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 2
     },
     {
       "id": "art_csv_37",
@@ -240,7 +240,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 397
+      "tope": 394
     },
     {
       "id": "art_csv_43",
@@ -328,7 +328,7 @@
       "nombre": "CALSA KOLAROMA LIMON X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 3
+      "tope": 2
     },
     {
       "id": "art_csv_60",
@@ -558,7 +558,7 @@
       "nombre": "CHACABUCO HARINA INTEGRAL X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 3
     },
     {
       "id": "art_csv_97",
@@ -607,14 +607,14 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 188
+      "tope": 187
     },
     {
       "id": "art_csv_103",
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 202
+      "tope": 201
     },
     {
       "id": "art_csv_104",
@@ -662,8 +662,7 @@
       "id": "art_csv_113",
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 6
+      "hay": false
     },
     {
       "id": "art_csv_115",
@@ -703,7 +702,7 @@
       "nombre": "DANICA GRASA PRIMOR REFINADA X 20",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 11
     },
     {
       "id": "art_lista_117",
@@ -730,7 +729,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 69
+      "tope": 68
     },
     {
       "id": "art_lista_121",
@@ -799,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 217
+      "tope": 216
     },
     {
       "id": "art_csv_132",
@@ -854,7 +853,7 @@
       "nombre": "EGRAMAR GRASA GUSTAGRAS REFINADA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 20
     },
     {
       "id": "art_csv_141",
@@ -958,7 +957,7 @@
       "nombre": "EMETH COLORANTE AMARILLO X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 26
     },
     {
       "id": "art_lista_158",
@@ -1187,7 +1186,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 96
+      "tope": 92
     },
     {
       "id": "art_csv_188",
@@ -1201,7 +1200,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 361
+      "tope": 357
     },
     {
       "id": "art_csv_191",
@@ -1381,7 +1380,7 @@
       "nombre": "LANFIELD DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 57
+      "tope": 52
     },
     {
       "id": "art_csv_227",
@@ -1395,7 +1394,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 91
     },
     {
       "id": "art_csv_229",
@@ -1409,7 +1408,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 40
     },
     {
       "id": "art_csv_231",
@@ -1513,7 +1512,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 4 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 73
+      "tope": 72
     },
     {
       "id": "art_csv_245",
@@ -1917,7 +1916,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_300",
@@ -1993,7 +1992,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_310",
@@ -2574,7 +2573,7 @@
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT SEMIAMARGO X 0.800 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 114
     },
     {
       "id": "art_1793189392458",
@@ -2889,7 +2888,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 29
     },
     {
       "id": "art_csv_452",
