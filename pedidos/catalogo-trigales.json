@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T14:03:00.983Z",
+  "generado": "2026-12-29T14:33:30.682Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 31
+      "tope": 29
     },
     {
       "id": "art_csv_6",
@@ -101,7 +101,7 @@
       "nombre": "ALMENDRA USA  X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 34
     },
     {
       "id": "art_csv_17",
@@ -149,7 +149,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 153
+      "tope": 151
     },
     {
       "id": "art_csv_29",
@@ -191,7 +191,7 @@
       "nombre": "BARI FRUTA ESCURRIDA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 2
+      "tope": 1
     },
     {
       "id": "art_csv_37",
@@ -321,7 +321,7 @@
       "nombre": "CALSA KOLAROMA FRUTILLA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 3
     },
     {
       "id": "art_csv_59",
@@ -363,7 +363,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 52
+      "tope": 31
     },
     {
       "id": "art_csv_64",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_csv_73",
@@ -544,7 +544,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_csv_95",
@@ -621,7 +621,7 @@
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 94
+      "tope": 84
     },
     {
       "id": "art_csv_106",
@@ -702,7 +702,7 @@
       "nombre": "DANICA GRASA PRIMOR REFINADA X 20",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 14
     },
     {
       "id": "art_lista_117",
@@ -715,7 +715,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 412
+      "tope": 404
     },
     {
       "id": "art_lista_119",
@@ -729,7 +729,7 @@
       "nombre": "DANICA MARGARINA MASA PRIMOR VEGETAL X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 68
+      "tope": 64
     },
     {
       "id": "art_lista_121",
@@ -957,7 +957,7 @@
       "nombre": "EMETH COLORANTE AMARILLO X 2 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 25
     },
     {
       "id": "art_lista_158",
@@ -1095,7 +1095,7 @@
       "nombre": "EMETH EXTRACTO DE MALTA X 6 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 11
     },
     {
       "id": "art_csv_199",
@@ -1214,7 +1214,7 @@
       "nombre": "GELBRIX JALEA FANTASIA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 24
     },
     {
       "id": "art_csv_197",
@@ -1228,7 +1228,7 @@
       "nombre": "GHELCO BAÑO DE REPOSTERIA SEMIAMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 46
     },
     {
       "id": "art_1797514949443",
@@ -1242,7 +1242,7 @@
       "nombre": "INTY MANTECA X 2.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 22
     },
     {
       "id": "art_csv_205",
@@ -1661,7 +1661,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 104
     },
     {
       "id": "art_csv_267",
@@ -1997,8 +1997,7 @@
       "id": "art_csv_310",
       "nombre": "MIX NAVIDEÑO  ALMENDRA-NUEZ-CAJU",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 2
+      "hay": false
     },
     {
       "id": "art_1793900943515",
@@ -2061,7 +2060,7 @@
       "nombre": "MUUUME DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 27
     },
     {
       "id": "art_csv_321",
@@ -2103,7 +2102,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 98
     },
     {
       "id": "art_1795791682530",
@@ -2586,14 +2585,14 @@
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN CHOCOLATE X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 5
+      "tope": 3
     },
     {
       "id": "art_csv_406",
       "nombre": "PURATOS PREMEZCLA (BUDIN) TEGRAL SATIN VAINILLA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 5
     },
     {
       "id": "art_csv_407",
@@ -3054,14 +3053,14 @@
       "nombre": "UAILE SESAMO BLANCO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 8
+      "tope": 7
     },
     {
       "id": "art_csv_467",
       "nombre": "UAILE SESAMO NEGRO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_483",
