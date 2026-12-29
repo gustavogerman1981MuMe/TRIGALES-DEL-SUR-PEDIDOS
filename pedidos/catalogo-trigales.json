@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T15:34:30.977Z",
+  "generado": "2026-12-29T16:04:54.333Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -247,14 +247,14 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 435
+      "tope": 434
     },
     {
       "id": "art_1791037599145",
       "nombre": "BOLSA ARPILLERA",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 7
+      "tope": 6
     },
     {
       "id": "art_1790942045002",
@@ -356,7 +356,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 87
+      "tope": 83
     },
     {
       "id": "art_csv_63",
@@ -524,7 +524,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 490
+      "tope": 489
     },
     {
       "id": "art_csv_92",
@@ -662,7 +662,8 @@
       "id": "art_csv_113",
       "nombre": "CORDOBEZA LEVADURA X 5OO GS",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 3
     },
     {
       "id": "art_csv_115",
@@ -721,8 +722,7 @@
       "id": "art_lista_119",
       "nombre": "DANICA MARGARINA MASA MANTERINA X 5 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 3
+      "hay": false
     },
     {
       "id": "art_lista_120",
@@ -2004,7 +2004,7 @@
       "nombre": "MORANDO ACEITUNA EN RODAJA X 0.800 KGS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 6
+      "tope": 5
     },
     {
       "id": "art_csv_312",
@@ -2074,7 +2074,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 119
+      "tope": 114
     },
     {
       "id": "art_csv_324",
@@ -2646,7 +2646,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 236
+      "tope": 240
     },
     {
       "id": "art_1787874894968",
