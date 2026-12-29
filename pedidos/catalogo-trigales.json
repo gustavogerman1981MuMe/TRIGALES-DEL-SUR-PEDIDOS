@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T16:35:23.277Z",
+  "generado": "2026-12-29T17:14:01.655Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -614,14 +614,14 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 201
+      "tope": 200
     },
     {
       "id": "art_csv_104",
       "nombre": "CHI EME- JO S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 84
+      "tope": 82
     },
     {
       "id": "art_csv_106",
@@ -642,7 +642,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_111",
@@ -798,7 +798,7 @@
       "nombre": "DOBLE VIA SAL ENTREFINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 216
+      "tope": 176
     },
     {
       "id": "art_csv_132",
@@ -1401,7 +1401,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 63
     },
     {
       "id": "art_csv_230",
@@ -1647,7 +1647,7 @@
       "nombre": "LODISER ALPINO TABLETA LECHE X 0,500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 39
+      "tope": 35
     },
     {
       "id": "art_csv_264",
@@ -1716,7 +1716,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 66
+      "tope": 61
     },
     {
       "id": "art_csv_271",
@@ -1991,7 +1991,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 13
+      "tope": 12
     },
     {
       "id": "art_csv_310",
@@ -2102,7 +2102,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 98
+      "tope": 97
     },
     {
       "id": "art_1795791682530",
@@ -2685,7 +2685,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 260
+      "tope": 259
     },
     {
       "id": "art_csv_423",
@@ -2983,7 +2983,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_470",
