@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T16:04:54.333Z",
+  "generado": "2026-12-29T16:35:23.277Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -240,7 +240,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 392
+      "tope": 390
     },
     {
       "id": "art_csv_43",
@@ -551,7 +551,7 @@
       "nombre": "CHACABUCO HARINA 0000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 89
     },
     {
       "id": "art_csv_96",
@@ -1317,7 +1317,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 3 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_1788115864404",
@@ -1338,7 +1338,7 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 521
+      "tope": 513
     },
     {
       "id": "art_csv_219",
@@ -2685,7 +2685,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 262
+      "tope": 260
     },
     {
       "id": "art_csv_423",
