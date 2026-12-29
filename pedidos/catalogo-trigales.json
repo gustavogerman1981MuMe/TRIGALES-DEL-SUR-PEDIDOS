@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-29T15:04:00.979Z",
+  "generado": "2026-12-29T15:34:30.977Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_73",
@@ -642,7 +642,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_111",
@@ -1716,7 +1716,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 75
+      "tope": 66
     },
     {
       "id": "art_csv_271",
@@ -2760,7 +2760,7 @@
       "nombre": "SILVIA CREMOSO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 22
+      "tope": 19
     },
     {
       "id": "art_1787508781215",
@@ -2812,7 +2812,7 @@
       "nombre": "TAXONERA AZUCAR GRANULADA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_csv_441",
