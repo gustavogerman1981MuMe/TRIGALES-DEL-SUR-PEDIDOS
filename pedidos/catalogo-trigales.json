@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T13:05:10.632Z",
+  "generado": "2026-12-30T13:35:40.939Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_6",
@@ -239,7 +239,7 @@
       "nombre": "BLANCURA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 390
+      "tope": 332
     },
     {
       "id": "art_csv_43",
@@ -356,7 +356,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 76
+      "tope": 61
     },
     {
       "id": "art_csv_63",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 111
+      "tope": 110
     },
     {
       "id": "art_csv_73",
@@ -490,7 +490,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_87",
@@ -545,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 4
     },
     {
       "id": "art_csv_95",
@@ -717,7 +717,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 399
+      "tope": 398
     },
     {
       "id": "art_lista_119",
@@ -820,7 +820,7 @@
       "nombre": "DOS ANCLAS SAL FINA X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 7
     },
     {
       "id": "art_csv_135",
@@ -861,7 +861,7 @@
       "nombre": "EGRAMAR MARGARINA MASA ORO SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 304
+      "tope": 303
     },
     {
       "id": "art_csv_142",
@@ -896,7 +896,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 76
     },
     {
       "id": "art_csv_148",
@@ -1006,7 +1006,7 @@
       "nombre": "EMETH ESENCIA ALMENDRA X 1 LITRO",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 46
+      "tope": 44
     },
     {
       "id": "art_lista_164",
@@ -1201,7 +1201,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 354
+      "tope": 342
     },
     {
       "id": "art_csv_191",
@@ -1330,14 +1330,14 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 477
+      "tope": 470
     },
     {
       "id": "art_csv_219",
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 295
+      "tope": 245
     },
     {
       "id": "art_csv_221",
@@ -1365,7 +1365,7 @@
       "nombre": "LAGOMARSINO SALVADO X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 4
+      "tope": 5
     },
     {
       "id": "art_csv_225",
@@ -1653,7 +1653,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 86
     },
     {
       "id": "art_csv_267",
@@ -1707,7 +1707,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 41
     },
     {
       "id": "art_csv_271",
@@ -2732,7 +2732,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 224
+      "tope": 217
     },
     {
       "id": "art_csv_431",
@@ -2865,7 +2865,7 @@
       "nombre": "TAXONERA GUINDA ROJAS X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 95
+      "tope": 94
     },
     {
       "id": "art_csv_448",
@@ -2886,7 +2886,7 @@
       "nombre": "TAXONERA JALEA FANTASIA X 14 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 29
+      "tope": 25
     },
     {
       "id": "art_csv_452",
@@ -2982,7 +2982,7 @@
       "nombre": "UAILE AZUCAR IMPALPABLE X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 40
+      "tope": 39
     },
     {
       "id": "art_csv_470",
