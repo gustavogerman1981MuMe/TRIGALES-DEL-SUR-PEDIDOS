@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T11:03:10.630Z",
+  "generado": "2026-12-30T11:33:40.637Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -80,7 +80,7 @@
       "nombre": "AGUILA TABLETA SEMIAMARGO X 150 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 251
+      "tope": 244
     },
     {
       "id": "art_csv_13",
@@ -94,7 +94,7 @@
       "nombre": "ALBERTINA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 373
+      "tope": 363
     },
     {
       "id": "art_csv_15",
@@ -247,7 +247,7 @@
       "nombre": "BLANCURA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 424
+      "tope": 422
     },
     {
       "id": "art_1791037599145",
@@ -357,14 +357,14 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 82
+      "tope": 79
     },
     {
       "id": "art_csv_63",
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 287
+      "tope": 285
     },
     {
       "id": "art_csv_64",
@@ -525,7 +525,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 485
+      "tope": 480
     },
     {
       "id": "art_csv_92",
@@ -545,7 +545,7 @@
       "nombre": "CHACABUCO HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 104
+      "tope": 24
     },
     {
       "id": "art_csv_95",
@@ -615,7 +615,7 @@
       "nombre": "CHI EME- B BLANCO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 200
+      "tope": 195
     },
     {
       "id": "art_csv_104",
@@ -643,7 +643,7 @@
       "nombre": "CLUCELAT MANTECA X 2,5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_111",
@@ -717,7 +717,7 @@
       "nombre": "DANICA MARGARINA HOJALDRE PRIMOR X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 404
+      "tope": 403
     },
     {
       "id": "art_lista_119",
@@ -737,7 +737,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 116
+      "tope": 112
     },
     {
       "id": "art_1792190950457",
@@ -896,7 +896,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 85
     },
     {
       "id": "art_csv_148",
@@ -944,7 +944,7 @@
       "nombre": "EMETH BAÑO DE REPOSTERIA BOTON NEGRO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 55
+      "tope": 53
     },
     {
       "id": "art_lista_150",
@@ -1089,7 +1089,7 @@
       "nombre": "EMETH ESENCIA VAINILLA X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_lista_176",
@@ -1110,7 +1110,7 @@
       "nombre": "EMETH HARINA DE MALTA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 21
+      "tope": 20
     },
     {
       "id": "art_lista_178",
@@ -1131,7 +1131,7 @@
       "nombre": "EMETH MERMELADA DE MEMBRILLO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 74
+      "tope": 73
     },
     {
       "id": "art_lista_180",
@@ -1201,7 +1201,7 @@
       "nombre": "FRUTOS MENDOCINOS ACEITE DE GIRASOL X 5 LITROS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 357
+      "tope": 355
     },
     {
       "id": "art_csv_191",
@@ -1230,13 +1230,6 @@
       "familia": "GENERAL",
       "hay": true,
       "tope": 46
-    },
-    {
-      "id": "art_1797514949443",
-      "nombre": "HARINA 000 PRODALSA AL HORNO 0000 X 25 KG",
-      "familia": "GENERAL",
-      "hay": true,
-      "tope": 135
     },
     {
       "id": "art_csv_204",
@@ -1311,7 +1304,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 35
     },
     {
       "id": "art_csv_216",
@@ -1394,28 +1387,28 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 67
+      "tope": 57
     },
     {
       "id": "art_csv_229",
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 45
+      "tope": 31
     },
     {
       "id": "art_csv_230",
       "nombre": "LEDEVIT CREMA CHANTILLY X 4.7 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 36
     },
     {
       "id": "art_csv_231",
       "nombre": "LEDEVIT CREMA CHOCOLATE X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 8
     },
     {
       "id": "art_csv_232",
@@ -1449,7 +1442,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 25
+      "tope": 17
     },
     {
       "id": "art_csv_237",
@@ -1505,7 +1498,7 @@
       "nombre": "LEDEVIT PREMEZCLA CREMA PASTELERA X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 36
+      "tope": 31
     },
     {
       "id": "art_csv_244",
@@ -1526,7 +1519,7 @@
       "nombre": "LEDEVIT PREMEZCLA MOUSSE CHANTILLY X 250 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 71
+      "tope": 59
     },
     {
       "id": "art_csv_247",
@@ -1687,7 +1680,7 @@
       "nombre": "LUGO QUESO AZUL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 16
     },
     {
       "id": "art_1791201550463",
@@ -1783,7 +1776,7 @@
       "nombre": "MAYANA GELATINA SIN SABOR X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 9
+      "tope": 8
     },
     {
       "id": "art_csv_280",
@@ -1976,7 +1969,7 @@
       "nombre": "MILKAUT QUESO CREMA CREMATTO POUCH X 3.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 19
     },
     {
       "id": "art_csv_309",
@@ -2546,6 +2539,13 @@
       "tope": 36
     },
     {
+      "id": "art_1797514949443",
+      "nombre": "PRODALSA AL HORNO HARINA 0000 X 25 KG",
+      "familia": "GENERAL",
+      "hay": true,
+      "tope": 135
+    },
+    {
       "id": "art_csv_399",
       "nombre": "PURATOS BAÑO DE REPOSTERIA CARAT BLANCO X 0.800 KG",
       "familia": "GENERAL",
@@ -2645,7 +2645,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 240
+      "tope": 238
     },
     {
       "id": "art_1787874894968",
@@ -2718,7 +2718,7 @@
       "nombre": "SANTA MARIA DULCE DE LECHE REPOSTERO X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 129
+      "tope": 128
     },
     {
       "id": "art_csv_428",
@@ -2732,14 +2732,14 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 239
+      "tope": 231
     },
     {
       "id": "art_csv_431",
       "nombre": "SEGUNDA COLONIA HARINA 0000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 72
+      "tope": 71
     },
     {
       "id": "art_csv_429",
@@ -3017,7 +3017,7 @@
       "nombre": "UAILE BICARBONATO DE SODIO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 34
+      "tope": 32
     },
     {
       "id": "art_csv_463",
