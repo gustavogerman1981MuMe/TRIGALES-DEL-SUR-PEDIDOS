@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T16:08:48.660Z",
+  "generado": "2026-12-30T16:39:45.616Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -66,7 +66,7 @@
       "nombre": "AGUILA ROCKLETS X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 100
+      "tope": 97
     },
     {
       "id": "art_csv_9",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 90
+      "tope": 89
     },
     {
       "id": "art_csv_73",
@@ -490,7 +490,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 48
+      "tope": 46
     },
     {
       "id": "art_csv_87",
@@ -607,7 +607,7 @@
       "nombre": "CHI EME- 2 S/A X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 184
+      "tope": 183
     },
     {
       "id": "art_csv_103",
@@ -819,7 +819,7 @@
       "nombre": "DOBLE VIA SAL GRUESA X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 7
     },
     {
       "id": "art_csv_134",
@@ -874,7 +874,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 335
+      "tope": 331
     },
     {
       "id": "art_csv_143",
@@ -1193,7 +1193,7 @@
       "nombre": "FINCA DE SANTIAGO TOMATE TRITURADO SACHET X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 90
     },
     {
       "id": "art_csv_188",
@@ -1269,7 +1269,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE DESCAROZADA X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 12
+      "tope": 11
     },
     {
       "id": "art_csv_210",
@@ -1392,7 +1392,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 212
+      "tope": 209
     },
     {
       "id": "art_csv_229",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 64
+      "tope": 63
     },
     {
       "id": "art_csv_267",
@@ -1767,7 +1767,7 @@
       "nombre": "MAYANA CACAO AMARGO X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 38
+      "tope": 37
     },
     {
       "id": "art_1794319498990",
@@ -2072,7 +2072,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 105
+      "tope": 103
     },
     {
       "id": "art_csv_324",
