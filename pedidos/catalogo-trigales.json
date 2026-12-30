@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T17:40:37.594Z",
+  "generado": "2026-12-30T18:20:11.191Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -356,7 +356,7 @@
       "nombre": "CALSA LEUDEX LEVADURA X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 49
+      "tope": 48
     },
     {
       "id": "art_csv_63",
@@ -416,7 +416,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS HOJALDRADAS X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 41
     },
     {
       "id": "art_csv_71",
@@ -853,7 +853,7 @@
       "nombre": "EGRAMAR GRASA CRISTALINA SACHET X 0.5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 420
+      "tope": 410
     },
     {
       "id": "art_csv_139",
@@ -1158,7 +1158,7 @@
       "nombre": "FAINALIND X 200 GS.",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 183
+      "tope": 182
     },
     {
       "id": "art_csv_183",
@@ -1342,14 +1342,14 @@
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 295
+      "tope": 273
     },
     {
       "id": "art_csv_221",
       "nombre": "LAGOMARSINO HARINA CARLOS CASARES 000 X 25",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 317
+      "tope": 295
     },
     {
       "id": "art_csv_222",
@@ -1446,7 +1446,7 @@
       "nombre": "LEDEVIT CREMA VAINILA X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 56
+      "tope": 55
     },
     {
       "id": "art_csv_237",
@@ -2071,7 +2071,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 103
+      "tope": 99
     },
     {
       "id": "art_csv_324",
@@ -2540,8 +2540,7 @@
       "id": "art_1787492078727",
       "nombre": "PEQUEÑA EMA HARINA 000 X 25KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 16
+      "hay": false
     },
     {
       "id": "art_1797514949443",
@@ -2737,7 +2736,7 @@
       "nombre": "SEGUNDA COLONIA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 170
+      "tope": 130
     },
     {
       "id": "art_csv_431",
