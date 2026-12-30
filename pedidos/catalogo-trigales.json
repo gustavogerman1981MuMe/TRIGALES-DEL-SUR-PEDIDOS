@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T19:20:45.938Z",
+  "generado": "2026-12-30T19:51:45.925Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -1912,7 +1912,7 @@
       "nombre": "MILKAUT CREMA AL 39% SACHET X 5 LT",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_300",
