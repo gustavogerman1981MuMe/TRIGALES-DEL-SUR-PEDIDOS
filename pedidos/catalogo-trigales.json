@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T16:39:45.616Z",
+  "generado": "2026-12-30T17:10:07.594Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -363,7 +363,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 244
+      "tope": 243
     },
     {
       "id": "art_csv_64",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 89
+      "tope": 80
     },
     {
       "id": "art_csv_73",
@@ -525,7 +525,7 @@
       "nombre": "CAYFAR TOMATE TRITURADO X 8 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 466
+      "tope": 464
     },
     {
       "id": "art_csv_92",
@@ -1294,8 +1294,7 @@
       "id": "art_csv_214",
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 1 KG",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_csv_215",
@@ -1659,14 +1658,14 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 63
+      "tope": 62
     },
     {
       "id": "art_csv_267",
       "nombre": "LUGO MUZZARELLA PLANCHA PIEDRA X 20 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 14
+      "tope": 13
     },
     {
       "id": "art_csv_266",
@@ -1720,7 +1719,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 2",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 79
+      "tope": 76
     },
     {
       "id": "art_csv_272",
@@ -2023,7 +2022,7 @@
       "nombre": "MORANDO ACEITUNAS VERDE NUMERO 2 X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 26
+      "tope": 24
     },
     {
       "id": "art_csv_317",
@@ -2377,7 +2376,7 @@
       "nombre": "PAPELERA CAJAS PARA PIZZA X 50 UNIDADES",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 41
+      "tope": 36
     },
     {
       "id": "art_csv_372",
@@ -2690,7 +2689,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 201
+      "tope": 200
     },
     {
       "id": "art_csv_423",
@@ -3009,7 +3008,7 @@
       "nombre": "UAILE AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 42
+      "tope": 41
     },
     {
       "id": "art_csv_461",
