@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-30T18:20:11.191Z",
+  "generado": "2026-12-30T18:50:41.187Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 18
+      "tope": 17
     },
     {
       "id": "art_csv_6",
@@ -94,7 +94,7 @@
       "nombre": "ALBERTINA HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 363
+      "tope": 341
     },
     {
       "id": "art_csv_15",
@@ -743,7 +743,7 @@
       "nombre": "DANICA MAYONESA ORIGINAL",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 80
+      "tope": 79
     },
     {
       "id": "art_1792190950457",
@@ -874,7 +874,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 331
+      "tope": 328
     },
     {
       "id": "art_csv_143",
@@ -1301,7 +1301,7 @@
       "nombre": "JULIAN ACEITUNAS VERDE NUMERO 2 X 2 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 24
+      "tope": 23
     },
     {
       "id": "art_csv_213",
@@ -1335,14 +1335,14 @@
       "nombre": "LA TARANTELLA TYBO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 470
+      "tope": 466
     },
     {
       "id": "art_csv_219",
       "nombre": "LAGOMARSINO CONCEPCION HARINA 000 X 25 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 273
+      "tope": 295
     },
     {
       "id": "art_csv_221",
@@ -1658,7 +1658,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 62
+      "tope": 61
     },
     {
       "id": "art_csv_267",
