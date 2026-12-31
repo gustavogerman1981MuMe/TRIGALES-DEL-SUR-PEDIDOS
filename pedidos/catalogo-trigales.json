@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-31T14:40:30.671Z",
+  "generado": "2026-12-31T15:20:11.991Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -45,7 +45,7 @@
       "nombre": "AGUILA DROPS SEMIAMARGO  X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 11
+      "tope": 10
     },
     {
       "id": "art_csv_6",
@@ -363,7 +363,7 @@
       "nombre": "CALSA LEVADURA VIRGEN X 500 GS",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 240
+      "tope": 230
     },
     {
       "id": "art_csv_64",
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 54
     },
     {
       "id": "art_csv_73",
@@ -490,7 +490,7 @@
       "nombre": "CAVIWA POSTRE DE MANI TIPO ARABE X 1 KG  (MANTECOL)",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 43
+      "tope": 42
     },
     {
       "id": "art_csv_87",
@@ -874,7 +874,7 @@
       "nombre": "EL ALJIBE  JAMON 266 X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 324
+      "tope": 316
     },
     {
       "id": "art_csv_143",
@@ -915,7 +915,7 @@
       "nombre": "EL MUNDO DULCE DE LECHE REPOSTERO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 14
     },
     {
       "id": "art_lista_151",
@@ -1398,7 +1398,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 20
+      "tope": 16
     },
     {
       "id": "art_csv_230",
@@ -1659,7 +1659,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 51
+      "tope": 50
     },
     {
       "id": "art_csv_267",
@@ -1713,7 +1713,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 23
+      "tope": 17
     },
     {
       "id": "art_csv_271",
@@ -2072,7 +2072,7 @@
       "nombre": "MUUUME MUZZARELLA CILINDRO X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 91
+      "tope": 81
     },
     {
       "id": "art_csv_324",
@@ -2100,7 +2100,7 @@
       "nombre": "NUECES ENTERAS EXTRA LIGHT X 1 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 92
+      "tope": 91
     },
     {
       "id": "art_1795791682530",
@@ -2650,7 +2650,7 @@
       "nombre": "RDC MARGARINA MASA REVECA X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 232
+      "tope": 231
     },
     {
       "id": "art_1787874894968",
@@ -2788,7 +2788,8 @@
       "id": "art_csv_436",
       "nombre": "SILVIA QUESO TYBO",
       "familia": "GENERAL",
-      "hay": false
+      "hay": true,
+      "tope": 46
     },
     {
       "id": "art_csv_437",
