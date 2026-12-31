@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-31T15:50:42.086Z",
+  "generado": "2026-12-31T16:21:10.317Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -108,7 +108,7 @@
       "nombre": "ANANA X 0.800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 58
+      "tope": 57
     },
     {
       "id": "art_csv_21",
@@ -149,7 +149,7 @@
       "nombre": "AZUCAR COMUN PACK X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 145
+      "tope": 144
     },
     {
       "id": "art_csv_29",
@@ -833,7 +833,7 @@
       "nombre": "DURAZNO X 0,800 GR",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 139
+      "tope": 135
     },
     {
       "id": "art_csv_136",
@@ -936,7 +936,7 @@
       "nombre": "EMETH AZUCAR NEGRA X 10 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 88
+      "tope": 87
     },
     {
       "id": "art_lista_154",
@@ -1712,7 +1712,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 15
+      "tope": 13
     },
     {
       "id": "art_csv_271",
