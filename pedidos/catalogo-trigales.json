@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-31T15:20:11.991Z",
+  "generado": "2026-12-31T15:50:42.086Z",
   "negocio": "Trigales del Sur",
   "telefono": "",
   "conPrecio": false,
@@ -402,7 +402,7 @@
       "nombre": "CAMI TAPAS DE EMPANADAS CRIOLLA X 5 DOC",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 54
+      "tope": 53
     },
     {
       "id": "art_csv_73",
@@ -956,8 +956,7 @@
       "id": "art_lista_150",
       "nombre": "EMETH CARAMELO LIQUIDO X 1 1/4 LITRO",
       "familia": "GENERAL",
-      "hay": true,
-      "tope": 1
+      "hay": false
     },
     {
       "id": "art_lista_157",
@@ -1158,7 +1157,7 @@
       "nombre": "FAINALIND X 200 GS.",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 182
+      "tope": 181
     },
     {
       "id": "art_csv_183",
@@ -1391,7 +1390,7 @@
       "nombre": "LEDEVIT CREMA CHANTILLY X 0.500 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 203
+      "tope": 202
     },
     {
       "id": "art_csv_229",
@@ -1659,7 +1658,7 @@
       "nombre": "LUGO MUZZARELLA CILINDRO X 5 KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 50
+      "tope": 49
     },
     {
       "id": "art_csv_267",
@@ -1713,7 +1712,7 @@
       "nombre": "MAPLE DE HUEVO NUMERO 1",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 17
+      "tope": 15
     },
     {
       "id": "art_csv_271",
@@ -1989,7 +1988,7 @@
       "nombre": "MIX MEDITERRANEO FRUTOS SECOS CON PASAS 1X KG",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 10
+      "tope": 9
     },
     {
       "id": "art_csv_310",
@@ -2286,7 +2285,7 @@
       "nombre": "PAPELERA BOLSA CAMISETA DE 45 X 60",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 59
+      "tope": 55
     },
     {
       "id": "art_csv_357",
@@ -2689,7 +2688,7 @@
       "nombre": "SALVITA MORRON",
       "familia": "GENERAL",
       "hay": true,
-      "tope": 194
+      "tope": 193
     },
     {
       "id": "art_csv_423",
